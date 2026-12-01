@@ -1,4 +1,4 @@
-import { IsString, IsNotEmpty, IsOptional, IsBoolean, IsInt, Min, MaxLength } from "class-validator";
+import { IsString, IsNotEmpty, IsOptional, IsBoolean, IsInt, Min, MaxLength, isNumber, IsNumber } from "class-validator";
 
 export class CreateStopDto{
     @IsString({ message: 'El nombre debe ser de un texto'})
@@ -18,6 +18,14 @@ export class CreateStopDto{
     @IsOptional()
     @IsBoolean({ message: 'El estado debe ser un verdadero o falso'})
     isActive?:boolean;
+
+    @IsOptional()
+    @IsNumber()
+    latitude?: number;
+
+    @IsOptional()
+    @IsNumber()
+    longitude?: number;
 
     @IsInt({message: 'El ID de la tura debe ser un numero entero'})
     @Min(1,{ message: 'El ID de la ruta debe ser mayor a cero'})

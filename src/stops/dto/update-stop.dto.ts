@@ -1,4 +1,4 @@
-import { IsString, IsNotEmpty, IsOptional, IsBoolean, IsInt, Min, MaxLength } from "class-validator";
+import { IsString, IsNotEmpty, IsOptional, IsBoolean, IsInt, Min, MaxLength, IsNumber } from "class-validator";
 
 export class UpdateStopDto{
     @IsOptional()
@@ -30,4 +30,12 @@ export class UpdateStopDto{
     @IsInt({message: 'La secuencia debe ser un numero entero'})
     @Min(1, {message: 'La secuencia debe ser mayor a cero'})
     sequence?: number;
+
+    @IsOptional()
+    @IsNumber()
+    latitude?: number;
+
+    @IsOptional()
+    @IsNumber()
+    longitude?: number;
 }

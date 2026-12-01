@@ -10,6 +10,12 @@ import { RouteStop } from "../../route-stops/entities/route-stop.entity.js";
 
     @Column({length: 200}) address!: string;
 
+    @Column ({type: 'numeric', precision: 10, scale: 7, nullable: true})
+    latitude!:string | null;
+
+    @Column ({ type: 'numeric', precision: 10, scale: 7, nullable: true})
+    longitude!: string | null;
+
     @Column({ type: 'text', nullable: true}) description!: string | null;
 
     @Column({default: true}) isActive!: boolean;
