@@ -1,0 +1,7938 @@
+[
+  {
+    "parada_id": 2,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 11.77
+  },
+  {
+    "parada_id": 3,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 11.6
+  },
+  {
+    "parada_id": 4,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 6.82
+  },
+  {
+    "parada_id": 8,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 37.36
+  },
+  {
+    "parada_id": 9,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 38.07
+  },
+  {
+    "parada_id": 10,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 37.3
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 19.17
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 27.48
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 18.69
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 27.43
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 27.11
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.95
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 27.48
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 18.81
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 18.81
+  },
+  {
+    "parada_id": 17,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 27.48
+  },
+  {
+    "parada_id": 31,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 48.68
+  },
+  {
+    "parada_id": 31,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 29.99
+  },
+  {
+    "parada_id": 31,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 11.56
+  },
+  {
+    "parada_id": 31,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 29.99
+  },
+  {
+    "parada_id": 31,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 11.96
+  },
+  {
+    "parada_id": 108,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 35.88
+  },
+  {
+    "parada_id": 108,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 35.88
+  },
+  {
+    "parada_id": 213,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 40.69
+  },
+  {
+    "parada_id": 213,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 31.28
+  },
+  {
+    "parada_id": 214,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 31.52
+  },
+  {
+    "parada_id": 215,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 25.96
+  },
+  {
+    "parada_id": 217,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 26.59
+  },
+  {
+    "parada_id": 218,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 30.84
+  },
+  {
+    "parada_id": 219,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 31.39
+  },
+  {
+    "parada_id": 232,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 22.93
+  },
+  {
+    "parada_id": 233,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 22.51
+  },
+  {
+    "parada_id": 234,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 20.34
+  },
+  {
+    "parada_id": 235,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 21.35
+  },
+  {
+    "parada_id": 236,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 6.42
+  },
+  {
+    "parada_id": 241,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 45.22
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.15
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 21.15
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.15
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 0.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 0.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 0.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 0.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 21.15
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 21.11
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 13.25
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 9.47
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 29.1
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 21.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 0.19
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 21.16
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 0.01
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 9.47
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 9.47
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 9.47
+  },
+  {
+    "parada_id": 247,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 9.47
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 17.36
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 4.25
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 23.18
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 23.33
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 11.07
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 17.08
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.25
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 4.24
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 248,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 4.22
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 36.73
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 9.85
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 31.4
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 36.73
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 18.09
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 31.89
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 31.75
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 249,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 9.05
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.26
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 10.26
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.26
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 10.26
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 26.15
+  },
+  {
+    "parada_id": 250,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.27
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 25.63
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 25.63
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.66
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 9.66
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.66
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 25.63
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 30.36
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 9.66
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 25.65
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 25.63
+  },
+  {
+    "parada_id": 251,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.7
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 29.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 29.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 13.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 13.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 29.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 13.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 29.72
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 29.7
+  },
+  {
+    "parada_id": 252,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 13.72
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 30.15
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 30.15
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 30.15
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 30.18
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 30.15
+  },
+  {
+    "parada_id": 253,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.44
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.44
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.99
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.99
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 10.98
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 35.44
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 35.35
+  },
+  {
+    "parada_id": 254,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.98
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 30.28
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 30.28
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.07
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.07
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 14.99
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 6.54
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 6.07
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 30.28
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 30.28
+  },
+  {
+    "parada_id": 255,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.07
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 37.53
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 37.53
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.01
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.01
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 36.53
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 6.47
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 7.01
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 37.53
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 37.53
+  },
+  {
+    "parada_id": 256,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.01
+  },
+  {
+    "parada_id": 257,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 6.56
+  },
+  {
+    "parada_id": 257,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 30.21
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 16.42
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 16.42
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 16.42
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 43.31
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 43.31
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 43.31
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 43.31
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 16.42
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 16.42
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 30.36
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 20
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 6.41
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 16.4
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 43.29
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 16.43
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 43.33
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 20
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 20.34
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 20
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 20
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 20.34
+  },
+  {
+    "parada_id": 259,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 20
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 15.7
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 15.7
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 15.7
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 15.7
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 15.7
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 15.61
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 28.73
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.98
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 9.86
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 24.34
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 15.71
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.73
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 260,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 28.74
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 22.21
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 22.21
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 22.21
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 27.81
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 22.21
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 6.22
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 261,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 22.17
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 9.21
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 9.21
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 25.19
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 25.19
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 9.21
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 25.2
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.21
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 9.22
+  },
+  {
+    "parada_id": 262,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 25.19
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 12.87
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 12.87
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 36.82
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 36.82
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 12.87
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 36.82
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 12.85
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 12.87
+  },
+  {
+    "parada_id": 263,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 36.82
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.63
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.63
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.92
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.92
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 31.92
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 6.63
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6.63
+  },
+  {
+    "parada_id": 264,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.92
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 30.43
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 30.43
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 24.5
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 40.42
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 30.43
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 265,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 30.54
+  },
+  {
+    "parada_id": 266,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 34.8
+  },
+  {
+    "parada_id": 266,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 7.42
+  },
+  {
+    "parada_id": 267,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 31.23
+  },
+  {
+    "parada_id": 267,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.08
+  },
+  {
+    "parada_id": 268,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 27.56
+  },
+  {
+    "parada_id": 268,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 5.62
+  },
+  {
+    "parada_id": 312,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 43.05
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 46.17
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 46.17
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 46.17
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 46.17
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 30.92
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 48.83
+  },
+  {
+    "parada_id": 892,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 30.92
+  },
+  {
+    "parada_id": 1169,
+    "ruta_id": 258,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "ida",
+    "distancia_metros": 4.07
+  },
+  {
+    "parada_id": 1169,
+    "ruta_id": 259,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "retorno",
+    "distancia_metros": 4.07
+  },
+  {
+    "parada_id": 1170,
+    "ruta_id": 258,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "ida",
+    "distancia_metros": 0.06
+  },
+  {
+    "parada_id": 1170,
+    "ruta_id": 259,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "retorno",
+    "distancia_metros": 15.5
+  },
+  {
+    "parada_id": 1186,
+    "ruta_id": 258,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "ida",
+    "distancia_metros": 1.87
+  },
+  {
+    "parada_id": 1186,
+    "ruta_id": 259,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "retorno",
+    "distancia_metros": 1.87
+  },
+  {
+    "parada_id": 1187,
+    "ruta_id": 258,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "ida",
+    "distancia_metros": 1.26
+  },
+  {
+    "parada_id": 1187,
+    "ruta_id": 259,
+    "base_id": "S1",
+    "nombre_ruta": "Las Alcantarillas - Guapulo",
+    "sentido": "retorno",
+    "distancia_metros": 15.52
+  },
+  {
+    "parada_id": 1224,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 46.44
+  },
+  {
+    "parada_id": 1233,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 6.14
+  },
+  {
+    "parada_id": 1233,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 19.52
+  },
+  {
+    "parada_id": 1233,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 5.43
+  },
+  {
+    "parada_id": 1235,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 7.99
+  },
+  {
+    "parada_id": 1236,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 8.75
+  },
+  {
+    "parada_id": 1323,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 9.3
+  },
+  {
+    "parada_id": 1323,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 23.3
+  },
+  {
+    "parada_id": 1324,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 13.46
+  },
+  {
+    "parada_id": 1324,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 30.75
+  },
+  {
+    "parada_id": 1325,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 12.41
+  },
+  {
+    "parada_id": 1325,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 27.64
+  },
+  {
+    "parada_id": 1326,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 11.41
+  },
+  {
+    "parada_id": 1326,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 26.4
+  },
+  {
+    "parada_id": 1331,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 11.62
+  },
+  {
+    "parada_id": 1331,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 26.8
+  },
+  {
+    "parada_id": 1332,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 9.79
+  },
+  {
+    "parada_id": 1332,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 24.79
+  },
+  {
+    "parada_id": 1333,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 36.3
+  },
+  {
+    "parada_id": 1333,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 11.35
+  },
+  {
+    "parada_id": 1334,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 35.26
+  },
+  {
+    "parada_id": 1334,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 12.23
+  },
+  {
+    "parada_id": 1335,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 31.13
+  },
+  {
+    "parada_id": 1335,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 15.91
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.51
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.51
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 22.82
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.7
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 47.51
+  },
+  {
+    "parada_id": 1336,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 47.24
+  },
+  {
+    "parada_id": 1341,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 36.67
+  },
+  {
+    "parada_id": 1341,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 20.1
+  },
+  {
+    "parada_id": 1342,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 25.95
+  },
+  {
+    "parada_id": 1342,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 11.73
+  },
+  {
+    "parada_id": 1346,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 2.84
+  },
+  {
+    "parada_id": 1346,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 2.84
+  },
+  {
+    "parada_id": 1346,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 2.71
+  },
+  {
+    "parada_id": 1346,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 2.71
+  },
+  {
+    "parada_id": 1347,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 0.18
+  },
+  {
+    "parada_id": 1347,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 0.18
+  },
+  {
+    "parada_id": 1347,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 0.38
+  },
+  {
+    "parada_id": 1347,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 0.38
+  },
+  {
+    "parada_id": 1349,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 2.2
+  },
+  {
+    "parada_id": 1349,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 2.2
+  },
+  {
+    "parada_id": 1349,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 2.2
+  },
+  {
+    "parada_id": 1349,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 2.2
+  },
+  {
+    "parada_id": 1485,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 48.59
+  },
+  {
+    "parada_id": 1485,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 48.59
+  },
+  {
+    "parada_id": 1485,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 48.62
+  },
+  {
+    "parada_id": 1485,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 48.59
+  },
+  {
+    "parada_id": 1485,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 48.59
+  },
+  {
+    "parada_id": 1494,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 5.11
+  },
+  {
+    "parada_id": 1494,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 5.11
+  },
+  {
+    "parada_id": 1494,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 5.11
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 25.97
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 34.64
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 25.76
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 35.83
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 25.97
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 34.28
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 8.69
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 34.64
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 8.69
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 8.69
+  },
+  {
+    "parada_id": 1495,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 34.64
+  },
+  {
+    "parada_id": 1496,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 8.35
+  },
+  {
+    "parada_id": 1521,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 1521,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 27.49
+  },
+  {
+    "parada_id": 1521,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 1521,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 14.31
+  },
+  {
+    "parada_id": 1570,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.67
+  },
+  {
+    "parada_id": 1571,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 44.58
+  },
+  {
+    "parada_id": 1571,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.01
+  },
+  {
+    "parada_id": 1577,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 6.22
+  },
+  {
+    "parada_id": 1581,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 35.25
+  },
+  {
+    "parada_id": 1589,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.56
+  },
+  {
+    "parada_id": 1590,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.43
+  },
+  {
+    "parada_id": 1593,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 18.48
+  },
+  {
+    "parada_id": 1593,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 18.48
+  },
+  {
+    "parada_id": 1595,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 21.04
+  },
+  {
+    "parada_id": 1597,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 20.9
+  },
+  {
+    "parada_id": 1803,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 49.94
+  },
+  {
+    "parada_id": 1803,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 49.9
+  },
+  {
+    "parada_id": 1803,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 49.9
+  },
+  {
+    "parada_id": 1803,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 49.94
+  },
+  {
+    "parada_id": 1804,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 11.32
+  },
+  {
+    "parada_id": 1804,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 11.32
+  },
+  {
+    "parada_id": 2170,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 10.52
+  },
+  {
+    "parada_id": 2170,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 21.83
+  },
+  {
+    "parada_id": 2171,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 21.38
+  },
+  {
+    "parada_id": 2171,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.92
+  },
+  {
+    "parada_id": 2172,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 22.38
+  },
+  {
+    "parada_id": 2172,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 8.52
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 41.8
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 41.85
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 42.17
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6.66
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 21.02
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 41.8
+  },
+  {
+    "parada_id": 2232,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 41.8
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 43.41
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 40.27
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 43.81
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 26.87
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 12.61
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 43.41
+  },
+  {
+    "parada_id": 2235,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 43.41
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.33
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 47.33
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.33
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 47.33
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 31.06
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 49.98
+  },
+  {
+    "parada_id": 2592,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 31.06
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2593,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 10.69
+  },
+  {
+    "parada_id": 2594,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 5.6
+  },
+  {
+    "parada_id": 2594,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 5.42
+  },
+  {
+    "parada_id": 2594,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 31.11
+  },
+  {
+    "parada_id": 2594,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 31.11
+  },
+  {
+    "parada_id": 2594,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 31.11
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 13.28
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 7,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 19.15
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 7.52
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 22.72
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 42.53
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 42.53
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 42.53
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 42.53
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 13.27
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 23.24
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 42.53
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 47.57
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 42.88
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 42.88
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 22.38
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 7.52
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 7.52
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 22.38
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 13.28
+  },
+  {
+    "parada_id": 2595,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 22.38
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 17.31
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 17.31
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 10.26
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 17.65
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 10.32
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 17.31
+  },
+  {
+    "parada_id": 2597,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 44.44
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 20.69
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 20.69
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 13.6
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 20.74
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 11.87
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 20.69
+  },
+  {
+    "parada_id": 2598,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 13.98
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 15.59
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 15.59
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 8.59
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 16.95
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 7.05
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 8.98
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 8.98
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 15.59
+  },
+  {
+    "parada_id": 2599,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 8.98
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 16.43
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 16.43
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 9.31
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 17.91
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 8.24
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 9.69
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 9.69
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 16.43
+  },
+  {
+    "parada_id": 2600,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 9.69
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 12.34
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 48.03
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 4.99
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 12.78
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 3.9
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 5.34
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 48.03
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 48.03
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 5.34
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 12.34
+  },
+  {
+    "parada_id": 2601,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 5.34
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 16.39
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 8.82
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 18.05
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 9.39
+  },
+  {
+    "parada_id": 2603,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 16
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 4.7
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 4.7
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 10.97
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 3.72
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 13.59
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 10.58
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 10.58
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 4.7
+  },
+  {
+    "parada_id": 2604,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 10.58
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 4.26
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 7,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 17.7
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 2.28
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 13.65
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 44.3
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 4.26
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 14.14
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 48.22
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 41.99
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 13.3
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 2.28
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 2.28
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 13.3
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 4.26
+  },
+  {
+    "parada_id": 2605,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 13.3
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 19.12
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 10.68
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 19.19
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 9.37
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 19.12
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 11.04
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 10.68
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 19.49
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 19.49
+  },
+  {
+    "parada_id": 2613,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 10.68
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 12.38
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 6.47
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 14.23
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 5.83
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 12.38
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 6.83
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 6.47
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 12.75
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 12.75
+  },
+  {
+    "parada_id": 2614,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 6.47
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 13.06
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 9.3
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 15.96
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 6.95
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 13.06
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 9.66
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 9.3
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 13.43
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 13.43
+  },
+  {
+    "parada_id": 2615,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 9.3
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 8.2
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 16.65
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 8.13
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 17.95
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 8.2
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 16.29
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 16.65
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 7.84
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 7.84
+  },
+  {
+    "parada_id": 2616,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 16.65
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 8.5
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 12.34
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 5.66
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 14.58
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 8.5
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 11.97
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 12.34
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 8.13
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 8.13
+  },
+  {
+    "parada_id": 2617,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 12.34
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 11.36
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 16.58
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 9.08
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 17.79
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 11.36
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 16.22
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 16.58
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 11
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 11
+  },
+  {
+    "parada_id": 2618,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 16.58
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 16.69
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 8.14
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 16.65
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 7.7
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 16.69
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 8.5
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 8.14
+  },
+  {
+    "parada_id": 2619,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 8.14
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 13.39
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 7.99
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 14.9
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 5.4
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 13.39
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 8.36
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 7.99
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 13.76
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 13.76
+  },
+  {
+    "parada_id": 2620,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 7.99
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 19.66
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 14.36
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 21.96
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 13.22
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 19.66
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 14.73
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 14.36
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 20.03
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 20.03
+  },
+  {
+    "parada_id": 2621,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 14.36
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 5.95
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 13.96
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 5.83
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 13.87
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 13.96
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 38.7
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 13.87
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 5.95
+  },
+  {
+    "parada_id": 2622,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 13.96
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 6.42
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 12.49
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 5.37
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 14.93
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 6.42
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 12.13
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 12.49
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 6.05
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 6.05
+  },
+  {
+    "parada_id": 2623,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 12.49
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 11.27
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 17.93
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 10.08
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 17.88
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 11.27
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 17.57
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 32.81
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 17.93
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 10.91
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 10.91
+  },
+  {
+    "parada_id": 2624,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 17.93
+  },
+  {
+    "parada_id": 2625,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 20.27
+  },
+  {
+    "parada_id": 2625,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 20.27
+  },
+  {
+    "parada_id": 2625,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 16.34
+  },
+  {
+    "parada_id": 2625,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 20.65
+  },
+  {
+    "parada_id": 2626,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 12.53
+  },
+  {
+    "parada_id": 2626,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 12.88
+  },
+  {
+    "parada_id": 2627,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 42.87
+  },
+  {
+    "parada_id": 2629,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 12.1
+  },
+  {
+    "parada_id": 2629,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 16.29
+  },
+  {
+    "parada_id": 2630,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 19.12
+  },
+  {
+    "parada_id": 2630,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.17
+  },
+  {
+    "parada_id": 2631,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 17.68
+  },
+  {
+    "parada_id": 2631,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 7.82
+  },
+  {
+    "parada_id": 2635,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 18.54
+  },
+  {
+    "parada_id": 2635,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 28.09
+  },
+  {
+    "parada_id": 2636,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 16.71
+  },
+  {
+    "parada_id": 2636,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 26.49
+  },
+  {
+    "parada_id": 2637,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 15.37
+  },
+  {
+    "parada_id": 2637,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 25.05
+  },
+  {
+    "parada_id": 2639,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 13.34
+  },
+  {
+    "parada_id": 2639,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 13.32
+  },
+  {
+    "parada_id": 2640,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 14.06
+  },
+  {
+    "parada_id": 2640,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 14.05
+  },
+  {
+    "parada_id": 2641,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 11.36
+  },
+  {
+    "parada_id": 2641,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 11.38
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.84
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 9.45
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.84
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.9
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 31.9
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.9
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 47.84
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 9.5
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 31.9
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 47.87
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 47.87
+  },
+  {
+    "parada_id": 2642,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.9
+  },
+  {
+    "parada_id": 2644,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 27.51
+  },
+  {
+    "parada_id": 2644,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 7.43
+  },
+  {
+    "parada_id": 2644,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 27.52
+  },
+  {
+    "parada_id": 2644,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 7.4
+  },
+  {
+    "parada_id": 2645,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 8.05
+  },
+  {
+    "parada_id": 2645,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 8.02
+  },
+  {
+    "parada_id": 2646,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 5.23
+  },
+  {
+    "parada_id": 2646,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 5.2
+  },
+  {
+    "parada_id": 2647,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 8.6
+  },
+  {
+    "parada_id": 2647,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 8.71
+  },
+  {
+    "parada_id": 2648,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 9.17
+  },
+  {
+    "parada_id": 2648,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 11.16
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.28
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.28
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 19.32
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 5.83
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 19.32
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 35.28
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 9.95
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 19.32
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 35.28
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 35.28
+  },
+  {
+    "parada_id": 2649,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 19.32
+  },
+  {
+    "parada_id": 2653,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 11.76
+  },
+  {
+    "parada_id": 2653,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 11.76
+  },
+  {
+    "parada_id": 2653,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 9.4
+  },
+  {
+    "parada_id": 2653,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 9.4
+  },
+  {
+    "parada_id": 2654,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 5.65
+  },
+  {
+    "parada_id": 2654,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 5.65
+  },
+  {
+    "parada_id": 2654,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 8.13
+  },
+  {
+    "parada_id": 2654,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 8.13
+  },
+  {
+    "parada_id": 2655,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 18.9
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.11
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.11
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 21.66
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 4.78
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 28.36
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 21.11
+  },
+  {
+    "parada_id": 2656,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.25
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 25.96
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 25.96
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.52
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.52
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 24.31
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 10.24
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 25.96
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 9.52
+  },
+  {
+    "parada_id": 2657,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 9.52
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.45
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 35.45
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.4
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.4
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 35.37
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 8.36
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 35.45
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 8.4
+  },
+  {
+    "parada_id": 2658,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 8.4
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 39.83
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 39.83
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 37.64
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 10.74
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 39.93
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 40.32
+  },
+  {
+    "parada_id": 2659,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 10.92
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.07
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 47.07
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 19.95
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 19.95
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 44.94
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 16.98
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 19.95
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 47.07
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 47.13
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 20.03
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 47.5
+  },
+  {
+    "parada_id": 2660,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 19.95
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 11.63
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 11.63
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 27.6
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 27.6
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 11.59
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 27.5
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 11.63
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 27.6
+  },
+  {
+    "parada_id": 2661,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 47.61
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 7.65
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 7.65
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 24.24
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 24.24
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 9.41
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 23.47
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 7.65
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 24.24
+  },
+  {
+    "parada_id": 2662,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 24.24
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 8.67
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 8.67
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.74
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.74
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 9.12
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 35.73
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 8.67
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.75
+  },
+  {
+    "parada_id": 2663,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 35.74
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 5.04
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 5.04
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 8.34
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 35.81
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 5.02
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 4.62
+  },
+  {
+    "parada_id": 2664,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 12.51
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 12.51
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 39.58
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 39.58
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 14.75
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 42.26
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 312,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 39.65
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 12.51
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 12.51
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 39.58
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 12.12
+  },
+  {
+    "parada_id": 2665,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 39.58
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 20.82
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 30.89
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 12.52
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 24.82
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 20.82
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 30.73
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 351,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 20.82
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 352,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 20.82
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 30.73
+  },
+  {
+    "parada_id": 2994,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 20.82
+  },
+  {
+    "parada_id": 2995,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 8.39
+  },
+  {
+    "parada_id": 2995,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 8.46
+  },
+  {
+    "parada_id": 2995,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 23.14
+  },
+  {
+    "parada_id": 2996,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 3.56
+  },
+  {
+    "parada_id": 2996,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 5.2
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 43.95
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 44.02
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 43.95
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 5.53
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 5.39
+  },
+  {
+    "parada_id": 2997,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 5.34
+  },
+  {
+    "parada_id": 2998,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 2999,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 25.14
+  },
+  {
+    "parada_id": 2999,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 7.76
+  },
+  {
+    "parada_id": 3000,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 8.8
+  },
+  {
+    "parada_id": 3001,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 12.67
+  },
+  {
+    "parada_id": 3001,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 8.23
+  },
+  {
+    "parada_id": 3066,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 6.15
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 34.1
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 34.1
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 27
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 34.05
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 26.98
+  },
+  {
+    "parada_id": 3068,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 10.37
+  },
+  {
+    "parada_id": 3069,
+    "ruta_id": 356,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "ida",
+    "distancia_metros": 7.83
+  },
+  {
+    "parada_id": 3072,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 9.31
+  },
+  {
+    "parada_id": 3072,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 9.31
+  },
+  {
+    "parada_id": 3783,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 4.2
+  },
+  {
+    "parada_id": 3783,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.17
+  },
+  {
+    "parada_id": 3784,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 4.01
+  },
+  {
+    "parada_id": 3784,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 9.74
+  },
+  {
+    "parada_id": 3786,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 7.47
+  },
+  {
+    "parada_id": 3786,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 2.5
+  },
+  {
+    "parada_id": 3787,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 10.4
+  },
+  {
+    "parada_id": 3787,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 4.52
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 22.17
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 22.17
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 23.84
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 22.17
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 22.17
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 23.84
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 16.13
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 20.6
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 4.36
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 23.84
+  },
+  {
+    "parada_id": 3797,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 3.77
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 17.34
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 17.34
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 17.34
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 17.34
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 23.93
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 15.36
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 17.3
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 6.59
+  },
+  {
+    "parada_id": 3798,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 6.55
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.8
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 21.8
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 8,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "ida",
+    "distancia_metros": 36.76
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 21.8
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 24,
+    "base_id": "SO15",
+    "nombre_ruta": "Mena 2 - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 25,
+    "base_id": "SO16",
+    "nombre_ruta": "Magdalena - Treboles del Sur (Nueva Aurora)",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 32,
+    "base_id": "SO7",
+    "nombre_ruta": "Floresta - San Francisco de Asis",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 33,
+    "base_id": "SO8",
+    "nombre_ruta": "Hospital Militar - Santa Rosa III",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 34,
+    "base_id": "SO9",
+    "nombre_ruta": "Hospital Padre Carollo - Floresta",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 21.8
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 41,
+    "base_id": "SO18",
+    "nombre_ruta": "Santa Barbara - Itchimbia",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 43,
+    "base_id": "SO20",
+    "nombre_ruta": "Santa Rosa - Vicentina",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 36.76
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 16.85
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 20.01
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 269,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 4.95
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 36.76
+  },
+  {
+    "parada_id": 3800,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 4.49
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.58
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 20,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "retorno",
+    "distancia_metros": 31.58
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.58
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 266,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "ida",
+    "distancia_metros": 31.58
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 12.09
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 13.77
+  },
+  {
+    "parada_id": 3887,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 31.58
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 38.66
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 38.66
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 11.55
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 11.55
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 34.59
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 9.5
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 38.72
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 11.57
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 39.09
+  },
+  {
+    "parada_id": 4049,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 11.55
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.85
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 6.85
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 19,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 33.96
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 31,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "retorno",
+    "distancia_metros": 33.96
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 184,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "ida",
+    "distancia_metros": 11.03
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 185,
+    "base_id": "T1",
+    "nombre_ruta": "Guanguiltagua - Estadio Olimpico - Manosca",
+    "sentido": "retorno",
+    "distancia_metros": 36.12
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 6.79
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 315,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 33.94
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 6.42
+  },
+  {
+    "parada_id": 4050,
+    "ruta_id": 333,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "retorno",
+    "distancia_metros": 33.96
+  },
+  {
+    "parada_id": 4062,
+    "ruta_id": 350,
+    "base_id": "S35",
+    "nombre_ruta": "La Joya - Cutuglagua - Universidad Central",
+    "sentido": "ida",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 4062,
+    "ruta_id": 353,
+    "base_id": "S36",
+    "nombre_ruta": "La Victoria - Universidad Central",
+    "sentido": "retorno",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 4062,
+    "ruta_id": 357,
+    "base_id": "S38",
+    "nombre_ruta": "Oriente Quiteño - La Gasca",
+    "sentido": "retorno",
+    "distancia_metros": 6
+  },
+  {
+    "parada_id": 4063,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 21.08
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 34.97
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 29
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 36.11
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 26.52
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 34.97
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 29.36
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 29
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 345,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "retorno",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 346,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "ida",
+    "distancia_metros": 35.34
+  },
+  {
+    "parada_id": 4093,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 29
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 6.28
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 14.3
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 6.24
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 14.26
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 6.28
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 13.94
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 344,
+    "base_id": "S32",
+    "nombre_ruta": "La Clemencia - Camal - Colón A",
+    "sentido": "ida",
+    "distancia_metros": 14.3
+  },
+  {
+    "parada_id": 4103,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 14.3
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 1,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "ida",
+    "distancia_metros": 16.52
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 2,
+    "base_id": "SO10",
+    "nombre_ruta": "La Dolorosa - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 33.4
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 3,
+    "base_id": "SO11",
+    "nombre_ruta": "La Isla - Las Casas",
+    "sentido": "ida",
+    "distancia_metros": 33.4
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 14,
+    "base_id": "SO6",
+    "nombre_ruta": "Cristo Rey - Estadio Olimpico",
+    "sentido": "ida",
+    "distancia_metros": 33.4
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 18,
+    "base_id": "SO1",
+    "nombre_ruta": "Buenaventura de Ch. - Plaza Artigas",
+    "sentido": "retorno",
+    "distancia_metros": 8.52
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 33.4
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 181,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "ida",
+    "distancia_metros": 16.72
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 182,
+    "base_id": "T2",
+    "nombre_ruta": "Vicentina - Floresta - Comuna Alta",
+    "sentido": "retorno",
+    "distancia_metros": 8.6
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 264,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "ida",
+    "distancia_metros": 8.52
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 265,
+    "base_id": "S4",
+    "nombre_ruta": "Musculos y Rieles - Caupicho - UCE",
+    "sentido": "retorno",
+    "distancia_metros": 13.07
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 33.39
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 268,
+    "base_id": "S6",
+    "nombre_ruta": "T Quitumbe - Seminario Mayor",
+    "sentido": "ida",
+    "distancia_metros": 8.6
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 270,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "ida",
+    "distancia_metros": 16.52
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 271,
+    "base_id": "S9",
+    "nombre_ruta": "San Blas - Beaterio - Unión Popular - S. Mayor",
+    "sentido": "retorno",
+    "distancia_metros": 36.54
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 314,
+    "base_id": "S19",
+    "nombre_ruta": "Rocío de Guamaní - UCE - Estadio Olímpico",
+    "sentido": "ida",
+    "distancia_metros": 33.4
+  },
+  {
+    "parada_id": 4104,
+    "ruta_id": 347,
+    "base_id": "S33",
+    "nombre_ruta": "La Clemencia - Camal - Colón B",
+    "sentido": "retorno",
+    "distancia_metros": 8.52
+  },
+  {
+    "parada_id": 4105,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 47.78
+  },
+  {
+    "parada_id": 4105,
+    "ruta_id": 332,
+    "base_id": "S27",
+    "nombre_ruta": "Camal - Hipodromo",
+    "sentido": "ida",
+    "distancia_metros": 9.32
+  },
+  {
+    "parada_id": 4109,
+    "ruta_id": 267,
+    "base_id": "S5",
+    "nombre_ruta": "Forestal Alta - El Inca",
+    "sentido": "retorno",
+    "distancia_metros": 46.72
+  },
+  {
+    "parada_id": 4207,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 17.5
+  },
+  {
+    "parada_id": 4208,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 14.97
+  },
+  {
+    "parada_id": 4209,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 27.84
+  },
+  {
+    "parada_id": 4210,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 10.04
+  },
+  {
+    "parada_id": 4357,
+    "ruta_id": 180,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "ida",
+    "distancia_metros": 5.46
+  },
+  {
+    "parada_id": 4357,
+    "ruta_id": 183,
+    "base_id": "T5",
+    "nombre_ruta": "Gonzalez Suarez EM Carolina EM Pradera - La Primavera",
+    "sentido": "retorno",
+    "distancia_metros": 15.47
+  },
+  {
+    "parada_id": 4357,
+    "ruta_id": 313,
+    "base_id": "S18",
+    "nombre_ruta": "Peralta - San Fernando - Estadio Olímpico",
+    "sentido": "retorno",
+    "distancia_metros": 5.37
+  },
+  {
+    "parada_id": 4556,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 4.23
+  },
+  {
+    "parada_id": 4557,
+    "ruta_id": 35,
+    "base_id": "SO17",
+    "nombre_ruta": "San Vicente de las Casas - Quitumbe",
+    "sentido": "ida",
+    "distancia_metros": 7.16
+  }
+]

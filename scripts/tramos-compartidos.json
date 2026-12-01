@@ -1,0 +1,2370 @@
+[
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 16.554,
+    "porcentaje_ruta_corta": 77.32
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 14.277,
+    "porcentaje_ruta_corta": 59.38
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 12.209,
+    "porcentaje_ruta_corta": 70.4
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 12.146,
+    "porcentaje_ruta_corta": 79.75
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 10.801,
+    "porcentaje_ruta_corta": 87.5
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 10.601,
+    "porcentaje_ruta_corta": 65.14
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 10.473,
+    "porcentaje_ruta_corta": 43.56
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 10.148,
+    "porcentaje_ruta_corta": 46.56
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.982,
+    "porcentaje_ruta_corta": 61.34
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.979,
+    "porcentaje_ruta_corta": 55.65
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 9.572,
+    "porcentaje_ruta_corta": 45.5
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.425,
+    "porcentaje_ruta_corta": 57.91
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.421,
+    "porcentaje_ruta_corta": 54.32
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 9.39,
+    "porcentaje_ruta_corta": 63.25
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "ida",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.377,
+    "porcentaje_ruta_corta": 77.18
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.31,
+    "porcentaje_ruta_corta": 51.93
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.292,
+    "porcentaje_ruta_corta": 38.1
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 9.29,
+    "porcentaje_ruta_corta": 37.89
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 9.206,
+    "porcentaje_ruta_corta": 59.3
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 8.766,
+    "porcentaje_ruta_corta": 45.46
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.564,
+    "porcentaje_ruta_corta": 77.71
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.564,
+    "porcentaje_ruta_corta": 77.71
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "ida",
+    "ruta_b": "S33",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 8.519,
+    "porcentaje_ruta_corta": 68.53
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.463,
+    "porcentaje_ruta_corta": 49.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO11",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 8.303,
+    "porcentaje_ruta_corta": 55.93
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "ida",
+    "ruta_b": "S32",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.24,
+    "porcentaje_ruta_corta": 66.75
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.234,
+    "porcentaje_ruta_corta": 43.11
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 8.195,
+    "porcentaje_ruta_corta": 38.96
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.104,
+    "porcentaje_ruta_corta": 52.2
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.092,
+    "porcentaje_ruta_corta": 46.66
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.092,
+    "porcentaje_ruta_corta": 49.72
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.08,
+    "porcentaje_ruta_corta": 53.99
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 8.076,
+    "porcentaje_ruta_corta": 41.87
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 8.073,
+    "porcentaje_ruta_corta": 37.7
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.938,
+    "porcentaje_ruta_corta": 55.05
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.93,
+    "porcentaje_ruta_corta": 51.08
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.93,
+    "porcentaje_ruta_corta": 51.08
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.93,
+    "porcentaje_ruta_corta": 51.08
+  },
+  {
+    "ruta_a": "SO18",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.93,
+    "porcentaje_ruta_corta": 54.99
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.926,
+    "porcentaje_ruta_corta": 51.06
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.926,
+    "porcentaje_ruta_corta": 54.96
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.676,
+    "porcentaje_ruta_corta": 69.65
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.346,
+    "porcentaje_ruta_corta": 66.65
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.346,
+    "porcentaje_ruta_corta": 66.65
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.346,
+    "porcentaje_ruta_corta": 66.65
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO15",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.342,
+    "porcentaje_ruta_corta": 66.62
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO11",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 7.094,
+    "porcentaje_ruta_corta": 47.79
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 7.083,
+    "porcentaje_ruta_corta": 57.15
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.894,
+    "porcentaje_ruta_corta": 46.06
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.894,
+    "porcentaje_ruta_corta": 46.06
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.894,
+    "porcentaje_ruta_corta": 62.55
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.894,
+    "porcentaje_ruta_corta": 40.04
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 6.781,
+    "porcentaje_ruta_corta": 55.81
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.566,
+    "porcentaje_ruta_corta": 45.32
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.566,
+    "porcentaje_ruta_corta": 45.32
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.566,
+    "porcentaje_ruta_corta": 45.32
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 6.349,
+    "porcentaje_ruta_corta": 31.59
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO10",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 6.008,
+    "porcentaje_ruta_corta": 39.45
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 6.005,
+    "porcentaje_ruta_corta": 41.64
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.916,
+    "porcentaje_ruta_corta": 34.36
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO11",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.88,
+    "porcentaje_ruta_corta": 40.58
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO11",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.817,
+    "porcentaje_ruta_corta": 38.87
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.724,
+    "porcentaje_ruta_corta": 39.51
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.724,
+    "porcentaje_ruta_corta": 29.97
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.678,
+    "porcentaje_ruta_corta": 39.37
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.678,
+    "porcentaje_ruta_corta": 34.89
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.675,
+    "porcentaje_ruta_corta": 32.96
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO15",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.675,
+    "porcentaje_ruta_corta": 51.5
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.675,
+    "porcentaje_ruta_corta": 37.92
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.675,
+    "porcentaje_ruta_corta": 37.92
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.675,
+    "porcentaje_ruta_corta": 37.92
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.503,
+    "porcentaje_ruta_corta": 25.55
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "SO10",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.489,
+    "porcentaje_ruta_corta": 37.88
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.456,
+    "porcentaje_ruta_corta": 35.83
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.456,
+    "porcentaje_ruta_corta": 28.29
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO15",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.348,
+    "porcentaje_ruta_corta": 48.53
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.348,
+    "porcentaje_ruta_corta": 36.91
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.348,
+    "porcentaje_ruta_corta": 36.91
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.348,
+    "porcentaje_ruta_corta": 36.91
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO15",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.218,
+    "porcentaje_ruta_corta": 76.94
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.191,
+    "porcentaje_ruta_corta": 76.54
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.191,
+    "porcentaje_ruta_corta": 76.54
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5.06,
+    "porcentaje_ruta_corta": 23.61
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 5.03,
+    "porcentaje_ruta_corta": 25.03
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 5,
+    "porcentaje_ruta_corta": 33.41
+  },
+  {
+    "ruta_a": "SO17",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.834,
+    "porcentaje_ruta_corta": 24.06
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.741,
+    "porcentaje_ruta_corta": 31.93
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.74,
+    "porcentaje_ruta_corta": 43.01
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "SO15",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.616,
+    "porcentaje_ruta_corta": 68.06
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 26.53
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 25.66
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 29.64
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 26.72
+  },
+  {
+    "ruta_a": "SO18",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 31.91
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.601,
+    "porcentaje_ruta_corta": 28.27
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.51,
+    "porcentaje_ruta_corta": 30.38
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.509,
+    "porcentaje_ruta_corta": 21.06
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.509,
+    "porcentaje_ruta_corta": 20.07
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.336,
+    "porcentaje_ruta_corta": 30.07
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.305,
+    "porcentaje_ruta_corta": 19.97
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.216,
+    "porcentaje_ruta_corta": 27.68
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.216,
+    "porcentaje_ruta_corta": 28.4
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.216,
+    "porcentaje_ruta_corta": 21.86
+  },
+  {
+    "ruta_a": "SO17",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.216,
+    "porcentaje_ruta_corta": 20.98
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 4.136,
+    "porcentaje_ruta_corta": 30.52
+  },
+  {
+    "ruta_a": "S35",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 4.063,
+    "porcentaje_ruta_corta": 21.15
+  },
+  {
+    "ruta_a": "S35",
+    "sentido_a": "retorno",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.787,
+    "porcentaje_ruta_corta": 21.03
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 3.767,
+    "porcentaje_ruta_corta": 28.49
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.655,
+    "porcentaje_ruta_corta": 24
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 3.625,
+    "porcentaje_ruta_corta": 18.98
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO15",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.53,
+    "porcentaje_ruta_corta": 52.04
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.429,
+    "porcentaje_ruta_corta": 25.3
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.429,
+    "porcentaje_ruta_corta": 25.3
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 3.385,
+    "porcentaje_ruta_corta": 15.7
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.36,
+    "porcentaje_ruta_corta": 15.42
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 30.24
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO18",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.333,
+    "porcentaje_ruta_corta": 24.59
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 3.257,
+    "porcentaje_ruta_corta": 15.21
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 3.064,
+    "porcentaje_ruta_corta": 23.33
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.936,
+    "porcentaje_ruta_corta": 22.21
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.936,
+    "porcentaje_ruta_corta": 22.21
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.936,
+    "porcentaje_ruta_corta": 43.29
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.936,
+    "porcentaje_ruta_corta": 22.21
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.936,
+    "porcentaje_ruta_corta": 22.21
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.846,
+    "porcentaje_ruta_corta": 13.53
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.786,
+    "porcentaje_ruta_corta": 21.07
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.743,
+    "porcentaje_ruta_corta": 22.22
+  },
+  {
+    "ruta_a": "S33",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.743,
+    "porcentaje_ruta_corta": 22.07
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO10",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.735,
+    "porcentaje_ruta_corta": 18.87
+  },
+  {
+    "ruta_a": "T2",
+    "sentido_a": "ida",
+    "ruta_b": "T2",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.723,
+    "porcentaje_ruta_corta": 36.15
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.584,
+    "porcentaje_ruta_corta": 17.92
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.584,
+    "porcentaje_ruta_corta": 17.92
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.584,
+    "porcentaje_ruta_corta": 17.92
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.552,
+    "porcentaje_ruta_corta": 37.63
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.508,
+    "porcentaje_ruta_corta": 20.65
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.497,
+    "porcentaje_ruta_corta": 18.46
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.496,
+    "porcentaje_ruta_corta": 20.14
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.205,
+    "porcentaje_ruta_corta": 14.48
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.205,
+    "porcentaje_ruta_corta": 11.43
+  },
+  {
+    "ruta_a": "SO17",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.193,
+    "porcentaje_ruta_corta": 16.58
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.149,
+    "porcentaje_ruta_corta": 8.55
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "SO11",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 2.134,
+    "porcentaje_ruta_corta": 14.37
+  },
+  {
+    "ruta_a": "S33",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.047,
+    "porcentaje_ruta_corta": 16.51
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 2.04,
+    "porcentaje_ruta_corta": 9.7
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.99,
+    "porcentaje_ruta_corta": 14.68
+  },
+  {
+    "ruta_a": "T5",
+    "sentido_a": "ida",
+    "ruta_b": "T5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.934,
+    "porcentaje_ruta_corta": 31.27
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.764,
+    "porcentaje_ruta_corta": 14.23
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.746,
+    "porcentaje_ruta_corta": 11.76
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.728,
+    "porcentaje_ruta_corta": 14.22
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.69,
+    "porcentaje_ruta_corta": 12.49
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.591,
+    "porcentaje_ruta_corta": 13.09
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.591,
+    "porcentaje_ruta_corta": 11.76
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.579,
+    "porcentaje_ruta_corta": 12.74
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.531,
+    "porcentaje_ruta_corta": 12.6
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.484,
+    "porcentaje_ruta_corta": 21.89
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.484,
+    "porcentaje_ruta_corta": 21.89
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "retorno",
+    "ruta_b": "S4",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.41,
+    "porcentaje_ruta_corta": 10.67
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.41,
+    "porcentaje_ruta_corta": 10.67
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.394,
+    "porcentaje_ruta_corta": 10.31
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.394,
+    "porcentaje_ruta_corta": 10.31
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.199,
+    "porcentaje_ruta_corta": 6.92
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.199,
+    "porcentaje_ruta_corta": 8.32
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 1.125,
+    "porcentaje_ruta_corta": 5.01
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.123,
+    "porcentaje_ruta_corta": 7.23
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "SO15",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.119,
+    "porcentaje_ruta_corta": 16.5
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.061,
+    "porcentaje_ruta_corta": 4.35
+  },
+  {
+    "ruta_a": "T1",
+    "sentido_a": "ida",
+    "ruta_b": "T1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 1.044,
+    "porcentaje_ruta_corta": 25.05
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.936,
+    "porcentaje_ruta_corta": 5.75
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S1",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.804,
+    "porcentaje_ruta_corta": 5.93
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.766,
+    "porcentaje_ruta_corta": 5.79
+  },
+  {
+    "ruta_a": "S35",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.758,
+    "porcentaje_ruta_corta": 3.15
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.73,
+    "porcentaje_ruta_corta": 4.07
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.73,
+    "porcentaje_ruta_corta": 4.24
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.618,
+    "porcentaje_ruta_corta": 4.56
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.618,
+    "porcentaje_ruta_corta": 4.56
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.603,
+    "porcentaje_ruta_corta": 4.56
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.545,
+    "porcentaje_ruta_corta": 2.22
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S19",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.511,
+    "porcentaje_ruta_corta": 2.1
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.496,
+    "porcentaje_ruta_corta": 3.19
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.464,
+    "porcentaje_ruta_corta": 2.13
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.425,
+    "porcentaje_ruta_corta": 3.22
+  },
+  {
+    "ruta_a": "SO18",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.425,
+    "porcentaje_ruta_corta": 3.22
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.424,
+    "porcentaje_ruta_corta": 3.23
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.412,
+    "porcentaje_ruta_corta": 3.31
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.389,
+    "porcentaje_ruta_corta": 3.15
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.359,
+    "porcentaje_ruta_corta": 2.72
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.359,
+    "porcentaje_ruta_corta": 2.89
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO11",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.349,
+    "porcentaje_ruta_corta": 2.33
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO9",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.349,
+    "porcentaje_ruta_corta": 2.29
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.338,
+    "porcentaje_ruta_corta": 2.55
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO15",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.97
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO16",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO8",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.27
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "SO20",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.328,
+    "porcentaje_ruta_corta": 2.15
+  },
+  {
+    "ruta_a": "S35",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.298,
+    "porcentaje_ruta_corta": 1.19
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.297,
+    "porcentaje_ruta_corta": 1.21
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.29,
+    "porcentaje_ruta_corta": 2
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.29,
+    "porcentaje_ruta_corta": 1.94
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.29,
+    "porcentaje_ruta_corta": 2.63
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.29,
+    "porcentaje_ruta_corta": 1.52
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.285,
+    "porcentaje_ruta_corta": 1.58
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.277,
+    "porcentaje_ruta_corta": 2.05
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "retorno",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.267,
+    "porcentaje_ruta_corta": 1.09
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.23,
+    "porcentaje_ruta_corta": 1.33
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "SO7",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.17,
+    "porcentaje_ruta_corta": 0.95
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.168,
+    "porcentaje_ruta_corta": 1.1
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.168,
+    "porcentaje_ruta_corta": 0.87
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S19",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.152,
+    "porcentaje_ruta_corta": 0.72
+  },
+  {
+    "ruta_a": "S36",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.147,
+    "porcentaje_ruta_corta": 0.82
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.142,
+    "porcentaje_ruta_corta": 1.17
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.142,
+    "porcentaje_ruta_corta": 1.15
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "retorno",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.142,
+    "porcentaje_ruta_corta": 0.79
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.137,
+    "porcentaje_ruta_corta": 0.65
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.137,
+    "porcentaje_ruta_corta": 0.61
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "retorno",
+    "ruta_b": "S35",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.13,
+    "porcentaje_ruta_corta": 0.6
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.113,
+    "porcentaje_ruta_corta": 0.54
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.108,
+    "porcentaje_ruta_corta": 0.8
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S36",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.104,
+    "porcentaje_ruta_corta": 0.41
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.102,
+    "porcentaje_ruta_corta": 0.57
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.099,
+    "porcentaje_ruta_corta": 0.68
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.099,
+    "porcentaje_ruta_corta": 0.52
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.093,
+    "porcentaje_ruta_corta": 0.69
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.089,
+    "porcentaje_ruta_corta": 0.73
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.084,
+    "porcentaje_ruta_corta": 0.38
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.076,
+    "porcentaje_ruta_corta": 0.35
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.076,
+    "porcentaje_ruta_corta": 0.61
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.069,
+    "porcentaje_ruta_corta": 0.56
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.065,
+    "porcentaje_ruta_corta": 0.49
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO18",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.064,
+    "porcentaje_ruta_corta": 0.48
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.059,
+    "porcentaje_ruta_corta": 0.49
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S32",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.059,
+    "porcentaje_ruta_corta": 0.49
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.049,
+    "porcentaje_ruta_corta": 0.23
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.049,
+    "porcentaje_ruta_corta": 0.2
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.047,
+    "porcentaje_ruta_corta": 0.22
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S27",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.046,
+    "porcentaje_ruta_corta": 0.35
+  },
+  {
+    "ruta_a": "S18",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.046,
+    "porcentaje_ruta_corta": 0.37
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.044,
+    "porcentaje_ruta_corta": 0.33
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.044,
+    "porcentaje_ruta_corta": 0.4
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.044,
+    "porcentaje_ruta_corta": 0.33
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.044,
+    "porcentaje_ruta_corta": 0.33
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S1",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.044,
+    "porcentaje_ruta_corta": 0.33
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.04,
+    "porcentaje_ruta_corta": 0.18
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.039,
+    "porcentaje_ruta_corta": 0.19
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.039,
+    "porcentaje_ruta_corta": 0.18
+  },
+  {
+    "ruta_a": "S9",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.039,
+    "porcentaje_ruta_corta": 0.19
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.038,
+    "porcentaje_ruta_corta": 0.29
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S18",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.034,
+    "porcentaje_ruta_corta": 0.16
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.032,
+    "porcentaje_ruta_corta": 0.21
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.032,
+    "porcentaje_ruta_corta": 0.21
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.032,
+    "porcentaje_ruta_corta": 0.16
+  },
+  {
+    "ruta_a": "SO17",
+    "sentido_a": "ida",
+    "ruta_b": "S9",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.032,
+    "porcentaje_ruta_corta": 0.16
+  },
+  {
+    "ruta_a": "SO10",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.031,
+    "porcentaje_ruta_corta": 0.25
+  },
+  {
+    "ruta_a": "SO11",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.031,
+    "porcentaje_ruta_corta": 0.25
+  },
+  {
+    "ruta_a": "SO6",
+    "sentido_a": "retorno",
+    "ruta_b": "S33",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.031,
+    "porcentaje_ruta_corta": 0.25
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.027,
+    "porcentaje_ruta_corta": 0.12
+  },
+  {
+    "ruta_a": "SO15",
+    "sentido_a": "ida",
+    "ruta_b": "S36",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.027,
+    "porcentaje_ruta_corta": 0.39
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "SO17",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.025,
+    "porcentaje_ruta_corta": 0.14
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.02,
+    "porcentaje_ruta_corta": 0.15
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "retorno",
+    "ruta_b": "S35",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.02,
+    "porcentaje_ruta_corta": 0.16
+  },
+  {
+    "ruta_a": "S33",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.02,
+    "porcentaje_ruta_corta": 0.16
+  },
+  {
+    "ruta_a": "S27",
+    "sentido_a": "retorno",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.018,
+    "porcentaje_ruta_corta": 0.14
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.018,
+    "porcentaje_ruta_corta": 0.15
+  },
+  {
+    "ruta_a": "S33",
+    "sentido_a": "retorno",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.018,
+    "porcentaje_ruta_corta": 0.15
+  },
+  {
+    "ruta_a": "SO7",
+    "sentido_a": "retorno",
+    "ruta_b": "S5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.015,
+    "porcentaje_ruta_corta": 0.08
+  },
+  {
+    "ruta_a": "SO8",
+    "sentido_a": "retorno",
+    "ruta_b": "S5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.015,
+    "porcentaje_ruta_corta": 0.1
+  },
+  {
+    "ruta_a": "SO9",
+    "sentido_a": "retorno",
+    "ruta_b": "S5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.015,
+    "porcentaje_ruta_corta": 0.09
+  },
+  {
+    "ruta_a": "SO20",
+    "sentido_a": "retorno",
+    "ruta_b": "S5",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.015,
+    "porcentaje_ruta_corta": 0.09
+  },
+  {
+    "ruta_a": "S5",
+    "sentido_a": "retorno",
+    "ruta_b": "S18",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.015,
+    "porcentaje_ruta_corta": 0.07
+  },
+  {
+    "ruta_a": "S32",
+    "sentido_a": "retorno",
+    "ruta_b": "S38",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.011,
+    "porcentaje_ruta_corta": 0.09
+  },
+  {
+    "ruta_a": "S33",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.011,
+    "porcentaje_ruta_corta": 0.09
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "retorno",
+    "ruta_b": "S5",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.007,
+    "porcentaje_ruta_corta": 0.03
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.006,
+    "porcentaje_ruta_corta": 0.03
+  },
+  {
+    "ruta_a": "S4",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.006,
+    "porcentaje_ruta_corta": 0.03
+  },
+  {
+    "ruta_a": "S6",
+    "sentido_a": "ida",
+    "ruta_b": "S6",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.006,
+    "porcentaje_ruta_corta": 0.04
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.006,
+    "porcentaje_ruta_corta": 0.02
+  },
+  {
+    "ruta_a": "S19",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.006,
+    "porcentaje_ruta_corta": 0.03
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S5",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0.001,
+    "porcentaje_ruta_corta": 0
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S35",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0.001,
+    "porcentaje_ruta_corta": 0
+  },
+  {
+    "ruta_a": "SO1",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0,
+    "porcentaje_ruta_corta": 0
+  },
+  {
+    "ruta_a": "SO16",
+    "sentido_a": "ida",
+    "ruta_b": "S38",
+    "sentido_b": "ida",
+    "kilometros_compartidos": 0,
+    "porcentaje_ruta_corta": 0
+  },
+  {
+    "ruta_a": "S1",
+    "sentido_a": "ida",
+    "ruta_b": "S27",
+    "sentido_b": "retorno",
+    "kilometros_compartidos": 0,
+    "porcentaje_ruta_corta": 0
+  }
+]

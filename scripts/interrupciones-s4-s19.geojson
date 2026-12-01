@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "entre_segmentos": "1-2",
+        "distancia_m": 25.61
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -78.51947100017784,
+            -0.24597799976053492
+          ],
+          [
+            -78.51938100037137,
+            -0.2457659998730514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "entre_segmentos": "2-3",
+        "distancia_m": 56.8
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -78.51936899972924,
+            -0.24573099966138423
+          ],
+          [
+            -78.51919700043939,
+            -0.24525000009258288
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "entre_segmentos": "3-4",
+        "distancia_m": 17.43
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -78.52662000008273,
+            -0.23632399998368603
+          ],
+          [
+            -78.52657800000065,
+            -0.23617299983039314
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "entre_segmentos": "4-5",
+        "distancia_m": 102.86
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -78.50202800005133,
+            -0.2038269998466442
+          ],
+          [
+            -78.5017459998593,
+            -0.20294599992367487
+          ]
+        ]
+      }
+    }
+  ]
+}
