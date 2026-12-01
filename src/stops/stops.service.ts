@@ -64,6 +64,9 @@ export class StopsService {
       address: data.address,
       description: data.description,
       isActive: data.isActive ?? true,
+      latitude: data.latitude !== undefined ? String(data.latitude) : null,
+      longitude: data.longitude !== undefined ? String(data.longitude) : null,
+
       
     });
 
