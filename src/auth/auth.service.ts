@@ -4,6 +4,8 @@ import { UsersService } from '../users/users.service.js';
 import * as bcrypt from 'bcrypt';
 import { JwtService } from '@nestjs/jwt';
 import { access } from 'fs';
+import { ConflictException } from '@nestjs/common';
+import { RegisterDto } from './register.dto.js';
 
 @Injectable()
 export class AuthService {
@@ -44,4 +46,30 @@ export class AuthService {
             access_token : token,
         };
     }
+
+    async register(body: RegisterDto) {
+    const existingUser = await this.userService.findByEmail(body.email);
+
+    if (existingUser) {
+        throw new ConflictException('El correo ya está registrado');
+    }
+
+    const user = await this.userService.createUser(
+        body.name,
+        body.lastname,
+        body.email,
+        body.password
+    );
+
+    return {
+        message: 'Registro exitoso',
+        user: {
+            id: user.id,
+            name: user.name,
+            lastname: user.lastname,
+            email: user.email,
+            role: user.role,
+        },
+    };
+}
 }
