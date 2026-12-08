@@ -4,8 +4,6 @@ import { Repository } from 'typeorm';
 import * as bcrypt from 'bcrypt';
 import { User } from './entities/user.entity.js';
 
-
-
 @Injectable()
 export class UsersService implements OnModuleInit{
   constructor(
@@ -67,7 +65,8 @@ export class UsersService implements OnModuleInit{
             id : savedUser.id,
             name : savedUser.name,
             lastname : savedUser.lastname,
-            email : savedUser.email
+            email : savedUser.email,
+            role: savedUser.role,
         };
     }
     
