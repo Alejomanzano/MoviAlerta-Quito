@@ -37,6 +37,7 @@ export class AuthService {
         const payload = {
             sub: user.id,
             email : user.email,
+            role: user.role,
         };
 
         const token = await this.jwtService.signAsync(payload);
@@ -44,6 +45,13 @@ export class AuthService {
         return{
             message: 'Inicio Exitoso',
             access_token : token,
+            user: {
+                id: user.id,
+                name: user.name,
+                lastname: user.lastname,
+                email: user.email,
+                role: user.role,
+            },
         };
     }
 

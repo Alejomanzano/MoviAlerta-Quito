@@ -3,14 +3,19 @@ import { RoutesService } from './routes.service.js';
 import { JwtAuthGuard } from '../auth/jwt-auth.guard.js';
 import { CreateRouteDto } from './dto/create-route.dto.js';
 import { UpdateRouteDto } from './dto/update-route.dto.js';
+import { Roles } from '../auth/decorators/roles.decorator.js';
+import { RolesGuard } from '../auth/guards/roles.guards.js';
 
 @Controller('routes')
-@UseGuards(JwtAuthGuard)
+@UseGuards(JwtAuthGuard, RolesGuard)
+@Roles('administrador')
 export class RoutesController {
 
     constructor(private readonly routesService: RoutesService){}
 
     @Post()
+    @UseGuards(JwtAuthGuard, RolesGuard)
+    @Roles('administrador')
     create(@Body()data: CreateRouteDto){
         return this.routesService.create(data);
     }
