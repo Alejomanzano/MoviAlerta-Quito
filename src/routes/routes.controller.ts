@@ -32,6 +32,7 @@ export class RoutesController {
     
     @Put(':id')
     @UseGuards(JwtAuthGuard, RolesGuard)
+    @Roles('administrador')
     update(
         @Param('id', ParseIntPipe) id: number,
         @Body() data: UpdateRouteDto,

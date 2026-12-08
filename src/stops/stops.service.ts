@@ -131,7 +131,7 @@ export class StopsService {
 
       if(!route){
       throw new NotFoundException(
-        'La ura seleccionada no existe'
+        'La Ruta seleccionada no existe'
       );
     }
 
@@ -172,7 +172,10 @@ export class StopsService {
   Object.assign(stop, {
     name: data.name ?? stop.name, 
     address: data.address ?? stop.address,
+    description: data.description ?? stop.isActive,
     isActive: data.isActive ?? stop.isActive,
+    latitude: data.latitude !== undefined ? String(data.latitude) : stop.latitude,
+    longitude: data.longitude !== undefined ? String(data.longitude) : stop.longitude,
   });
 
   await this.stopRepository.save(stop);
