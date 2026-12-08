@@ -1,5 +1,6 @@
 
 const API_URL = "https://movialerta-quito.onrender.com";
+console.log("AUTH.JS CARGADO CORRECTAMENTE");
 
 // Mostrar mensajes al usuario
 function mostrarMensaje(mensaje) {
@@ -12,6 +13,7 @@ const formularioRegistro = document.getElementById("register-form");
 if (formularioRegistro) {
     formularioRegistro.addEventListener("submit", async (evento) => {
         evento.preventDefault();
+        console.log("BOTÓN CREAR CUENTA PRESIONADO");
 
         const nombre = document.getElementById("reg-nombres").value.trim();
         const apellido = document.getElementById("reg-apellidos").value.trim();
@@ -125,51 +127,39 @@ if (formularioLogin) {
 // INDICADOR DE SEGURIDAD DE CONTRASEÑA
 
 
+
 const campoPasswordRegistro = document.getElementById("reg-password");
 const barraSeguridad = document.getElementById("password-strength");
 const textoSeguridad = document.getElementById("strength-text");
 
 if (campoPasswordRegistro && barraSeguridad && textoSeguridad) {
-
     campoPasswordRegistro.addEventListener("input", () => {
         const password = campoPasswordRegistro.value;
 
-        // Si el campo está vacío
         if (password.length === 0) {
             barraSeguridad.dataset.level = "0";
             textoSeguridad.textContent = "—";
             return;
         }
 
-        let puntos = 0;
+        let nivel = 1;
+        let texto = "Baja";
 
-        // Evaluar características de la contraseña
-        if (password.length >= 8) puntos++;
-        if (password.length >= 12) puntos++;
-        if (/[a-z]/.test(password) && /[A-Z]/.test(password)) puntos++;
-        if (/[0-9]/.test(password)) puntos++;
-        if (/[^a-zA-Z0-9]/.test(password)) puntos++;
-
-        // Determinar nivel
-        let nivel;
-        let texto;
-
-        if (puntos <= 2) {
-            nivel = 1;
-            texto = "Baja";
-        } else if (puntos <= 4) {
+        if (password.length >= 6) {
             nivel = 2;
             texto = "Media";
-        } else {
+        }
+
+        if (password.length >= 10) {
             nivel = 3;
             texto = "Alta";
         }
 
-        // Actualizar barra y texto
         barraSeguridad.dataset.level = nivel;
         textoSeguridad.textContent = texto;
     });
 }
+
 
 
 // ============================================
