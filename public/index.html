@@ -1,424 +1,316 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MoviAlerta Quito - Plataforma de movilidad urbana">
-    <title>MoviAlerta Quito | Movilidad Urbana</title>
-    <link rel="stylesheet" href="css/admin.css">
-</head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MoviAlerta Quito</title>
 
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tu CSS -->
+  <link rel="stylesheet" href="css/Index.css" />
+</head>
 <body>
 
-    <!-- =================================
-         SELECCIÓN DE ACCESO
-    ================================== -->
+  <!-- =====================================================
+       HEADER (barra de navegación superior)
+       ===================================================== -->
+  <header class="header">
+    <div class="header__inner">
 
-    <section id="login" class="pantalla-acceso">
+      <!-- Logo (ícono + nombre) -->
+      <a href="#inicio" class="logo">
+        <span class="logo__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="15" r=".5"/><circle cx="15" cy="15" r=".5"/><path d="M7 18v2M17 18v2"/></svg>
+        </span>
+        <span class="logo__text">
+            <span class="logo__name">Movi<span class="logo__name--red">Alerta</span></span>
+            <span class="logo__city">QUITO</span>
+        </span>
+        </a>
 
-        <div class="marca">
-            <h1>
-                <span class="marca-azul">Movi</span><span class="marca-rojo">Alerta</span>
-                <span class="marca-azul">Quito</span>
-            </h1>
-            <p>PLATAFORMA DE MOVILIDAD URBANA</p>
-        </div>
+      <!-- Menú de navegación (links) -->
+      <nav class="nav">
+        <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+        <a href="#planificar" class="nav__link">Planificar viaje</a>
+        <a href="#incidencias" class="nav__link">Incidencias</a>
+        <a href="#como-funciona" class="nav__link">¿Cómo funciona?</a>
+      </nav>
 
-        <div class="bienvenida">
-            <h2>Bienvenido a MoviAlerta Quito</h2>
-            <p>Selecciona cómo deseas ingresar a nuestra plataforma.</p>
-        </div>
+      <!-- Botones de sesión -->
+      <div class="header__actions">
+        <button id="btn-login" class="btn btn--outline" type="button">Iniciar sesión</button>
+        <button id="btn-register" class="btn btn--primary" type="button">Registrarse</button>
+      </div>
 
-        <div class="accesos">
+    </div>
+  </header>
 
-            <article class="acceso-card administrador">
-                <div class="acceso-icono">⚙️</div>
-                <h3>Administrador</h3>
-                <p>
-                    Accede al panel de administración para gestionar
-                    rutas, paradas, conexiones e incidencias.
-                </p>
-                <button type="button" id="btnAdministrador">
-                    Ingresar como administrador
-                </button>
-            </article>
+  <main>
 
-            <article class="acceso-card usuario">
-                <div class="acceso-icono">🚌</div>
-                <h3>Usuario</h3>
-                <p>
-                    Consulta información de movilidad, planifica
-                    tus viajes y reporta incidencias.
-                </p>
-                <button type="button" id="btnUsuario">
-                    Ingresar como usuario
-                </button>
-            </article>
+    <!--HERO (sección principal con imagen de fondo)
+         IMAGEN: images/hero-bus.jpg  (se define en styles.css, clase .hero)-->
+    <section class="hero" id="inicio">
+      <div class="hero__overlay"></div> <!-- Capa oscura sobre la imagen -->
 
-        </div>
+      <div class="hero__inner">
 
-        <footer class="pie-acceso">
-            MoviAlerta Quito · Movilidad para todos
-        </footer>
+        <!-- Columna izquierda: textos y botones -->
+        <div class="hero__content">
 
-    </section>
+          <!-- Etiqueta pequeña (badge) -->
+          <span class="badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><path d="M7 18v2M17 18v2"/></svg>
+            MOVILIDAD URBANA · QUITO
+          </span>
 
+          <!-- Título principal -->
+          <h1 class="hero__title">
+            Muévete por Quito con más información <span class="hero__title--accent">y seguridad</span>
+          </h1>
 
-    <!-- =================================
-         LOGIN ADMINISTRADOR
-    ================================== -->
+          <!-- Descripción -->
+          <p class="hero__text">
+            Planifica tus viajes, consulta incidencias y encuentra alternativas para llegar a tu destino.
+          </p>
 
-    <section id="loginAdministrador" class="pantalla-login" hidden>
-
-        <button type="button" id="volverAccesos" class="btn-volver">
-            ← Volver a los accesos
-        </button>
-
-        <div class="login-contenido">
-            <div class="login-icono">⚙️</div>
-
-            <h2>Acceso de administrador</h2>
-            <p>Ingresa tus credenciales para continuar.</p>
-
-            <form id="formLogin">
-
-                <label for="email">Correo electrónico</label>
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="correo@ejemplo.com"
-                    required
-                >
-
-                <label for="password">Contraseña</label>
-                <input
-                    type="password"
-                    id="password"
-                    placeholder="Ingresa tu contraseña"
-                    required
-                >
-
-                <button type="submit">
-                    Iniciar sesión
-                </button>
-
-            </form>
-        </div>
-
-    </section>
-
-
-    <!-- =================================
-         PORTAL DE USUARIO
-    ================================== -->
-
-    <section id="loginUsuario" class="portal-usuario" hidden>
-
-        <button type="button" id="volverAccesosUsuario" class="btn-volver">
-            ← Volver a los accesos
-        </button>
-
-        <div class="portal-usuario-contenido">
-
-            <div class="marca">
-                <h1>
-                    <span class="marca-azul">Movi</span><span class="marca-rojo">Alerta</span>
-                    <span class="marca-azul">Quito</span>
-                </h1>
-                <p>MUÉVETE POR QUITO</p>
-            </div>
-
-            <h2>Tu movilidad, más sencilla</h2>
-
-            <p>
-                Estamos preparando tu espacio para consultar rutas,
-                planificar viajes y reportar incidencias.
-            </p>
-
-            <button type="button" id="btnEntrarUsuario">
-                Continuar como usuario
+          <!-- Botones de acción -->
+          <div class="hero__buttons">
+            <button id="btn-planificar" class="btn btn--primary btn--lg" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg>
+              Planificar mi viaje
+              <span aria-hidden="true">→</span>
             </button>
+            <button id="btn-incidencias" class="btn btn--danger btn--lg" type="button">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+              Consultar incidencias
+            </button>
+          </div>
 
+          <!-- Nota informativa (texto actualizado) -->
+          <p class="hero__note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            Regístrate o inicia sesión para acceder a las funcionalidades de MoviAlerta Quito y mejorar tu experiencia de movilidad
+          </p>
         </div>
 
+        <!-- Columna derecha (abajo): TARJETA "¿A dónde vas hoy?" -->
+        <aside class="trip-card">
+          <h2 class="trip-card__title">¿A dónde vas hoy?</h2>
+
+          <!-- Campo ORIGEN -->
+          <div class="trip-card__field">
+            <span class="trip-card__dot"></span> <!-- Círculo azul -->
+            <input type="text" id="origen" placeholder="Origen" />
+          </div>
+
+          <!-- Campo DESTINO -->
+          <div class="trip-card__field">
+            <svg class="trip-card__pin" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <input type="text" id="destino" placeholder="Destino" />
+          </div>
+
+          <!-- Botón buscar rutas -->
+          <button id="btn-buscar-rutas" class="btn btn--primary btn--block" type="button">
+            Buscar rutas <span aria-hidden="true">→</span>
+          </button>
+        </aside>
+
+      </div>
+
+      <!-- Etiqueta de ubicación (esquina inferior izquierda del hero) -->
+      
     </section>
 
 
-    <!-- =================================
-         PANEL ADMINISTRATIVO
-    ================================== -->
+    <!-- SECCIÓN FUNCIONALIDADES (3 tarjetas)-->
+    <section class="features" id="planificar">
+      <div class="container">
 
-    <main id="administracion" hidden>
+        <!-- Encabezado de la sección -->
+        <div class="section-head">
+          <span class="eyebrow"><span class="eyebrow__line"></span> FUNCIONALIDADES <span class="eyebrow__line"></span></span>
+          <h2 class="section-head__title">Tu viaje, mejor informado</h2>
+          <p class="section-head__text">Herramientas para moverte en transporte público por Quito.</p>
+        </div>
 
-        <header class="header">
+        <!-- Contenedor de tarjetas (grid de 3 columnas) -->
+        <div class="features__grid">
 
-            <div>
-                <h1>
-                    <span class="marca-azul">Movi</span><span class="marca-rojo">Alerta</span>
-                    <span class="marca-azul">Quito</span>
-                </h1>
-                <p>Panel de administración · Gestión de movilidad urbana</p>
+          <!-- Tarjeta 1: Planifica tu viaje -->
+          <article class="card">
+            <div class="card__icon card__icon--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg>
             </div>
+            <h3 class="card__title">Planifica tu viaje</h3>
+            <p class="card__text">Encuentra rutas de transporte público entre tu origen y destino.</p>
+            <a href="#" id="link-planificar" class="card__link card__link--blue">Planificar viaje →</a>
+          </article>
 
-            <button type="button" id="btnCerrarSesion">
-                Cerrar sesión
-            </button>
-
-        </header>
-
-
-        <!-- RESUMEN -->
-
-        <section class="dashboard">
-
-            <h2>Panel general</h2>
-            <p>Resumen de la información registrada en el sistema.</p>
-
-            <div class="modulos">
-
-                <article class="card">
-                    <h2>Rutas registradas</h2>
-                    <strong id="totalRutas">0</strong>
-                    <span>Rutas disponibles en el sistema</span>
-                </article>
-
-                <article class="card">
-                    <h2>Paradas registradas</h2>
-                    <strong id="totalParadas">0</strong>
-                    <span>Paradas registradas en el sistema</span>
-                </article>
-
-                <article class="card">
-                    <h2>Incidencias registradas</h2>
-                    <strong id="totalIncidencias">0</strong>
-                    <span>Reportes almacenados</span>
-                </article>
-
+          <!-- Tarjeta 2: Consulta incidencias -->
+          <article class="card" id="incidencias">
+            <div class="card__icon card__icon--red">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
             </div>
+            <h3 class="card__title">Consulta incidencias</h3>
+            <p class="card__text">Conoce los problemas y cambios que pueden afectar tu recorrido.</p>
+            <a href="#" id="link-incidencias" class="card__link card__link--red">Consultar incidencias →</a>
+          </article>
 
-        </section>
-
-
-        <!-- MENSAJES -->
-
-        <div id="mensaje" role="status" aria-live="polite"></div>
-
-
-        <!-- =================================
-             GESTIÓN DE RUTAS
-        ================================== -->
-
-        <section class="card">
-
-            <h2>Gestión de rutas</h2>
-            <p>Registra y consulta las rutas de transporte.</p>
-
-            <form id="formRuta">
-
-                <label for="codigoRuta">Código de ruta</label>
-                <input
-                    type="text"
-                    id="codigoRuta"
-                    placeholder="Ejemplo: R001"
-                    required
-                >
-
-                <label for="nombreRuta">Nombre de ruta</label>
-                <input
-                    type="text"
-                    id="nombreRuta"
-                    placeholder="Nombre de la ruta"
-                    required
-                >
-
-                <button type="submit">Registrar ruta</button>
-
-            </form>
-
-            <div id="listaRutas"></div>
-            <div class="visualizador-rutas">
-
-                <h3>Visualización del recorrido</h3>
-                <p>Selecciona una ruta para observar su recorrido y las paradas asociadas.</p>
-
-                <label for="rutaMapaAdmin">Seleccionar ruta</label>
-                <select id="rutaMapaAdmin">
-                    <option value="">Selecciona una ruta</option>
-                </select>
-
-                <div id="mapaRutaAdmin">
-                    <p>Selecciona una ruta para visualizar su recorrido.</p>
-                </div>
-
+          <!-- Tarjeta 3: Reporta incidencias -->
+          <article class="card">
+            <div class="card__icon card__icon--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M12 9v6M9 12h6"/></svg>
             </div>
+            <h3 class="card__title">Reporta incidencias</h3>
+            <p class="card__text">Comparte lo que ocurre en tu ruta y ayuda a otros ciudadanos a tomar mejores decisiones.</p>
+            <a href="#" id="link-reportar" class="card__link card__link--blue">Cómo participar →</a>
+          </article>
 
-        </section>
-
-
-        <!-- =================================
-             GESTIÓN DE PARADAS
-        ================================== -->
-
-        <section class="card">
-
-            <h2>Gestión de paradas</h2>
-            <p>Registra paradas y asígnalas a una ruta.</p>
-
-            <form id="formParada">
-
-                <label for="nombreParada">Nombre de la parada</label>
-                <input
-                    type="text"
-                    id="nombreParada"
-                    placeholder="Nombre de la parada"
-                    required
-                >
-
-                <label for="direccionParada">Dirección</label>
-                <input
-                    type="text"
-                    id="direccionParada"
-                    placeholder="Dirección de la parada"
-                    required
-                >
-
-                <label for="descripcionParada">Descripción</label>
-                <textarea
-                    id="descripcionParada"
-                    placeholder="Descripción adicional"
-                ></textarea>
-
-                <label for="rutaParada">Ruta</label>
-                <select id="rutaParada" required>
-                    <option value="">Selecciona una ruta</option>
-                </select>
-
-                <label for="secuenciaParada">Orden de la parada</label>
-                <input
-                    type="number"
-                    id="secuenciaParada"
-                    min="1"
-                    placeholder="Ejemplo: 1"
-                    required
-                >
-
-                <button type="submit">Registrar parada</button>
-
-            </form>
-
-            <div id="listaParadas"></div>
-
-        </section>
+        </div>
+      </div>
+    </section>
 
 
-        <!-- =================================
-             CONEXIONES
-        ================================== -->
+    <!--SECCIÓN ¿CÓMO FUNCIONA? (4 pasos)-->
+    <section class="steps" id="como-funciona">
+      <div class="container">
 
-        <section class="card">
+        <div class="section-head">
+          <span class="steps__eyebrow">¿Cómo funciona?</span>
+          <h2 class="section-head__title">Tu viaje, parada por parada.</h2>
+          <p class="section-head__text">En cuatro pasos sabrás cómo llegar y qué tener en cuenta antes de salir.</p>
+        </div>
 
-            <h2>Conexiones entre rutas y paradas</h2>
-            <p>
-                Asocia una parada existente a otra ruta y define
-                su posición dentro del recorrido.
-            </p>
+        <!-- Contenedor de los 4 pasos (la línea horizontal se dibuja con CSS) -->
+        <div class="steps__list">
 
-            <form id="formConexion">
+          <!-- Paso 1 -->
+          <div class="step">
+            <div class="step__circle step__circle--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </div>
+            <span class="step__number">PASO 1</span>
+            <h3 class="step__title">Selecciona tu origen y destino</h3>
+            <p class="step__text">Indica desde dónde sales y a dónde quieres llegar.</p>
+          </div>
 
-                <label for="rutaConexion">Ruta</label>
-                <select id="rutaConexion" required>
-                    <option value="">Selecciona una ruta</option>
-                </select>
+          <!-- Paso 2 -->
+          <div class="step">
+            <div class="step__circle step__circle--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V10"/><path d="M5 4h11l3 3-3 3H5z"/></svg>
+            </div>
+            <span class="step__number">PASO 2</span>
+            <h3 class="step__title">Consulta las rutas disponibles</h3>
+            <p class="step__text">Revisa las líneas de transporte que conectan tu trayecto.</p>
+          </div>
 
-                <label for="paradaConexion">Parada</label>
-                <select id="paradaConexion" required>
-                    <option value="">Selecciona una parada</option>
-                </select>
+          <!-- Paso 3 (rojo) -->
+          <div class="step">
+            <div class="step__circle step__circle--red">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg>
+            </div>
+            <span class="step__number">PASO 3</span>
+            <h3 class="step__title">Revisa las incidencias existentes</h3>
+            <p class="step__text">Comprueba si hay problemas reportados en tu recorrido.</p>
+          </div>
 
-                <label for="secuenciaConexion">Orden en la ruta</label>
-                <input
-                    type="number"
-                    id="secuenciaConexion"
-                    min="1"
-                    placeholder="Ejemplo: 2"
-                    required
-                >
+          <!-- Paso 4 -->
+          <div class="step">
+            <div class="step__circle step__circle--blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 22V4"/><path d="M5 4h13l-2 4 2 4H5"/></svg>
+            </div>
+            <span class="step__number">PASO 4</span>
+            <h3 class="step__title">Encuentra alternativas</h3>
+            <p class="step__text">Elige otra opción para llegar a tu destino si lo necesitas.</p>
+          </div>
 
-                <button type="submit">Crear conexión</button>
-
-            </form>
-
-            <div id="listaConexiones"></div>
-
-        </section>
-
-
-        <!-- =================================
-             INCIDENCIAS
-        ================================== -->
-
-        <section class="card">
-
-            <h2>Gestión de incidencias</h2>
-            <p>Registra y consulta incidencias reportadas.</p>
-
-            <form id="formIncidencia">
-
-                <label for="tipoIncidencia">Tipo de incidencia</label>
-                <input
-                    type="text"
-                    id="tipoIncidencia"
-                    placeholder="Ejemplo: Retraso, accidente..."
-                    required
-                >
-
-                <label for="rutaIncidencia">Ruta relacionada</label>
-                <select id="rutaIncidencia" required>
-                    <option value="">Selecciona una ruta</option>
-                </select>
-
-                <label for="paradaIncidencia">Parada relacionada</label>
-                <select id="paradaIncidencia" required>
-                    <option value="">Primero selecciona una ruta</option>
-                </select>
-
-                <label for="descripcionIncidencia">Descripción</label>
-                <textarea
-                    id="descripcionIncidencia"
-                    placeholder="Describe lo ocurrido..."
-                    required
-                ></textarea>
-
-                <label for="severidadIncidencia">Severidad</label>
-                <select id="severidadIncidencia" required>
-                    <option value="">Selecciona la severidad</option>
-                    <option value="Baja">Baja</option>
-                    <option value="Media">Media</option>
-                    <option value="Alta">Alta</option>
-                </select>
-
-                <button type="submit">Registrar incidencia</button>
-
-            </form>
-
-            <div id="listaIncidencias"></div>
-
-        </section>
+        </div>
+      </div>
+    </section>
 
 
-        <!-- PIE DEL PANEL -->
+    <!-- SECCIÓN CTA (llamado a registrarse) -->
+    <section class="cta">
+      <div class="container">
+        <div class="cta__box">
 
-        <footer class="pie-admin">
-            <p>MoviAlerta Quito · Panel de administración</p>
-        </footer>
+          <!-- Lado izquierdo: fondo azul con texto -->
+          <div class="cta__content">
+            <h2 class="cta__title">Sé parte de una movilidad mejor informada.</h2>
+            <p class="cta__text">Regístrate para reportar incidencias y contribuir con información útil para otros ciudadanos.</p>
 
-    </main>
+            <div class="cta__actions">
+              <button id="btn-crear-cuenta" class="btn btn--white btn--lg" type="button">Crear mi cuenta →</button>
+              <span class="cta__login">¿Ya tienes una cuenta? <a href="#" id="link-login-cta">Inicia sesión</a></span>
+            </div>
+          </div>
+
+          <!-- Lado derecho: IMAGEN -->
+          <div class="cta__image">
+            <img src="img/PARADAS-DE-BUS_11-1200x800.webp" alt="Personas esperando el bus en una parada de Quito" />
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
 
 
-    <!-- JAVASCRIPT -->
+  <!-- =====================================================
+       FOOTER (pie de página)
+       ===================================================== -->
+  <footer class="footer">
+    <div class="container">
 
-    <script src="js/admin.js"></script>
+      <div class="footer__top">
 
+        <!-- Columna 1: logo + descripción -->
+        <div class="footer__brand">
+          <a href="#inicio" class="logo logo--light">
+            <span class="logo__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><path d="M7 18v2M17 18v2"/></svg>
+            </span>
+            <span class="logo__text">
+              <span class="logo__name">Movi<span class="logo__name--pink">Alerta</span></span>
+              <span class="logo__city">QUITO</span>
+            </span>
+          </a>
+          <p class="footer__text">Información para moverte mejor en el transporte público de Quito, Ecuador.</p>
+        </div>
+
+        <!-- Columna 2: links "Explora" -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Explora</h4>
+          <div class="footer__links">
+            <a href="#inicio">Inicio</a>
+            <a href="#planificar">Planificar viaje</a>
+            <a href="#incidencias">Incidencias</a>
+            <a href="#como-funciona">¿Cómo funciona?</a>
+          </div>
+        </div>
+
+        <!-- Columna 3: sobre el proyecto -->
+        <div class="footer__col">
+          <h4 class="footer__heading">Sobre el proyecto</h4>
+          <p class="footer__text">MoviAlerta Quito · Proyecto de información ciudadana para la movilidad urbana.</p>
+        </div>
+
+      </div>
+
+      <!-- Línea inferior: copyright -->
+      <div class="footer__bottom">
+        <p>© 2026 MoviAlerta Quito</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Tu JavaScript -->
+  <script src="script.js"></script>
 </body>
 </html>
