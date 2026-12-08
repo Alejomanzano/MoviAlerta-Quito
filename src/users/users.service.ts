@@ -39,6 +39,7 @@ export class UsersService implements OnModuleInit{
         name: true,
         lastname: true,
         email: true,
+        role: true,
       },
     });
   }

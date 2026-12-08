@@ -7,8 +7,8 @@ import { Roles } from '../auth/decorators/roles.decorator.js';
 import { RolesGuard } from '../auth/guards/roles.guards.js';
 
 @Controller('routes')
-@UseGuards(JwtAuthGuard, RolesGuard)
-@Roles('administrador')
+@UseGuards(JwtAuthGuard)
+
 export class RoutesController {
 
     constructor(private readonly routesService: RoutesService){}
@@ -31,6 +31,7 @@ export class RoutesController {
     }
     
     @Put(':id')
+    @UseGuards(JwtAuthGuard, RolesGuard)
     update(
         @Param('id', ParseIntPipe) id: number,
         @Body() data: UpdateRouteDto,
@@ -39,6 +40,8 @@ export class RoutesController {
     }
 
     @Delete(':id')
+    @UseGuards(JwtAuthGuard, RolesGuard)
+    @Roles('administrador')
     remove(@Param('id', ParseIntPipe) id: number){
         return this.routesService.remove(id);
     }

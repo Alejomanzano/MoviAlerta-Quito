@@ -3,9 +3,13 @@ import { UsersService } from './users.service.js';
 import { UseGuards } from '@nestjs/common';
 import { JwtAuthGuard } from '../auth/jwt-auth.guard.js';
 import { useContainer } from 'class-validator';
+import { Roles } from '../auth/decorators/roles.decorator.js';
+import { RolesGuard } from '../auth/guards/roles.guards.js';
 
 
-@UseGuards(JwtAuthGuard)
+@Controller('users')
+@UseGuards(JwtAuthGuard, RolesGuard)
+@Roles('administrador')
 @Controller('users')
 export class UsersController {
 
