@@ -11,27 +11,32 @@ export class UsersService implements OnModuleInit{
     private readonly userRepository: Repository<User>,
   ) {}
 
-  async onModuleInit() {
-
-    const email = 'ariel.manzano@udla.edu.ec';
-
-    const existingUser = await this.findByEmail(email);
   
-  if (!existingUser) {
-    const password = await bcrypt.hash('123456', 10);
+    async onModuleInit() {
+        const email = 'ariel.manzano@udla.edu.ec';
 
-    const user = this.userRepository.create({
-        name: 'Alejandro',
-        lastname: 'Manzano',
-        email,
-        password,
-    });
+        const existingUser = await this.findByEmail(email);
 
-    await this.userRepository.save(user);
+        if (!existingUser) {
+            const password = await bcrypt.hash('123456', 10);
 
-    console.log('Usuario inicial creado Correctamnete');
-  }
-  }
+            const user = this.userRepository.create({
+            name: 'Alejandro',
+            lastname: 'Manzano',
+            email,
+            password,
+            role: 'administrador',
+            });
+
+            await this.userRepository.save(user);
+            console.log('Usuario administrador creado correctamente');
+        } else {
+            existingUser.role = 'administrador';
+            await this.userRepository.save(existingUser);
+            console.log('Usuario actualizado como administrador');
+        }
+    }
+
     async getUsers() {
     return this.userRepository.find({
       select: {
