@@ -10,6 +10,7 @@ function mostrarMensaje(mensaje) {
 // REGISTRO
 const formularioRegistro = document.getElementById("register-form");
 
+
 if (formularioRegistro) {
     formularioRegistro.addEventListener("submit", async (evento) => {
         evento.preventDefault();
@@ -22,6 +23,17 @@ if (formularioRegistro) {
         const confirmarPassword = document.getElementById("reg-password2").value;
         const aceptaTerminos = document.getElementById("accept-terms").checked;
 
+        console.log("DATOS DE REGISTRO:", {
+            nombre,
+            apellido,
+            email,
+            passwordLength: password.length,
+            aceptaTerminos
+        });
+
+        console.log("CONTRASEÑA COINCIDE:", password === confirmarPassword);
+        console.log("TÉRMINOS ACEPTADOS:", aceptaTerminos);
+
         if (password !== confirmarPassword) {
             mostrarMensaje("Las contraseñas no coinciden.");
             return;
@@ -33,6 +45,8 @@ if (formularioRegistro) {
         }
 
         try {
+            console.log("ENVIANDO PETICIÓN A:", `${API_URL}/auth/register`);
+
             const respuesta = await fetch(`${API_URL}/auth/register`, {
                 method: "POST",
                 headers: {
@@ -46,7 +60,11 @@ if (formularioRegistro) {
                 })
             });
 
+            console.log("RESPUESTA HTTP:", respuesta.status);
+
             const datos = await respuesta.json();
+
+            console.log("RESPUESTA API:", datos);
 
             if (!respuesta.ok) {
                 const mensaje = Array.isArray(datos.message)
@@ -66,6 +84,7 @@ if (formularioRegistro) {
         }
     });
 }
+
 
 // INICIO DE SESIÓN
 const formularioLogin = document.getElementById("login-form");

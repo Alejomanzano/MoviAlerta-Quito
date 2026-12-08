@@ -28,7 +28,7 @@ import { RouteStopsModule } from './route-stops/route-stops.module.js';
         password: configService.getOrThrow<string>('DB_PASSWORD'),
         database: configService.getOrThrow<string>('DB_DATABASE'),
         autoLoadEntities: true,
-        synchronize: false,
+        synchronize: true,
         ssl: configService.get<string>('DB_SSL') == 'true' ? {
           rejectUnauthorized: false,
         } : false,
