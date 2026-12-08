@@ -1,4 +1,5 @@
 import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
+export type UserRole = 'ciudadano' | 'administrador'
 
 @Entity('users') export class User{
     @PrimaryGeneratedColumn() id:number;
@@ -10,4 +11,8 @@ import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
     @Column({unique: true, length:150}) email:string;
 
     @Column() password:string;
+
+    @Column({type: 'varchar', length: 20, default: 'ciudadano'})
+
+    role: UserRole = 'ciudadano';
 }

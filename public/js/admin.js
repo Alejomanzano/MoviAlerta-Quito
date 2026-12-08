@@ -1,11 +1,7 @@
-
-/* ==========================================
-   MOVIALERTA QUITO
-   JavaScript del panel
-========================================== */
-
 // Backend local
-const API = "http://localhost:3000";
+const API = window.location.hostname === "localhost"
+    ? window.location.origin
+    : "https://movialerta-quito.onrender.com";
 
 // Estado de la aplicación
 let token = "";
