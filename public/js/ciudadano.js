@@ -136,3 +136,152 @@ async function cargarDatosIniciales() {
 // Ejecutar cuando se cargue la página
 document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 
+
+// ==========================================
+// BUSCAR RUTAS ENTRE ORIGEN Y DESTINO
+// ==========================================
+
+async function buscarRutas() {
+    const origenId = Number(document.getElementById("plan-origen").value);
+    const destinoId = Number(document.getElementById("plan-destino").value);
+
+    const pasoRutas = document.getElementById("step-rutas");
+    const resultado = document.getElementById("route-result");
+
+    const sinIncidencias = document.getElementById("route-no-incidents");
+    const conIncidencias = document.getElementById("route-incidents");
+    const alternativas = document.getElementById("alternatives");
+
+    pasoRutas.classList.remove("is-hidden");
+    sinIncidencias.classList.add("is-hidden");
+    conIncidencias.classList.add("is-hidden");
+    alternativas.classList.add("is-hidden");
+
+    if (!origenId || !destinoId) {
+        resultado.innerHTML = "<p>Selecciona un origen y un destino.</p>";
+        return;
+    }
+
+    if (origenId === destinoId) {
+        resultado.innerHTML = "<p>El origen y el destino deben ser diferentes.</p>";
+        return;
+    }
+
+    resultado.innerHTML = "<p>Buscando rutas disponibles...</p>";
+
+    try {
+        const rutas = await apiRequest("/routes");
+        const rutasActivas = rutas.filter(ruta => ruta.isActive);
+
+        const resultados = [];
+
+        for (const ruta of rutasActivas) {
+            const paradasRuta = await apiRequest(
+                `/route-stops/route/${ruta.id}`
+            );
+
+            const indiceOrigen = paradasRuta.findIndex(
+                item => item.stop.id === origenId
+            );
+
+            const indiceDestino = paradasRuta.findIndex(
+                item => item.stop.id === destinoId
+            );
+
+            // La ruta debe contener ambos puntos
+            // y el origen debe aparecer antes que el destino.
+            if (
+                indiceOrigen !== -1 &&
+                indiceDestino !== -1 &&
+                indiceOrigen < indiceDestino
+            ) {
+                const recorrido = paradasRuta.slice(
+                    indiceOrigen,
+                    indiceDestino + 1
+                );
+
+                resultados.push({
+                    ruta,
+                    recorrido
+                });
+            }
+        }
+
+        if (resultados.length === 0) {
+            resultado.innerHTML = `
+                <p>No encontramos rutas directas entre
+                las paradas seleccionadas.</p>
+            `;
+            return;
+        }
+
+        resultado.innerHTML = "";
+
+        resultados.forEach(({ ruta, recorrido }) => {
+            const tarjeta = document.createElement("div");
+            tarjeta.className = "route-card__content";
+
+            const encabezado = document.createElement("div");
+            encabezado.className = "route-card__top";
+
+            const informacion = document.createElement("div");
+
+            const titulo = document.createElement("p");
+            titulo.className = "route-card__title";
+            titulo.textContent = `${ruta.code} · ${ruta.name}`;
+
+            const meta = document.createElement("p");
+            meta.className = "route-card__meta";
+            meta.textContent = `Directo · ${recorrido.length} paradas`;
+
+            informacion.append(titulo, meta);
+            encabezado.appendChild(informacion);
+
+            const camino = document.createElement("p");
+            camino.className = "route-card__path";
+            camino.textContent =
+                `${recorrido[0].stop.name} → ${recorrido[recorrido.length - 1].stop.name}`;
+
+            const detalles = document.createElement("details");
+            const resumen = document.createElement("summary");
+            resumen.textContent = "Ver paradas del recorrido";
+
+            const lista = document.createElement("ul");
+            lista.className = "stations";
+
+            recorrido.forEach(item => {
+                const elemento = document.createElement("li");
+                elemento.textContent = item.stop.name;
+                lista.appendChild(elemento);
+            });
+
+            detalles.append(resumen, lista);
+            tarjeta.append(encabezado, camino, detalles);
+
+            resultado.appendChild(tarjeta);
+        });
+
+    } catch (error) {
+        console.error("Error al buscar rutas:", error);
+        resultado.innerHTML = `
+            <p>No se pudieron consultar las rutas.
+            Intenta nuevamente.</p>
+        `;
+    }
+}
+
+// Conectar el botón de búsqueda
+document.getElementById("btn-buscar-ruta")
+    .addEventListener("click", buscarRutas);
+
+// Intercambiar origen y destino
+document.getElementById("btn-intercambiar")
+    .addEventListener("click", () => {
+        const origen = document.getElementById("plan-origen");
+        const destino = document.getElementById("plan-destino");
+
+        const valorOrigen = origen.value;
+
+        origen.value = destino.value;
+        destino.value = valorOrigen;
+    });
