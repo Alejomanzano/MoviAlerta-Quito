@@ -129,7 +129,7 @@ if (formularioLogin) {
             if (rol === "admin" || rol === "administrador") {
                 window.location.href = "admin.html";
             } else {
-                window.location.href = "usuario.html";
+                window.location.href = "Ciudadano.html";
             }
 
         } catch (error) {
