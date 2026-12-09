@@ -40,7 +40,7 @@
          Las pestañas cambian solas con CSS (radios ocultos),
          no necesitas JavaScript para eso.
          ===================================================== -->
-    <aside class="sidebar">
+    <aside class="sidebar" id="panel-section">
 
       <!-- Radios ocultos que controlan la pestaña activa -->
       <input type="radio" name="tab" id="tab-plan" class="tab-radio" checked />
@@ -435,6 +435,9 @@
 
       </div><!-- /panels -->
 
+      <!-- Solo celular: botón para bajar al mapa -->
+      <a href="#map-section" id="btn-ver-mapa" class="goto-map">Ver mapa <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M19 12l-7 7-7-7"/></svg></a>
+
       <!-- Nota fija abajo del panel -->
       <p class="sidebar__note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Metro: trazado orientativo, sin datos en directo.</p>
     </aside>
@@ -444,7 +447,10 @@
          MAPA (lado derecho)
          👉 Tu mapa va dentro de <div id="map">
          ===================================================== -->
-    <main class="map-wrap">
+    <main class="map-wrap" id="map-section">
+
+      <!-- Solo celular: botón para volver al panel -->
+      <a href="#panel-section" id="btn-volver-panel" class="goto-panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg> Volver al panel</a>
 
       <!-- Contenedor del mapa -->
       <div id="map" class="map">Aquí va tu mapa (#map)</div>
