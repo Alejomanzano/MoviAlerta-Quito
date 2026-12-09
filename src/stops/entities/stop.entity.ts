@@ -20,6 +20,9 @@ import { RouteStop } from "../../route-stops/entities/route-stop.entity.js";
 
     @Column({default: true}) isActive!: boolean;
 
+    @Column({ type: 'int', nullable: true, unique: true })
+    externalId!: number | null;
+
     @OneToMany(() => RouteStop, routestop => routestop.stop)
     routeStops!: RouteStop[];
 }

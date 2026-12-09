@@ -1,17 +1,35 @@
-import { from } from "rxjs";
-import {Entity, PrimaryGeneratedColumn, Column, OneToMany} from 'typeorm';
 
-import { RouteStop } from "../../route-stops/entities/route-stop.entity.js";
-@Entity('routes') export class Route{
-    @PrimaryGeneratedColumn() id!: number;
+import { Entity, PrimaryGeneratedColumn, Column, OneToMany, Unique } from 'typeorm';
+import { RouteStop } from '../../route-stops/entities/route-stop.entity.js';
 
-    @Column({unique: true, length: 20}) code!: string;
-    
-    @Column({length: 150}) name!: string;
+@Entity('routes')
+@Unique(['baseCode', 'direction'])
+export class Route {
+    @PrimaryGeneratedColumn()
+    id!: number;
 
-    @Column({type: 'text', nullable: true}) description!: string | null; 
+    @Column({ unique: true, length: 20 })
+    code!: string;
 
-    @Column({default: true}) isActive: boolean;
+    @Column({ length: 150 })
+    name!: string;
+
+    @Column({ type: 'text', nullable: true })
+    description!: string | null;
+
+    @Column({ default: true })
+    isActive!: boolean;
+
+    // Identificador original de la ruta en los datos municipales
+    @Column({ type: 'int', nullable: true, unique: true })
+    externalId!: number | null;
+
+    // Código base y sentido: por ejemplo S27 + ida
+    @Column({ type: 'varchar', length: 20, nullable: true })
+    baseCode!: string | null;
+
+    @Column({ type: 'varchar', length: 20, nullable: true })
+    direction!: string | null;
 
     @OneToMany(() => RouteStop, routeStop => routeStop.route)
     routeStops!: RouteStop[];
