@@ -1,0 +1,417 @@
+
+// ==========================================
+// CONFIGURACIÓN
+// ==========================================
+
+const API_URL = (
+    window.location.hostname === "localhost" ||
+    window.location.hostname === "127.0.0.1"
+)
+    ? "http://localhost:3000"
+    : "https://movialerta-quito.onrender.com";
+
+const token = localStorage.getItem("access_token");
+
+if (!token) {
+    window.location.replace("Login.html");
+}
+
+// ==========================================
+// COMUNICACIÓN CON EL BACKEND
+// ==========================================
+
+async function apiRequest(endpoint, options = {}) {
+    const response = await fetch(`${API_URL}${endpoint}`, {
+        ...options,
+        headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+            ...options.headers
+        }
+    });
+
+    const data = await response.json().catch(() => ({}));
+
+    if (response.status === 401 || response.status === 403) {
+        localStorage.removeItem("access_token");
+        localStorage.removeItem("usuario");
+        window.location.replace("Login.html");
+        throw new Error("La sesión ha expirado.");
+    }
+
+    if (!response.ok) {
+        throw new Error(
+            Array.isArray(data.message)
+                ? data.message.join(", ")
+                : data.message || "Error al comunicarse con el servidor."
+        );
+    }
+
+    return data;
+}
+
+// ==========================================
+// ELEMENTOS Y DATOS
+// ==========================================
+
+const tbody = document.getElementById("tbody-conexiones");
+const contador = document.getElementById("results-count");
+const emptyState = document.getElementById("empty-state");
+
+const btnAsociar = document.getElementById("btn-asociar-parada");
+const buscador = document.getElementById("search-conexiones");
+
+let rutas = [];
+let paradas = [];
+let conexiones = [];
+
+// ==========================================
+// CARGAR DATOS
+// ==========================================
+
+async function cargarDatos() {
+    try {
+        const [rutasData, paradasData] = await Promise.all([
+            apiRequest("/routes"),
+            apiRequest("/stops")
+        ]);
+
+        rutas = rutasData;
+        paradas = paradasData;
+
+        await cargarConexiones();
+
+    } catch (error) {
+        console.error("Error al cargar datos:", error);
+        alert(error.message);
+    }
+}
+
+async function cargarConexiones() {
+    try {
+        conexiones = [];
+
+        for (const ruta of rutas) {
+            const registros = await apiRequest(
+                `/route-stops/route/${ruta.id}`
+            );
+
+            registros.forEach(registro => {
+                conexiones.push({
+                    ...registro,
+                    routeName: ruta.name,
+                    routeCode: ruta.code
+                });
+            });
+        }
+
+        renderizarConexiones();
+
+    } catch (error) {
+        console.error("Error al cargar conexiones:", error);
+        alert(error.message);
+    }
+}
+
+// ==========================================
+// MOSTRAR CONEXIONES
+// ==========================================
+
+function renderizarConexiones(filtro = "") {
+    tbody.innerHTML = "";
+
+    const texto = filtro.toLowerCase().trim();
+
+    const filtradas = conexiones.filter(conexion => {
+        const contenido = `
+            ${conexion.routeCode}
+            ${conexion.routeName}
+            ${conexion.stop.name}
+            ${conexion.sequence}
+        `.toLowerCase();
+
+        return contenido.includes(texto);
+    });
+
+    contador.textContent = `${filtradas.length} resultados`;
+    emptyState.style.display = filtradas.length ? "none" : "block";
+
+    filtradas.forEach(conexion => {
+        const fila = document.createElement("tr");
+
+        const celdaRuta = document.createElement("td");
+        celdaRuta.textContent =
+            `${conexion.routeCode} - ${conexion.routeName}`;
+
+        const celdaParada = document.createElement("td");
+        celdaParada.textContent = conexion.stop.name;
+
+        const celdaOrden = document.createElement("td");
+        celdaOrden.textContent = conexion.sequence;
+
+        const celdaAcciones = document.createElement("td");
+        celdaAcciones.className = "is-right";
+        celdaAcciones.textContent = "—";
+
+        fila.append(
+            celdaRuta,
+            celdaParada,
+            celdaOrden,
+            celdaAcciones
+        );
+
+        tbody.appendChild(fila);
+    });
+}
+
+// ==========================================
+// MODAL PARA ASOCIAR UNA PARADA
+// ==========================================
+
+function abrirModal() {
+    if (document.getElementById("modal-conexion")) return;
+
+    const rutasActivas = rutas.filter(ruta => ruta.isActive);
+    const paradasActivas = paradas.filter(parada => parada.isActive);
+
+    if (!rutasActivas.length || !paradasActivas.length) {
+        alert("Necesitas al menos una ruta activa y una parada activa.");
+        return;
+    }
+
+    const modal = document.createElement("div");
+    modal.id = "modal-conexion";
+
+    modal.innerHTML = `
+        <div class="conexion-modal">
+            <h2>Asociar parada a una ruta</h2>
+            <p>Selecciona la ruta, la parada y su posición en el recorrido.</p>
+
+            <form id="form-conexion">
+                <label for="conexion-ruta">Ruta</label>
+                <select id="conexion-ruta" required>
+                    <option value="">Selecciona una ruta...</option>
+                    ${rutasActivas.map(ruta => `
+                        <option value="${ruta.id}">
+                            ${ruta.code} - ${ruta.name}
+                        </option>
+                    `).join("")}
+                </select>
+
+                <label for="conexion-parada">Parada</label>
+                <select id="conexion-parada" required>
+                    <option value="">Selecciona una parada...</option>
+                    ${paradasActivas.map(parada => `
+                        <option value="${parada.id}">
+                            ${parada.name}
+                        </option>
+                    `).join("")}
+                </select>
+
+                <label for="conexion-secuencia">Orden de la parada</label>
+                <input
+                    type="number"
+                    id="conexion-secuencia"
+                    min="1"
+                    step="1"
+                    required
+                    placeholder="Ej. 2"
+                >
+
+                <div class="conexion-modal__actions">
+                    <button type="button" id="cancelar-conexion">
+                        Cancelar
+                    </button>
+                    <button type="submit" class="btn btn--primary">
+                        Guardar conexión
+                    </button>
+                </div>
+            </form>
+        </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    const rutaSelect = document.getElementById("conexion-ruta");
+    const secuenciaInput = document.getElementById("conexion-secuencia");
+
+    rutaSelect.addEventListener("change", async () => {
+        const routeId = Number(rutaSelect.value);
+
+        if (!routeId) {
+            secuenciaInput.value = "";
+            return;
+        }
+
+        try {
+            const registros = await apiRequest(
+                `/route-stops/route/${routeId}`
+            );
+
+            const siguiente = registros.reduce(
+                (mayor, item) => Math.max(mayor, item.sequence),
+                0
+            ) + 1;
+
+            secuenciaInput.value = siguiente;
+
+        } catch (error) {
+            console.error(error);
+            alert("No se pudo consultar el orden de la ruta.");
+        }
+    });
+
+    document.getElementById("cancelar-conexion")
+        .addEventListener("click", () => modal.remove());
+
+    document.getElementById("form-conexion")
+        .addEventListener("submit", guardarConexion);
+}
+
+// ==========================================
+// GUARDAR CONEXIÓN
+// ==========================================
+
+async function guardarConexion(event) {
+    event.preventDefault();
+
+    const routeId = Number(
+        document.getElementById("conexion-ruta").value
+    );
+
+    const stopId = Number(
+        document.getElementById("conexion-parada").value
+    );
+
+    const sequence = Number(
+        document.getElementById("conexion-secuencia").value
+    );
+
+    if (
+        !Number.isInteger(routeId) ||
+        !Number.isInteger(stopId) ||
+        !Number.isInteger(sequence) ||
+        sequence < 1
+    ) {
+        alert("Verifica los datos ingresados.");
+        return;
+    }
+
+    try {
+        await apiRequest("/route-stops", {
+            method: "POST",
+            body: JSON.stringify({
+                routeId,
+                stopId,
+                sequence
+            })
+        });
+
+        document.getElementById("modal-conexion").remove();
+
+        alert("La parada se asoció correctamente a la ruta.");
+
+        await cargarConexiones();
+
+    } catch (error) {
+        console.error("Error al guardar conexión:", error);
+        alert(error.message);
+    }
+}
+
+// ==========================================
+// EVENTOS
+// ==========================================
+
+btnAsociar.addEventListener("click", abrirModal);
+
+buscador.addEventListener("input", () => {
+    renderizarConexiones(buscador.value);
+});
+
+document.getElementById("btn-logout")
+    ?.addEventListener("click", () => {
+        localStorage.removeItem("access_token");
+        localStorage.removeItem("usuario");
+        window.location.replace("Login.html");
+    });
+
+// ==========================================
+// ESTILOS DEL MODAL
+// ==========================================
+
+const estilos = document.createElement("style");
+
+estilos.textContent = `
+    #modal-conexion {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: rgba(15, 23, 42, .65);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .conexion-modal {
+        background: white;
+        width: 100%;
+        max-width: 460px;
+        padding: 28px;
+        border-radius: 16px;
+        box-shadow: 0 20px 60px rgba(0,0,0,.2);
+    }
+
+    .conexion-modal h2 {
+        margin: 0 0 8px;
+    }
+
+    .conexion-modal p {
+        color: #64748b;
+        margin-bottom: 22px;
+    }
+
+    .conexion-modal form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .conexion-modal label {
+        font-weight: 700;
+        margin-top: 8px;
+    }
+
+    .conexion-modal select,
+    .conexion-modal input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font: inherit;
+    }
+
+    .conexion-modal__actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .conexion-modal__actions button {
+        padding: 11px 16px;
+        border-radius: 8px;
+        border: 1px solid #cbd5e1;
+        cursor: pointer;
+        font: inherit;
+    }
+`;
+
+document.head.appendChild(estilos);
+
+// ==========================================
+// INICIAR
+// ==========================================
+
+cargarDatos();
