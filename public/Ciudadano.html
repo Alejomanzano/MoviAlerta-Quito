@@ -130,8 +130,10 @@
             </div>
           </div>
 
-          <!-- PASO 2: rutas disponibles + estado de incidencias -->
-          <div class="step">
+          <!-- PASO 2: rutas disponibles + estado de incidencias
+               Está OCULTO (is-hidden) hasta que el usuario pulse "Buscar ruta".
+               Tu JS le quita la clase is-hidden para mostrarlo. -->
+          <div class="step is-hidden" id="step-rutas">
             <h2 class="step__title"><span class="step__num">2</span> Consulta las rutas</h2>
 
             <!-- Tarjeta de la ruta encontrada -->
@@ -182,18 +184,12 @@
           </div>
 
           <!-- PASO 3: alternativas
-               Se ACTIVA solo si hay incidencias.
-               - Sin incidencias: la sección lleva la clase "is-locked" (bloqueada y gris).
-               - Con incidencias: tu JS le quita la clase "is-locked" y se activan los botones. -->
-          <div class="step alternatives is-locked" id="alternatives">
+               Está OCULTO (is-hidden). Solo se muestra cuando la búsqueda encuentra
+               incidencias en el trayecto. Si no hay incidencias, no aparece. -->
+          <div class="step alternatives is-hidden" id="alternatives">
             <h2 class="step__title"><span class="step__num">3</span> Encontrar alternativas</h2>
             <p class="step__text">Consulta otras formas de llegar al destino del recorrido mostrado.</p>
 
-            <!-- Aviso de bloqueo (solo se ve cuando está is-locked) -->
-            <div class="alt-lock">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-              <span>Las alternativas se activan cuando hay incidencias en tu trayecto.</span>
-            </div>
 
             <div class="alt-list">
               <a href="#" id="alt-transporte" class="alt-card" target="_blank" rel="noopener">
@@ -316,99 +312,60 @@
               <h1 class="ph__title">Reportar incidencia</h1>
             </div>
           </div>
-          <p class="ph__text">Describe lo ocurrido y selecciona la ruta afectada. Los reportes de prueba solo se conservan en esta página.</p>
+          <p class="ph__text">Indica el tramo afectado y describe lo ocurrido. Los reportes de prueba solo se conservan en esta página.</p>
 
-          <form id="report-form" novalidate>
+          <form id="report-form">
 
+            <!-- 1) TRAMO AFECTADO (primero: de qué parada a qué parada) -->
             <div class="field">
-              <label class="field__label" for="rep-tipo">Tipo de incidencia</label>
-              <div class="select">
-                <select id="rep-tipo">
-                  <option selected>Retraso</option>
-                  <option>Accidente</option>
-                  <option>Cierre o desvío</option>
-                  <option>Falla del servicio</option>
-                  <option>Aglomeración</option>
-                  <option>Otro</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field">
-              <label class="field__label" for="rep-descripcion">Descripción</label>
-              <textarea id="rep-descripcion" rows="3" placeholder="Describe lo ocurrido sin incluir datos personales."></textarea>
-            </div>
-
-            <div class="field">
-              <label class="field__label" for="rep-severidad">Severidad</label>
-              <div class="select">
-                <select id="rep-severidad">
-                  <option>Baja</option>
-                  <option selected>Media</option>
-                  <option>Alta</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="field">
-              <label class="field__label" for="rep-ruta">Ruta afectada</label>
-              <div class="select">
-                <select id="rep-ruta">
-                  <option selected>Línea 1 · Metro de Quito</option>
-                </select>
-              </div>
-            </div>
-
-            <!-- NUEVO: tramo afectado (de qué parada a qué parada) -->
-            <div class="field">
-              <span class="field__label">Tramo afectado (opcional)</span>
+              <span class="field__label">Tramo afectado</span>
               <div class="row2">
                 <div class="select select--badge">
                   <span class="select__badge">A</span>
-                  <select id="rep-parada-origen" aria-label="Parada de origen">
+                  <select id="rep-parada-origen" aria-label="Parada de origen" required>
                     <option value="">Desde…</option>
-              <option>Quitumbe</option>
-              <option>Morán Valverde</option>
-              <option>Solanda</option>
-              <option>El Calzado</option>
-              <option>El Recreo</option>
-              <option>La Magdalena</option>
-              <option>San Francisco</option>
-              <option>La Alameda</option>
-              <option>El Ejido</option>
-              <option>Universidad Central</option>
-              <option>La Pradera</option>
-              <option>La Carolina</option>
-              <option>Iñaquito</option>
-              <option>Jipijapa</option>
-              <option>El Labrador</option>
+                    <option>Quitumbe</option>
+                    <option>Morán Valverde</option>
+                    <option>Solanda</option>
+                    <option>El Calzado</option>
+                    <option>El Recreo</option>
+                    <option>La Magdalena</option>
+                    <option>San Francisco</option>
+                    <option>La Alameda</option>
+                    <option>El Ejido</option>
+                    <option>Universidad Central</option>
+                    <option>La Pradera</option>
+                    <option>La Carolina</option>
+                    <option>Iñaquito</option>
+                    <option>Jipijapa</option>
+                    <option>El Labrador</option>
                   </select>
                 </div>
                 <div class="select select--badge">
                   <span class="select__badge select__badge--b">B</span>
-                  <select id="rep-parada-destino" aria-label="Parada de destino">
+                  <select id="rep-parada-destino" aria-label="Parada de destino" required>
                     <option value="">Hasta…</option>
-              <option>Quitumbe</option>
-              <option>Morán Valverde</option>
-              <option>Solanda</option>
-              <option>El Calzado</option>
-              <option>El Recreo</option>
-              <option>La Magdalena</option>
-              <option>San Francisco</option>
-              <option>La Alameda</option>
-              <option>El Ejido</option>
-              <option>Universidad Central</option>
-              <option>La Pradera</option>
-              <option>La Carolina</option>
-              <option>Iñaquito</option>
-              <option>Jipijapa</option>
-              <option>El Labrador</option>
+                    <option>Quitumbe</option>
+                    <option>Morán Valverde</option>
+                    <option>Solanda</option>
+                    <option>El Calzado</option>
+                    <option>El Recreo</option>
+                    <option>La Magdalena</option>
+                    <option>San Francisco</option>
+                    <option>La Alameda</option>
+                    <option>El Ejido</option>
+                    <option>Universidad Central</option>
+                    <option>La Pradera</option>
+                    <option>La Carolina</option>
+                    <option>Iñaquito</option>
+                    <option>Jipijapa</option>
+                    <option>El Labrador</option>
                   </select>
                 </div>
               </div>
             </div>
 
-            <!-- NUEVO: paradas cerca de tu ubicación (el cálculo lo haces con tu JS) -->
+            <!-- Paradas cerca de tu ubicación (el cálculo lo haces con tu JS) -->
             <div class="nearby">
               <button type="button" id="btn-paradas-cercanas" class="btn btn--outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg> Paradas cerca de tu ubicación</button>
 
@@ -428,7 +385,64 @@
               </div>
             </div>
 
-            <button type="submit" id="btn-registrar-reporte" class="btn btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Registrar reporte de prueba</button>
+            <!-- 2) TIPO DE INCIDENCIA -->
+            <div class="field">
+              <label class="field__label" for="rep-tipo">Tipo de incidencia</label>
+              <div class="select">
+                <select id="rep-tipo" required>
+                  <option value="">Selecciona un tipo…</option>
+                  <option>Retraso</option>
+                  <option>Accidente</option>
+                  <option>Cierre o desvío</option>
+                  <option>Falla del servicio</option>
+                  <option>Aglomeración</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- 3) DESCRIPCIÓN -->
+            <div class="field">
+              <label class="field__label" for="rep-descripcion">Descripción</label>
+              <textarea id="rep-descripcion" rows="3" placeholder="Describe lo ocurrido sin incluir datos personales." required></textarea>
+            </div>
+
+            <!-- 4) SEVERIDAD del 1 al 10 (1 = no tan grave, 10 = muy grave).
+                 Son botones de número; el elegido se pinta solo con CSS.
+                 Para leer el valor en tu JS: document.querySelector('input[name="severidad"]:checked').value -->
+            <div class="field">
+              <span class="field__label" id="sev-label">Severidad (del 1 al 10)</span>
+              <div class="severity" role="radiogroup" aria-labelledby="sev-label">
+                <input type="radio" name="severidad" id="sev-1" value="1" required /><label for="sev-1">1</label>
+                <input type="radio" name="severidad" id="sev-2" value="2" required /><label for="sev-2">2</label>
+                <input type="radio" name="severidad" id="sev-3" value="3" required /><label for="sev-3">3</label>
+                <input type="radio" name="severidad" id="sev-4" value="4" required /><label for="sev-4">4</label>
+                <input type="radio" name="severidad" id="sev-5" value="5" required /><label for="sev-5">5</label>
+                <input type="radio" name="severidad" id="sev-6" value="6" required /><label for="sev-6">6</label>
+                <input type="radio" name="severidad" id="sev-7" value="7" required /><label for="sev-7">7</label>
+                <input type="radio" name="severidad" id="sev-8" value="8" required /><label for="sev-8">8</label>
+                <input type="radio" name="severidad" id="sev-9" value="9" required /><label for="sev-9">9</label>
+                <input type="radio" name="severidad" id="sev-10" value="10" required /><label for="sev-10">10</label>
+              </div>
+              <div class="severity__scale">
+                <span>1 = no tan grave</span>
+                <span>10 = muy grave</span>
+              </div>
+            </div>
+
+            <!-- 5) RUTA AFECTADA (aquí llenas con tu JS las líneas de buses) -->
+            <div class="field">
+              <label class="field__label" for="rep-ruta">Ruta afectada</label>
+              <div class="select">
+                <select id="rep-ruta" required>
+                  <option value="">Selecciona una ruta…</option>
+                  <option>Línea 1 · Metro de Quito</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- BOTÓN DE REGISTRO -->
+            <button type="submit" id="btn-registrar-reporte" class="btn btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Registrar reporte</button>
           </form>
 
         </section>
@@ -480,6 +494,20 @@
       </div>
     </main>
 
+  </div>
+
+  <!-- =====================================================
+       CUADRO "REPORTE REGISTRADO"
+       Está oculto (is-hidden). Tu JS le quita is-hidden cuando el reporte
+       se registre bien, y se la vuelve a poner al pulsar "Aceptar".
+       ===================================================== -->
+  <div class="modal is-hidden" id="report-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__box">
+      <div class="modal__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
+      <h3 class="modal__title" id="modal-title">¡Reporte registrado!</h3>
+      <p class="modal__text">Tu reporte fue registrado correctamente. Gracias por ayudar a otros ciudadanos a moverse mejor.</p>
+      <button type="button" id="btn-modal-close" class="btn btn--primary">Aceptar</button>
+    </div>
   </div>
 
   <script src="script.js"></script>

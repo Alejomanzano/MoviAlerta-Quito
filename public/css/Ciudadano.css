@@ -223,17 +223,7 @@ textarea::placeholder { color: #8a93a6; }
 .incident-item strong { display: block; font-size: 12.5px; }
 .incident-item span { color: var(--text); font-size: 12px; }
 
-/* ---------- Alternativas (se bloquean si NO hay incidencias) ---------- */
-.alt-lock {
-  display: none;
-  align-items: center; gap: 10px;
-  background: var(--bg); border: 1px dashed var(--blue-line); border-radius: 10px;
-  padding: 10px 12px; margin-bottom: 10px;
-  font-size: 12.5px; color: var(--text);
-}
-.alt-lock svg { flex-shrink: 0; color: var(--text); }
-.alternatives.is-locked .alt-lock { display: flex; }
-.alternatives.is-locked .alt-list { opacity: .45; pointer-events: none; filter: grayscale(.6); }
+/* ---------- Alternativas (solo se muestran si hay incidencias) ---------- */
 .alt-list { display: flex; flex-direction: column; gap: 8px; }
 .alt-card {
   display: flex; align-items: center; gap: 10px;
@@ -259,6 +249,48 @@ textarea::placeholder { color: #8a93a6; }
 .nearby__name small { display: block; font-weight: 600; color: var(--text); font-size: 11.5px; }
 .chip-btn { border: 1px solid var(--blue-line); border-radius: 6px; padding: 3px 8px; font-size: 11.5px; font-weight: 800; color: var(--blue); background: var(--blue-soft); }
 .chip-btn:hover { background: #dce7ff; }
+
+/* ---------- Severidad del 1 al 10 ---------- */
+.severity { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; }
+.severity input { position: absolute; opacity: 0; pointer-events: none; }
+.severity label {
+  height: 34px;
+  display: grid; place-items: center;
+  border: 1px solid var(--blue-line); border-radius: 8px;
+  background: var(--white);
+  font-size: 13px; font-weight: 800; color: var(--navy);
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+.severity label:hover { background: var(--blue-soft); }
+.severity input:focus-visible + label { outline: 2px solid var(--blue); outline-offset: 2px; }
+/* Color del número elegido: 1-3 verde, 4-7 amarillo, 8-10 rojo */
+.severity input:checked + label { color: #fff; border-color: transparent; background: var(--blue); }
+.severity input:checked + label:nth-of-type(-n+3) { background: var(--green); }
+.severity input:checked + label:nth-of-type(n+4):nth-of-type(-n+7) { background: #d99a00; }
+.severity input:checked + label:nth-of-type(n+8) { background: var(--red); }
+.severity__scale { display: flex; justify-content: space-between; margin-top: 6px; font-size: 11.5px; color: var(--text); font-weight: 600; }
+
+/* ---------- Cuadro "Reporte registrado" ---------- */
+.modal {
+  position: fixed; inset: 0; z-index: 2000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  background: rgba(11,27,58,.55);
+}
+.modal__box {
+  width: min(340px, 100%);
+  background: var(--white);
+  border-radius: 20px;
+  padding: 30px 26px 26px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0,0,0,.35);
+  animation: modal-pop .2s ease-out;
+}
+.modal__icon { width: 60px; height: 60px; margin: 0 auto 16px; border-radius: 50%; background: var(--green-soft); color: var(--green); display: grid; place-items: center; }
+.modal__title { font-family: "Plus Jakarta Sans", sans-serif; font-size: 22px; font-weight: 800; letter-spacing: -.5px; margin-bottom: 8px; }
+.modal__text { font-size: 13.5px; color: var(--text); margin-bottom: 22px; }
+@keyframes modal-pop { from { transform: scale(.92); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 
 /* =========================================================
    MAPA (derecha)
@@ -335,6 +367,7 @@ html { scroll-behavior: smooth; }
   textarea { font-size: 16px; min-height: 90px; }
   .btn { height: 44px; font-size: 14px; }
   .btn--icon { width: 44px; }
+  .severity label { height: 38px; }
   .ph__title { font-size: 21px; }
 
   /* Paradas cercanas: que los botones bajen si no caben */
