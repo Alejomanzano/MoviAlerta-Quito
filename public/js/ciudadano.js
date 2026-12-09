@@ -46,6 +46,16 @@ window.MoviAlertaAPI = {
 
 console.log("CIUDADANO.JS CARGADO CORRECTAMENTE");
 
+function obtenerNombreParada(parada) {
+    if (parada.externalId != null) {
+        const latitud = Number(parada.latitude).toFixed(5);
+        const longitud = Number(parada.longitude).toFixed(5);
+
+        return `Parada GIS #${parada.externalId} (${latitud}, ${longitud})`;
+    }
+
+    return parada.name;
+}
 
 // ==========================================
 // CARGAR RUTAS Y PARADAS DESDE EL BACKEND
@@ -95,7 +105,7 @@ async function cargarDatosIniciales() {
             paradasActivas.forEach(parada => {
                 const opcion = document.createElement("option");
                 opcion.value = parada.id;
-                opcion.textContent = parada.name;
+                opcion.textContent = obtenerNombreParada(parada);
 
                 selector.appendChild(opcion);
             });
@@ -240,7 +250,7 @@ async function buscarRutas() {
             const camino = document.createElement("p");
             camino.className = "route-card__path";
             camino.textContent =
-                `${recorrido[0].stop.name} → ${recorrido[recorrido.length - 1].stop.name}`;
+                `${obtenerNombreParada(recorrido[0].stop)} → ${obtenerNombreParada(recorrido[recorrido.length - 1].stop)}`;
 
             const detalles = document.createElement("details");
             const resumen = document.createElement("summary");
@@ -251,7 +261,7 @@ async function buscarRutas() {
 
             recorrido.forEach(item => {
                 const elemento = document.createElement("li");
-                elemento.textContent = item.stop.name;
+                elemento.textContent = obtenerNombreParada(item.stop);
                 lista.appendChild(elemento);
             });
 
