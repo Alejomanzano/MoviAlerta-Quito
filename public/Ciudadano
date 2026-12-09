@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Espacio ciudadano | MoviAlerta Quito</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/Ciudadano.css" />
+  <!-- 👉 Si usas Leaflet para el mapa, pon aquí su CSS -->
+</head>
+<body>
+
+  <!-- =====================================================
+       HEADER (logo + "Espacio ciudadano" + volver a la portada)
+       ===================================================== -->
+  <header class="header">
+    <div class="header__left">
+      <a href="index.html" class="logo">
+        <span class="logo__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="15" r=".5"/><circle cx="15" cy="15" r=".5"/><path d="M7 18v2M17 18v2"/></svg></span>
+        <span class="logo__text">
+          <span class="logo__name">Movi<span>Alerta</span></span>
+          <span class="logo__city">QUITO</span>
+        </span>
+      </a>
+      <span class="header__divider"></span>
+      <span class="header__section">Espacio ciudadano</span>
+    </div>
+    <a href="index.html" id="link-volver-portada" class="header__back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Volver a la portada</a>
+  </header>
+
+  <!-- Contenedor: panel izquierdo + mapa derecho -->
+  <div class="layout">
+
+    <!-- =====================================================
+         PANEL IZQUIERDO (pestañas + contenido)
+         Las pestañas cambian solas con CSS (radios ocultos),
+         no necesitas JavaScript para eso.
+         ===================================================== -->
+    <aside class="sidebar">
+
+      <!-- Radios ocultos que controlan la pestaña activa -->
+      <input type="radio" name="tab" id="tab-plan" class="tab-radio" checked />
+      <input type="radio" name="tab" id="tab-inc" class="tab-radio" />
+      <input type="radio" name="tab" id="tab-rep" class="tab-radio" />
+
+      <!-- PESTAÑAS -->
+      <div class="tabs">
+        <label for="tab-plan" class="tab"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg> Planificar viaje</label>
+        <label for="tab-inc" class="tab"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg> Consultar incidencias</label>
+        <label for="tab-rep" class="tab"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M12 9v6M9 12h6"/></svg> Reportar incidencia</label>
+      </div>
+
+      <!-- Zona con scroll donde van los 3 paneles -->
+      <div class="panels">
+
+
+        <!-- ===================================================
+             PESTAÑA 1: PLANIFICAR VIAJE
+             =================================================== -->
+        <section class="tabpanel" id="panel-plan">
+
+          <div class="ph">
+            <span class="ph__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg></span>
+            <div>
+              <span class="ph__eyebrow">MOVILIDAD EN QUITO</span>
+              <h1 class="ph__title">Planificar viaje</h1>
+            </div>
+          </div>
+          <p class="ph__text">Elige dos estaciones del Metro o selecciónalas en el mapa.</p>
+
+          <!-- PASO 1: origen y destino -->
+          <div class="step">
+            <h2 class="step__title"><span class="step__num">1</span> Selecciona tu origen y destino</h2>
+
+            <div class="field">
+              <label class="field__label" for="plan-origen">Origen</label>
+              <div class="select select--badge">
+                <span class="select__badge">A</span>
+                <select id="plan-origen">
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option>Solanda</option>
+              <option>El Calzado</option>
+              <option>El Recreo</option>
+              <option>La Magdalena</option>
+              <option>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option selected>El Labrador</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="plan-destino">Destino</label>
+              <div class="select select--badge">
+                <span class="select__badge select__badge--b">B</span>
+                <select id="plan-destino">
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option>Solanda</option>
+              <option>El Calzado</option>
+              <option>El Recreo</option>
+              <option>La Magdalena</option>
+              <option selected>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option>El Labrador</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" id="btn-buscar-ruta" class="btn btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg> Buscar ruta</button>
+              <button type="button" id="btn-intercambiar" class="btn btn--icon" aria-label="Intercambiar origen y destino"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4 3 8l4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></svg></button>
+            </div>
+          </div>
+
+          <!-- PASO 2: rutas disponibles + estado de incidencias -->
+          <div class="step">
+            <h2 class="step__title"><span class="step__num">2</span> Consulta las rutas</h2>
+
+            <!-- Tarjeta de la ruta encontrada -->
+            <article class="route-card" id="route-result">
+              <div class="route-card__top">
+                <span class="route-card__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="15" r=".5"/><circle cx="15" cy="15" r=".5"/><path d="M7 18v2M17 18v2"/></svg></span>
+                <div>
+                  <p class="route-card__title">Línea 1 · Metro de Quito</p>
+                  <p class="route-card__meta">Directo · 8 paradas</p>
+                </div>
+              </div>
+              <p class="route-card__path">El Labrador <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> San Francisco</p>
+
+              <!-- Lista desplegable (funciona sola, sin JS) -->
+              <details>
+                <summary>Ver estaciones del recorrido</summary>
+                <ul class="stations" id="stations-list">
+                <li>El Labrador</li>
+                <li>Jipijapa</li>
+                <li>Iñaquito</li>
+                <li>La Carolina</li>
+                <li>La Pradera</li>
+                <li>Universidad Central</li>
+                <li>El Ejido</li>
+                <li>La Alameda</li>
+                <li>San Francisco</li>
+                </ul>
+              </details>
+            </article>
+
+            <!-- ESTADO DE INCIDENCIAS DEL TRAYECTO (tu JS muestra uno u otro quitando la clase is-hidden) -->
+            <!-- A) Sin incidencias (visible por defecto) -->
+            <div class="notice notice--ok" id="route-no-incidents">
+              <strong>Sin incidencias en este trayecto</strong>
+              <span>No hay reportes que afecten el recorrido mostrado.</span>
+            </div>
+
+            <!-- B) Con incidencias (oculto por defecto) -->
+            <div class="notice notice--warn is-hidden" id="route-incidents">
+              <strong>Hay incidencias en este trayecto</strong>
+              <ul class="incident-list" id="route-incidents-list">
+                <li class="incident-item">
+                  <span class="incident-item__dot"></span>
+                  <div><strong>Retraso · Severidad media</strong><span>Descripción de la incidencia · Línea 1 · Metro de Quito</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- PASO 3: alternativas
+               Se ACTIVA solo si hay incidencias.
+               - Sin incidencias: la sección lleva la clase "is-locked" (bloqueada y gris).
+               - Con incidencias: tu JS le quita la clase "is-locked" y se activan los botones. -->
+          <div class="step alternatives is-locked" id="alternatives">
+            <h2 class="step__title"><span class="step__num">3</span> Encontrar alternativas</h2>
+            <p class="step__text">Consulta otras formas de llegar al destino del recorrido mostrado.</p>
+
+            <!-- Aviso de bloqueo (solo se ve cuando está is-locked) -->
+            <div class="alt-lock">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <span>Las alternativas se activan cuando hay incidencias en tu trayecto.</span>
+            </div>
+
+            <div class="alt-list">
+              <a href="#" id="alt-transporte" class="alt-card" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="15" r=".5"/><circle cx="15" cy="15" r=".5"/><path d="M7 18v2M17 18v2"/></svg>
+                <span class="alt-card__info">
+                  <span class="alt-card__title">Otros trayectos en transporte público</span>
+                  <span class="alt-card__sub">Abrir en Google Maps</span>
+                </span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a href="#" id="alt-pie" class="alt-card" target="_blank" rel="noopener">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                <span class="alt-card__info">
+                  <span class="alt-card__title">Ver recorrido a pie</span>
+                  <span class="alt-card__sub">Abrir en Google Maps</span>
+                </span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </section>
+
+
+        <!-- ===================================================
+             PESTAÑA 2: CONSULTAR INCIDENCIAS
+             =================================================== -->
+        <section class="tabpanel" id="panel-inc">
+
+          <div class="ph">
+            <span class="ph__icon ph__icon--red"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg></span>
+            <div>
+              <span class="ph__eyebrow">MOVILIDAD EN QUITO</span>
+              <h1 class="ph__title">Consultar incidencias</h1>
+            </div>
+          </div>
+          <p class="ph__text">Selecciona dos estaciones para buscar incidencias que afecten ese trayecto.</p>
+
+          <div class="field">
+            <label class="field__label" for="inc-origen">Origen</label>
+            <div class="select select--badge">
+              <span class="select__badge">A</span>
+              <select id="inc-origen">
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option selected>Solanda</option>
+              <option>El Calzado</option>
+              <option>El Recreo</option>
+              <option>La Magdalena</option>
+              <option>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option>El Labrador</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="inc-destino">Destino</label>
+            <div class="select select--badge">
+              <span class="select__badge select__badge--b">B</span>
+              <select id="inc-destino">
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option>Solanda</option>
+              <option>El Calzado</option>
+              <option selected>El Recreo</option>
+              <option>La Magdalena</option>
+              <option>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option>El Labrador</option>
+              </select>
+            </div>
+          </div>
+
+          <button type="button" id="btn-consultar-trayecto" class="btn btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg> Consultar trayecto</button>
+
+          <!-- Resultado -->
+          <div class="step" id="inc-result">
+            <h2 class="step__title" id="inc-result-title">Solanda — El Recreo</h2>
+
+            <!-- Sin resultados (visible por defecto) -->
+            <div class="notice" id="inc-empty">
+              <strong>No se encontraron incidencias en este trayecto.</strong>
+              <span>La consulta solo incluye los reportes de esta vista previa.</span>
+            </div>
+
+            <!-- Lista de incidencias encontradas (oculta por defecto) -->
+            <ul class="incident-list is-hidden" id="inc-list">
+              <li class="incident-item">
+                <span class="incident-item__dot"></span>
+                <div><strong>Retraso · Severidad media</strong><span>Descripción de la incidencia · Línea 1 · Metro de Quito</span></div>
+              </li>
+            </ul>
+          </div>
+
+        </section>
+
+
+        <!-- ===================================================
+             PESTAÑA 3: REPORTAR INCIDENCIA
+             =================================================== -->
+        <section class="tabpanel" id="panel-rep">
+
+          <div class="ph">
+            <span class="ph__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/><path d="M12 9v6M9 12h6"/></svg></span>
+            <div>
+              <span class="ph__eyebrow">MOVILIDAD EN QUITO</span>
+              <h1 class="ph__title">Reportar incidencia</h1>
+            </div>
+          </div>
+          <p class="ph__text">Describe lo ocurrido y selecciona la ruta afectada. Los reportes de prueba solo se conservan en esta página.</p>
+
+          <form id="report-form" novalidate>
+
+            <div class="field">
+              <label class="field__label" for="rep-tipo">Tipo de incidencia</label>
+              <div class="select">
+                <select id="rep-tipo">
+                  <option selected>Retraso</option>
+                  <option>Accidente</option>
+                  <option>Cierre o desvío</option>
+                  <option>Falla del servicio</option>
+                  <option>Aglomeración</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="rep-descripcion">Descripción</label>
+              <textarea id="rep-descripcion" rows="3" placeholder="Describe lo ocurrido sin incluir datos personales."></textarea>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="rep-severidad">Severidad</label>
+              <div class="select">
+                <select id="rep-severidad">
+                  <option>Baja</option>
+                  <option selected>Media</option>
+                  <option>Alta</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="rep-ruta">Ruta afectada</label>
+              <div class="select">
+                <select id="rep-ruta">
+                  <option selected>Línea 1 · Metro de Quito</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- NUEVO: tramo afectado (de qué parada a qué parada) -->
+            <div class="field">
+              <span class="field__label">Tramo afectado (opcional)</span>
+              <div class="row2">
+                <div class="select select--badge">
+                  <span class="select__badge">A</span>
+                  <select id="rep-parada-origen" aria-label="Parada de origen">
+                    <option value="">Desde…</option>
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option>Solanda</option>
+              <option>El Calzado</option>
+              <option>El Recreo</option>
+              <option>La Magdalena</option>
+              <option>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option>El Labrador</option>
+                  </select>
+                </div>
+                <div class="select select--badge">
+                  <span class="select__badge select__badge--b">B</span>
+                  <select id="rep-parada-destino" aria-label="Parada de destino">
+                    <option value="">Hasta…</option>
+              <option>Quitumbe</option>
+              <option>Morán Valverde</option>
+              <option>Solanda</option>
+              <option>El Calzado</option>
+              <option>El Recreo</option>
+              <option>La Magdalena</option>
+              <option>San Francisco</option>
+              <option>La Alameda</option>
+              <option>El Ejido</option>
+              <option>Universidad Central</option>
+              <option>La Pradera</option>
+              <option>La Carolina</option>
+              <option>Iñaquito</option>
+              <option>Jipijapa</option>
+              <option>El Labrador</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- NUEVO: paradas cerca de tu ubicación (el cálculo lo haces con tu JS) -->
+            <div class="nearby">
+              <button type="button" id="btn-paradas-cercanas" class="btn btn--outline"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg> Paradas cerca de tu ubicación</button>
+
+              <div class="nearby__box" id="nearby-box">
+                <!-- Mensaje inicial (ocúltalo con is-hidden cuando muestres resultados) -->
+                <p class="nearby__empty" id="nearby-empty">Pulsa el botón para ver las paradas más cercanas a ti.</p>
+
+                <!-- Resultados (oculto por defecto). Cada fila permite usar la parada como inicio o fin del tramo -->
+                <ul class="nearby__list is-hidden" id="nearby-list">
+                  <li class="nearby__item">
+                    <span class="nearby__pin"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+                    <span class="nearby__name">Nombre de la parada <small>a 350 m</small></span>
+                    <button type="button" class="chip-btn btn-usar-desde">Desde</button>
+                    <button type="button" class="chip-btn btn-usar-hasta">Hasta</button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <button type="submit" id="btn-registrar-reporte" class="btn btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Registrar reporte de prueba</button>
+          </form>
+
+        </section>
+
+      </div><!-- /panels -->
+
+      <!-- Nota fija abajo del panel -->
+      <p class="sidebar__note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Metro: trazado orientativo, sin datos en directo.</p>
+    </aside>
+
+
+    <!-- =====================================================
+         MAPA (lado derecho)
+         👉 Tu mapa va dentro de <div id="map">
+         ===================================================== -->
+    <main class="map-wrap">
+
+      <!-- Contenedor del mapa -->
+      <div id="map" class="map">Aquí va tu mapa (#map)</div>
+
+      <!-- Tarjeta de ubicación (arriba izquierda) -->
+      <div class="map-badge">
+        <span class="map-badge__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div>
+          <p class="map-badge__title">Quito, Ecuador</p>
+          <p class="map-badge__sub">Mapa de movilidad</p>
+        </div>
+      </div>
+
+      <!-- Leyenda (abajo izquierda) -->
+      <div class="legend">
+        <span class="legend__item"><span class="legend__line"></span> Trayecto</span>
+        <span class="legend__item"><span class="legend__dot"></span> Estación</span>
+      </div>
+
+      <!-- Controles del mapa (abajo derecha) -->
+      <div class="map-controls">
+        <button type="button" id="map-locate" class="map-btn" aria-label="Mi ubicación"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
+        <div class="map-controls__group">
+          <button type="button" id="map-zoom-in" class="map-btn" aria-label="Acercar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+          <button type="button" id="map-zoom-out" class="map-btn" aria-label="Alejar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
