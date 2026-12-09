@@ -1,4 +1,4 @@
-
+﻿
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,7 +13,7 @@ const archivoGIS = path.join(
 
 const archivoOSM = path.join(
     __dirname,
-    "../public/data/paradas_osm.geojson"
+    "../public/data/export.geojson"
 );
 
 const salida = path.join(
@@ -68,6 +68,7 @@ const resultados = gis.features.map(parada => {
 
     return {
         objectid,
+        osmId: mejor?.id ?? null,
         nombreActual: `Parada GIS #${objectid}`,
         nombreOSM: mejor?.nombre ?? null,
         distanciaMetros: mejor
@@ -105,3 +106,4 @@ console.log(
     resultados.filter(r => r.coincidencia === "SIN_COINCIDENCIA").length
 );
 console.log("\nArchivo generado:", salida);
+

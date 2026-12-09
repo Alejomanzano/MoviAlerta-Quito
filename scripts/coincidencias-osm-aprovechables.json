@@ -1,0 +1,698 @@
+﻿[
+    {
+        "objectid":  11,
+        "osmId":  "node/9524695694",
+        "nombreActual":  "Parada GIS #11",
+        "nombreOSM":  "Parada La Y 2",
+        "distanciaMetros":  17.69,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  101,
+        "osmId":  "node/6973456798",
+        "nombreActual":  "Parada GIS #101",
+        "nombreOSM":  "6 de Diciembre E Ignacio Bossano",
+        "distanciaMetros":  17.54,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  111,
+        "osmId":  "node/6973456799",
+        "nombreActual":  "Parada GIS #111",
+        "nombreOSM":  "6 de Diciembre Y Belgica",
+        "distanciaMetros":  1.65,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  210,
+        "osmId":  "node/4469187420",
+        "nombreActual":  "Parada GIS #210",
+        "nombreOSM":  "C Mariott",
+        "distanciaMetros":  14.83,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  213,
+        "osmId":  "node/4101031173",
+        "nombreActual":  "Parada GIS #213",
+        "nombreOSM":  "Petrocomercial 1",
+        "distanciaMetros":  13.65,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  214,
+        "osmId":  "node/4469130112",
+        "nombreActual":  "Parada GIS #214",
+        "nombreOSM":  "El Jardin 1",
+        "distanciaMetros":  17.61,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  217,
+        "osmId":  "node/4468995605",
+        "nombreActual":  "Parada GIS #217",
+        "nombreOSM":  "Centro de Expocisiones Quito 2",
+        "distanciaMetros":  12.94,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  223,
+        "osmId":  "node/4469465089",
+        "nombreActual":  "Parada GIS #223",
+        "nombreOSM":  "El Labrador 2",
+        "distanciaMetros":  4.98,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  225,
+        "osmId":  "node/4263405323",
+        "nombreActual":  "Parada GIS #225",
+        "nombreOSM":  "Amazonas Y Juan de Ascaray",
+        "distanciaMetros":  8.61,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  226,
+        "osmId":  "node/4469455528",
+        "nombreActual":  "Parada GIS #226",
+        "nombreOSM":  "Parque de xxx",
+        "distanciaMetros":  4.42,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  229,
+        "osmId":  "node/4469187421",
+        "nombreActual":  "Parada GIS #229",
+        "nombreOSM":  "Marriot 1",
+        "distanciaMetros":  18.48,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  235,
+        "osmId":  "node/4468890485",
+        "nombreActual":  "Parada GIS #235",
+        "nombreOSM":  "Parque la Carolina (Juan Pablo Sanz)",
+        "distanciaMetros":  16.8,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  236,
+        "osmId":  "node/8919888779",
+        "nombreActual":  "Parada GIS #236",
+        "nombreOSM":  "Parada CCI",
+        "distanciaMetros":  19.14,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  238,
+        "osmId":  "node/4101260913",
+        "nombreActual":  "Parada GIS #238",
+        "nombreOSM":  "AdministraciÃ³n zonal eugenio espejo",
+        "distanciaMetros":  7.64,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  242,
+        "osmId":  "node/4469455989",
+        "nombreActual":  "Parada GIS #242",
+        "nombreOSM":  "Amazonas Y Rio Coca",
+        "distanciaMetros":  8.42,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  253,
+        "osmId":  "node/6416950328",
+        "nombreActual":  "Parada GIS #253",
+        "nombreOSM":  "San Gabriel",
+        "distanciaMetros":  12.09,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  255,
+        "osmId":  "node/6416950325",
+        "nombreActual":  "Parada GIS #255",
+        "nombreOSM":  "Avda. AmÃ©rica-MaÃ±osca N-S",
+        "distanciaMetros":  8.87,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  263,
+        "osmId":  "node/4311527695",
+        "nombreActual":  "Parada GIS #263",
+        "nombreOSM":  "Mariana de JesÃºs",
+        "distanciaMetros":  19.42,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  313,
+        "osmId":  "node/4657745897",
+        "nombreActual":  "Parada GIS #313",
+        "nombreOSM":  "Antonio Jose de Sucre Y Mariana de Jesus",
+        "distanciaMetros":  15.45,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  314,
+        "osmId":  "node/7446912237",
+        "nombreActual":  "Parada GIS #314",
+        "nombreOSM":  "Antonio Jose de Sucre Y MaÃ±osca",
+        "distanciaMetros":  5.77,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  787,
+        "osmId":  "node/4469494079",
+        "nombreActual":  "Parada GIS #787",
+        "nombreOSM":  "El Labrador 1",
+        "distanciaMetros":  12.46,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  789,
+        "osmId":  "node/4469497412",
+        "nombreActual":  "Parada GIS #789",
+        "nombreOSM":  "Rio Coca E Isla Isabela",
+        "distanciaMetros":  9.27,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  790,
+        "osmId":  "node/4469494079",
+        "nombreActual":  "Parada GIS #790",
+        "nombreOSM":  "El Labrador 1",
+        "distanciaMetros":  5.71,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  892,
+        "osmId":  "node/9524804309",
+        "nombreActual":  "Parada GIS #892",
+        "nombreOSM":  "UNIVERSIDAD CENTRAL",
+        "distanciaMetros":  5.26,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1169,
+        "osmId":  "node/4240790290",
+        "nombreActual":  "Parada GIS #1169",
+        "nombreOSM":  "Entrada a la Tolita",
+        "distanciaMetros":  3.91,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1170,
+        "osmId":  "node/4240790289",
+        "nombreActual":  "Parada GIS #1170",
+        "nombreOSM":  "Guapulo",
+        "distanciaMetros":  2.54,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1173,
+        "osmId":  "node/4240790088",
+        "nombreActual":  "Parada GIS #1173",
+        "nombreOSM":  "La Bloquera",
+        "distanciaMetros":  15.59,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1187,
+        "osmId":  "node/4240790289",
+        "nombreActual":  "Parada GIS #1187",
+        "nombreOSM":  "Guapulo",
+        "distanciaMetros":  0.79,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1189,
+        "osmId":  "node/4240790088",
+        "nombreActual":  "Parada GIS #1189",
+        "nombreOSM":  "La Bloquera",
+        "distanciaMetros":  4.01,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1222,
+        "osmId":  "node/9818905210",
+        "nombreActual":  "Parada GIS #1222",
+        "nombreOSM":  "La Prensa y Edmundo Carvajal Sentido Sur Norte",
+        "distanciaMetros":  10.99,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1233,
+        "osmId":  "node/4087436531",
+        "nombreActual":  "Parada GIS #1233",
+        "nombreOSM":  "REPUBLICA-DIEGO DE ALMAGRO",
+        "distanciaMetros":  9.63,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1323,
+        "osmId":  "node/4468107950",
+        "nombreActual":  "Parada GIS #1323",
+        "nombreOSM":  "Carolina Sur 1",
+        "distanciaMetros":  11.19,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1324,
+        "osmId":  "node/4467201115",
+        "nombreActual":  "Parada GIS #1324",
+        "nombreOSM":  "Carolina Sur 5",
+        "distanciaMetros":  11,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1325,
+        "osmId":  "node/4467097010",
+        "nombreActual":  "Parada GIS #1325",
+        "nombreOSM":  "De Los Shyris Y Portugal",
+        "distanciaMetros":  8.56,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1327,
+        "osmId":  "node/8144231132",
+        "nombreActual":  "Parada GIS #1327",
+        "nombreOSM":  "De Los Shyris Y Naciones Unidas 2",
+        "distanciaMetros":  16.18,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1328,
+        "osmId":  "node/4469442059",
+        "nombreActual":  "Parada GIS #1328",
+        "nombreOSM":  "El Telegrafo",
+        "distanciaMetros":  6.26,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1329,
+        "osmId":  "node/4469446714",
+        "nombreActual":  "Parada GIS #1329",
+        "nombreOSM":  "Central Tecnico",
+        "distanciaMetros":  9.84,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1330,
+        "osmId":  "node/4469450754",
+        "nombreActual":  "Parada GIS #1330",
+        "nombreOSM":  "Isla Floreana",
+        "distanciaMetros":  3.88,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1333,
+        "osmId":  "node/4468096398",
+        "nombreActual":  "Parada GIS #1333",
+        "nombreOSM":  "Carolina Sur 3",
+        "distanciaMetros":  14.64,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1334,
+        "osmId":  "node/4467220992",
+        "nombreActual":  "Parada GIS #1334",
+        "nombreOSM":  "Carolina Sur 4",
+        "distanciaMetros":  8.96,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1335,
+        "osmId":  "node/4467093391",
+        "nombreActual":  "Parada GIS #1335",
+        "nombreOSM":  "Portugal",
+        "distanciaMetros":  13.63,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1336,
+        "osmId":  "node/4468680788",
+        "nombreActual":  "Parada GIS #1336",
+        "nombreOSM":  "De Los Shyris Y Naciones Unidas",
+        "distanciaMetros":  15.23,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1337,
+        "osmId":  "node/8144231131",
+        "nombreActual":  "Parada GIS #1337",
+        "nombreOSM":  "De Los Shyris Y El Comercio",
+        "distanciaMetros":  8.36,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1338,
+        "osmId":  "node/4258842405",
+        "nombreActual":  "Parada GIS #1338",
+        "nombreOSM":  "El Telegrafo",
+        "distanciaMetros":  14.32,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1339,
+        "osmId":  "node/4469446889",
+        "nombreActual":  "Parada GIS #1339",
+        "nombreOSM":  "Central Tecnico",
+        "distanciaMetros":  6.81,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1340,
+        "osmId":  "node/4469451579",
+        "nombreActual":  "Parada GIS #1340",
+        "nombreOSM":  "Isla Floreana",
+        "distanciaMetros":  18.19,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1341,
+        "osmId":  "node/4469446950",
+        "nombreActual":  "Parada GIS #1341",
+        "nombreOSM":  "Unknown",
+        "distanciaMetros":  11.97,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1342,
+        "osmId":  "node/4469451580",
+        "nombreActual":  "Parada GIS #1342",
+        "nombreOSM":  "De Los Shyris y Rio Coca 2",
+        "distanciaMetros":  9.24,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1349,
+        "osmId":  "node/13037971360",
+        "nombreActual":  "Parada GIS #1349",
+        "nombreOSM":  "Parque La Primavera",
+        "distanciaMetros":  14.19,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1550,
+        "osmId":  "node/9503109213",
+        "nombreActual":  "Parada GIS #1550",
+        "nombreOSM":  "LUIS COLOMA",
+        "distanciaMetros":  11.19,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1570,
+        "osmId":  "node/4468680787",
+        "nombreActual":  "Parada GIS #1570",
+        "nombreOSM":  "FiscalÃ­a / E-O",
+        "distanciaMetros":  2.62,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1571,
+        "osmId":  "node/4468311958",
+        "nombreActual":  "Parada GIS #1571",
+        "nombreOSM":  "Alianza Francesa 2",
+        "distanciaMetros":  12.45,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1585,
+        "osmId":  "node/3029886918",
+        "nombreActual":  "Parada GIS #1585",
+        "nombreOSM":  "Eloy Alfaro Y de Los Granados",
+        "distanciaMetros":  7.6,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1586,
+        "osmId":  "node/356456344",
+        "nombreActual":  "Parada GIS #1586",
+        "nombreOSM":  "De Las Buganvillas",
+        "distanciaMetros":  17.32,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1589,
+        "osmId":  "node/4468227515",
+        "nombreActual":  "Parada GIS #1589",
+        "nombreOSM":  "Fiscalia O-E",
+        "distanciaMetros":  4.32,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1590,
+        "osmId":  "node/5932925664",
+        "nombreActual":  "Parada GIS #1590",
+        "nombreOSM":  "Plaza francesa",
+        "distanciaMetros":  1.13,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1603,
+        "osmId":  "node/6867636589",
+        "nombreActual":  "Parada GIS #1603",
+        "nombreOSM":  "Eloy Alfaro Y Camilo Gallegos Dominguez",
+        "distanciaMetros":  11.82,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  1605,
+        "osmId":  "node/6864894201",
+        "nombreActual":  "Parada GIS #1605",
+        "nombreOSM":  "Eloy Alfaro Y de Las Higueras",
+        "distanciaMetros":  18.59,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2592,
+        "osmId":  "node/9524804309",
+        "nombreActual":  "Parada GIS #2592",
+        "nombreOSM":  "UNIVERSIDAD CENTRAL",
+        "distanciaMetros":  4.87,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2604,
+        "osmId":  "node/5280996721",
+        "nombreActual":  "Parada GIS #2604",
+        "nombreOSM":  "Bus Teleferio",
+        "distanciaMetros":  18.18,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2615,
+        "osmId":  "node/9644367515",
+        "nombreActual":  "Parada GIS #2615",
+        "nombreOSM":  "CristÃ³bal ColÃ³n",
+        "distanciaMetros":  17.02,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2617,
+        "osmId":  "node/9644367516",
+        "nombreActual":  "Parada GIS #2617",
+        "nombreOSM":  "CristÃ³bal ColÃ³n",
+        "distanciaMetros":  1.29,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2618,
+        "osmId":  "node/6422282988",
+        "nombreActual":  "Parada GIS #2618",
+        "nombreOSM":  "Baca Ortiz O-E",
+        "distanciaMetros":  11.18,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2623,
+        "osmId":  "node/4129350889",
+        "nombreActual":  "Parada GIS #2623",
+        "nombreOSM":  "Parada Amazonas 2",
+        "distanciaMetros":  5.88,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2624,
+        "osmId":  "node/4313409431",
+        "nombreActual":  "Parada GIS #2624",
+        "nombreOSM":  "P. Artigas",
+        "distanciaMetros":  11.86,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2625,
+        "osmId":  "node/262152128",
+        "nombreActual":  "Parada GIS #2625",
+        "nombreOSM":  "La Gasca",
+        "distanciaMetros":  19.74,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2633,
+        "osmId":  "node/9772749923",
+        "nombreActual":  "Parada GIS #2633",
+        "nombreOSM":  "Colegio Militar",
+        "distanciaMetros":  5.86,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2644,
+        "osmId":  "node/7037362011",
+        "nombreActual":  "Parada GIS #2644",
+        "nombreOSM":  "Las Casas 01",
+        "distanciaMetros":  0.14,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2645,
+        "osmId":  "node/7034469857",
+        "nombreActual":  "Parada GIS #2645",
+        "nombreOSM":  "Las Casas 03",
+        "distanciaMetros":  0.88,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2646,
+        "osmId":  "node/7034469856",
+        "nombreActual":  "Parada GIS #2646",
+        "nombreOSM":  "Las Casas 04",
+        "distanciaMetros":  0.49,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2647,
+        "osmId":  "node/7034469855",
+        "nombreActual":  "Parada GIS #2647",
+        "nombreOSM":  "Las Casas 05",
+        "distanciaMetros":  0.21,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2648,
+        "osmId":  "node/7034469854",
+        "nombreActual":  "Parada GIS #2648",
+        "nombreOSM":  "Las Casas 06",
+        "distanciaMetros":  0.4,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2649,
+        "osmId":  "node/4657707593",
+        "nombreActual":  "Parada GIS #2649",
+        "nombreOSM":  "Las Casas 07",
+        "distanciaMetros":  0.09,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2659,
+        "osmId":  "node/13388761623",
+        "nombreActual":  "Parada GIS #2659",
+        "nombreOSM":  "Naciones Unidas - JapÃ³n E0",
+        "distanciaMetros":  17.87,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2670,
+        "osmId":  "node/4084483518",
+        "nombreActual":  "Parada GIS #2670",
+        "nombreOSM":  "De Los Granados Y Marchena",
+        "distanciaMetros":  7.22,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2671,
+        "osmId":  "node/4080863352",
+        "nombreActual":  "Parada GIS #2671",
+        "nombreOSM":  "De Los Granados Y Jose Queri",
+        "distanciaMetros":  11.05,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2672,
+        "osmId":  "node/4217979964",
+        "nombreActual":  "Parada GIS #2672",
+        "nombreOSM":  "Granados y Eloy alfaro",
+        "distanciaMetros":  7.95,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2673,
+        "osmId":  "node/4217979963",
+        "nombreActual":  "Parada GIS #2673",
+        "nombreOSM":  "Fybeca",
+        "distanciaMetros":  14.52,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2676,
+        "osmId":  "node/4217979963",
+        "nombreActual":  "Parada GIS #2676",
+        "nombreOSM":  "Fybeca",
+        "distanciaMetros":  14.89,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  2685,
+        "osmId":  "node/269378454",
+        "nombreActual":  "Parada GIS #2685",
+        "nombreOSM":  "Rio Coca Y de Las Hiedras",
+        "distanciaMetros":  7.43,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  3072,
+        "osmId":  "node/4657707592",
+        "nombreActual":  "Parada GIS #3072",
+        "nombreOSM":  "Juan Acevedo y Selva Alegre",
+        "distanciaMetros":  0.07,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  3751,
+        "osmId":  "node/4217602821",
+        "nombreActual":  "Parada GIS #3751",
+        "nombreOSM":  "El condor",
+        "distanciaMetros":  13.9,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  3800,
+        "osmId":  "node/6416949918",
+        "nombreActual":  "Parada GIS #3800",
+        "nombreOSM":  "Universitaria-18 de septiembre E-O",
+        "distanciaMetros":  3.14,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  4040,
+        "osmId":  "node/10792903793",
+        "nombreActual":  "Parada GIS #4040",
+        "nombreOSM":  "Cochapamba",
+        "distanciaMetros":  3.67,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  4093,
+        "osmId":  "node/4469420492",
+        "nombreActual":  "Parada GIS #4093",
+        "nombreOSM":  "La ColÃ³n 1",
+        "distanciaMetros":  5.28,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  4111,
+        "osmId":  "node/4229331455",
+        "nombreActual":  "Parada GIS #4111",
+        "nombreOSM":  "Defensa civil",
+        "distanciaMetros":  11.83,
+        "coincidencia":  "ALTA"
+    },
+    {
+        "objectid":  4547,
+        "osmId":  "node/4227109844",
+        "nombreActual":  "Parada GIS #4547",
+        "nombreOSM":  "Entrada San Juan",
+        "distanciaMetros":  13.69,
+        "coincidencia":  "ALTA"
+    }
+]
