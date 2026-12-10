@@ -1,7 +1,5 @@
-
-// ==========================================
 // CONFIGURACIÓN
-// ==========================================
+
 
 const API_URL = (
     window.location.hostname === "localhost" ||
