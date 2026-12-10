@@ -1,0 +1,315 @@
+
+const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
+    ? "http://localhost:3000"
+    : "https://movialerta-quito.onrender.com";
+
+const token = localStorage.getItem("access_token");
+const $ = (id) => document.getElementById(id);
+
+let rutas = [];
+
+if (!token) {
+    location.replace("Login.html");
+}
+
+async function api(endpoint, options = {}) {
+    const response = await fetch(`${API_URL}${endpoint}`, {
+        ...options,
+        headers: {
+            ...(options.body ? { "Content-Type": "application/json" } : {}),
+            Authorization: `Bearer ${token}`,
+            ...options.headers
+        }
+    });
+
+    const data = await response.json().catch(() => ({}));
+
+    if (response.status === 401 || response.status === 403) {
+        localStorage.removeItem("access_token");
+        localStorage.removeItem("usuario");
+        location.replace("Login.html");
+        throw new Error("Sesión expirada o sin permisos.");
+    }
+
+    if (!response.ok) {
+        throw new Error(
+            Array.isArray(data.message)
+                ? data.message.join(", ")
+                : data.message || `Error HTTP ${response.status}`
+        );
+    }
+
+    return data;
+}
+
+function mostrarFormulario(ruta = null) {
+    document.getElementById("modal-ruta")?.remove();
+
+    const modal = document.createElement("div");
+    modal.id = "modal-ruta";
+
+    modal.innerHTML = `
+        <div class="ruta-modal">
+            <h2>${ruta ? "Editar ruta" : "Registrar ruta"}</h2>
+
+            <form id="form-ruta">
+                <label>
+                    Código
+                    <input id="ruta-code" maxlength="20" required
+                        value="${escapar(ruta?.code || "")}"
+                        placeholder="Ej. R001">
+                </label>
+
+                <label>
+                    Nombre
+                    <input id="ruta-name" maxlength="150" required
+                        value="${escapar(ruta?.name || "")}"
+                        placeholder="Nombre de la ruta">
+                </label>
+
+                <label>
+                    Descripción
+                    <textarea id="ruta-description" rows="3">${escapar(ruta?.description || "")}</textarea>
+                </label>
+
+                <label class="ruta-check">
+                    <input id="ruta-active" type="checkbox"
+                        ${ruta?.isActive !== false ? "checked" : ""}>
+                    Ruta activa
+                </label>
+
+                <p id="ruta-error" role="alert"></p>
+
+                <div class="ruta-actions">
+                    <button type="button" id="ruta-cancel">Cancelar</button>
+                    <button type="submit" class="btn btn--primary">Guardar</button>
+                </div>
+            </form>
+        </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    $("ruta-cancel").onclick = () => modal.remove();
+
+    modal.onclick = (event) => {
+        if (event.target === modal) modal.remove();
+    };
+
+    $("form-ruta").onsubmit = async (event) => {
+        event.preventDefault();
+
+        const payload = {
+            code: $("ruta-code").value.trim(),
+            name: $("ruta-name").value.trim(),
+            description: $("ruta-description").value.trim() || undefined,
+            isActive: $("ruta-active").checked
+        };
+
+        try {
+            await api(
+                ruta ? `/routes/${ruta.id}` : "/routes",
+                {
+                    method: ruta ? "PUT" : "POST",
+                    body: JSON.stringify(payload)
+                }
+            );
+
+            modal.remove();
+            await cargarRutas();
+
+        } catch (error) {
+            $("ruta-error").textContent = error.message;
+        }
+    };
+}
+
+function escapar(valor) {
+    return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[caracter]);
+}
+
+async function cargarRutas(filtro = "") {
+    try {
+        rutas = await api("/routes");
+
+        const texto = filtro.toLowerCase().trim();
+
+        const filtradas = rutas.filter(ruta =>
+            `${ruta.code} ${ruta.name} ${ruta.description || ""}`
+                .toLowerCase()
+                .includes(texto)
+        );
+
+        $("tbody-rutas").innerHTML = filtradas.map(ruta => `
+            <tr>
+                <td>
+                    <strong>${escapar(ruta.name)}</strong>
+                    <br>
+                    <small>${escapar(ruta.description || "")}</small>
+                </td>
+
+                <td>${escapar(ruta.code)}</td>
+
+                <td class="is-right">
+                    <button class="btn-ruta-editar"
+                        data-id="${ruta.id}">Editar</button>
+
+                    <button class="btn-ruta-eliminar"
+                        data-id="${ruta.id}">Eliminar</button>
+                </td>
+            </tr>
+        `).join("");
+
+        $("results-count").textContent =
+            `${filtradas.length} resultados`;
+
+        $("empty-state").hidden = filtradas.length > 0;
+
+    } catch (error) {
+        alert("No se pudieron cargar las rutas: " + error.message);
+    }
+}
+
+$("btn-registrar-ruta").addEventListener("click", () => {
+    mostrarFormulario();
+});
+
+$("search-rutas").addEventListener("input", event => {
+    cargarRutas(event.target.value);
+});
+
+$("tbody-rutas").addEventListener("click", async event => {
+    const editar = event.target.closest(".btn-ruta-editar");
+    const eliminar = event.target.closest(".btn-ruta-eliminar");
+
+    if (editar) {
+        const ruta = rutas.find(r =>
+            r.id === Number(editar.dataset.id)
+        );
+
+        if (ruta) mostrarFormulario(ruta);
+    }
+
+    if (eliminar) {
+        const ruta = rutas.find(r =>
+            r.id === Number(eliminar.dataset.id)
+        );
+
+        if (!ruta) return;
+
+        if (!confirm(`¿Eliminar la ruta ${ruta.code} - ${ruta.name}?`)) {
+            return;
+        }
+
+        try {
+            await api(`/routes/${ruta.id}`, {
+                method: "DELETE"
+            });
+
+            await cargarRutas($("search-rutas").value);
+
+        } catch (error) {
+            alert(error.message);
+        }
+    }
+});
+
+$("btn-logout")?.addEventListener("click", () => {
+    localStorage.removeItem("access_token");
+    localStorage.removeItem("usuario");
+    location.replace("Login.html");
+});
+
+const estilos = document.createElement("style");
+
+estilos.textContent = `
+#modal-ruta {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(15,23,42,.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+}
+
+.ruta-modal {
+    background: white;
+    width: min(100%, 520px);
+    padding: 26px;
+    border-radius: 16px;
+    max-height: 90vh;
+    overflow: auto;
+}
+
+.ruta-modal form {
+    display: grid;
+    gap: 13px;
+}
+
+.ruta-modal label {
+    display: grid;
+    gap: 6px;
+    font-weight: 700;
+    color: #334155;
+}
+
+.ruta-modal input,
+.ruta-modal textarea {
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.ruta-modal .ruta-check {
+    display: flex;
+    align-items: center;
+}
+
+.ruta-modal .ruta-check input {
+    width: auto;
+}
+
+.ruta-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.ruta-actions button,
+.btn-ruta-editar,
+.btn-ruta-eliminar {
+    border: 0;
+    border-radius: 8px;
+    padding: 9px 12px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.btn-ruta-editar {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.btn-ruta-eliminar {
+    background: #fee2e2;
+    color: #b91c1c;
+    margin-left: 5px;
+}
+
+#ruta-error {
+    color: #b91c1c;
+}
+`;
+
+document.head.appendChild(estilos);
+
+cargarRutas();
