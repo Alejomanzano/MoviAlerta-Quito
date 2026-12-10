@@ -64,14 +64,15 @@ export class IncidencesService {
       }
     }
 
-    const incidence = this.incidenceRepository.create({
-      type: data.type,
-      description: data.description,
-      severity: data.severity,
-      isActive: data.isActive ?? true,
-      route,
-      stop,
-    });
+      const incidence = this.incidenceRepository.create({
+        type: data.type,
+        description: data.description,
+        severity: data.severity,
+        isActive: data.isActive ?? true,
+        createdAt: new Date(),
+        route,
+        stop,
+      });
 
     return await this.incidenceRepository.save(incidence);
   }

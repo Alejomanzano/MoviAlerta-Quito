@@ -27,6 +27,9 @@ export class Incidence {
   @Column({ default: true })
   isActive!: boolean;
 
+    @Column({ type: 'timestamptz', nullable: true, default: null })
+   createdAt!: Date | null;
+
   @ManyToOne(() => Route, { nullable: false, onDelete: 'RESTRICT' })
   @JoinColumn({ name: 'routeId' })
   route!: Route;

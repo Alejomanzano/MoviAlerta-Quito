@@ -1,5 +1,6 @@
-
-const API_URL = "https://movialerta-quito.onrender.com";
+const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
+    ? "http://localhost:3000"
+    : "https://movialerta-quito.onrender.com";
 
 // Obtener el token de la sesión
 const token = localStorage.getItem("access_token");
