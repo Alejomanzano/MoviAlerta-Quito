@@ -149,6 +149,7 @@ async function cargarRutas(filtro = "") {
 
         $("tbody-rutas").innerHTML = filtradas.map(ruta => `
             <tr>
+                <td>${escapar(ruta.id)}</td>
                 <td>
                     <strong>${escapar(ruta.name)}</strong>
                     <br>
@@ -354,4 +355,8 @@ async function cargarRutas() {
     } catch (error) {
         alert("No se pudieron cargar las rutas: " + error.message);
     }
+    
 }
+$("search-rutas").addEventListener("input", mostrarRutas);
+
+cargarRutas();

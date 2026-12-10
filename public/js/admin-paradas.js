@@ -350,11 +350,18 @@ function mostrarParadas(filtro = "") {
 
     const busqueda = filtro.toLowerCase();
 
-    const filtradas = paradas.filter(parada =>
-        `${parada.name} ${parada.address}`
-            .toLowerCase()
-            .includes(busqueda)
-    );
+    const filtradas = paradas.filter(parada => {
+    const nombre = (parada.name || "").trim();
+
+    // Ocultar nombres genéricos como "Parada municipal 4"
+    if (/^Parada municipal\s+\d+$/i.test(nombre)) {
+        return false;
+    }
+
+    return `${parada.id} ${nombre} ${parada.address || ""}`
+        .toLowerCase()
+        .includes(busqueda);
+    });
 
     tbody.innerHTML = filtradas.map(parada => {
         const estado = parada.isActive ? "Activa" : "Inactiva";
@@ -365,6 +372,7 @@ function mostrarParadas(filtro = "") {
 
         return `
             <tr>
+                <td>${escapar(parada.id)}</td>
                 <td>
                     <strong>${escapar(parada.name)}</strong>
                     <br>
