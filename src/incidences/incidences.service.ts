@@ -77,6 +77,129 @@ export class IncidencesService {
     return await this.incidenceRepository.save(incidence);
   }
 
+
+  // Generar análisis estadístico para el informe
+  async generateReport(months: number) {
+    const allowedMonths = [1, 3, 6, 12];
+
+    if (!allowedMonths.includes(months)) {
+      throw new Error('El período debe ser 1, 3, 6 o 12 meses');
+    }
+
+    const incidences = await this.findAll();
+
+    const now = new Date();
+    const startDate = new Date(now);
+    startDate.setMonth(startDate.getMonth() - months);
+
+    const historical = incidences.filter(
+      (incidence) => !incidence.createdAt,
+    );
+
+    const filtered = incidences.filter((incidence) => {
+      if (!incidence.createdAt) return false;
+
+      const date = new Date(incidence.createdAt);
+
+      return date >= startDate && date <= now;
+    });
+
+    const countBy = (items: any[], getKey: (item: any) => string) => {
+      const result = new Map<string, number>();
+
+      items.forEach((item) => {
+        const key = getKey(item);
+        result.set(key, (result.get(key) ?? 0) + 1);
+      });
+
+      return Array.from(result, ([name, total]) => ({
+        name,
+        total,
+      })).sort((a, b) => b.total - a.total);
+    };
+
+    const bySeverity = countBy(
+      filtered,
+      (item) => item.severity,
+    );
+
+    const byType = countBy(
+      filtered,
+      (item) => item.type,
+    );
+
+    const byRoute = countBy(
+      filtered,
+      (item) => `${item.route.code} - ${item.route.name}`,
+    );
+
+    const byStop = countBy(
+      filtered.filter((item) => item.stop),
+      (item) => item.stop.name,
+    );
+
+    const monthly = countBy(
+      filtered,
+      (item) => {
+        const date = new Date(item.createdAt);
+        return `${date.getUTCFullYear()}-${String(
+          date.getUTCMonth() + 1,
+        ).padStart(2, '0')}`;
+      },
+    );
+
+    const severityOrder: Record<string, number> = {
+      Alta: 3,
+      Media: 2,
+      Baja: 1,
+    };
+
+    const byRouteSeverity = [...filtered].sort(
+      (a, b) =>
+        (severityOrder[b.severity] ?? 0) -
+        (severityOrder[a.severity] ?? 0),
+    );
+
+    const byStopSeverity = byRouteSeverity.filter(
+      (item) => item.stop,
+    );
+
+    return {
+      period: {
+        months,
+        from: startDate,
+        to: now,
+      },
+
+      summary: {
+        total: filtered.length,
+        active: filtered.filter((item) => item.isActive).length,
+        inactive: filtered.filter((item) => !item.isActive).length,
+        historicalWithoutDate: historical.length,
+      },
+
+      bySeverity,
+      byType,
+      byRoute,
+      byStop,
+      monthly,
+
+      mostSevereIncidence:
+        byRouteSeverity[0] ?? null,
+
+      mostAffectedRoute:
+        byRoute[0] ?? null,
+
+      mostAffectedStop:
+        byStop[0] ?? null,
+
+      mostSevereStopIncidence:
+        byStopSeverity[0] ?? null,
+
+      incidences: filtered,
+    };
+  }
+
   // Consultar todas las incidencias
   async findAll() {
     return await this.incidenceRepository.find({

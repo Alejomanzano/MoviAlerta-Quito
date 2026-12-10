@@ -1,4 +1,4 @@
-import {Controller,Get,Post,Put,Delete,Body,Param,ParseIntPipe,UseGuards,} from '@nestjs/common';
+import {Controller,Get,Post,Put,Delete,Body,Param,ParseIntPipe,UseGuards,Query} from '@nestjs/common';
 import { IncidencesService } from './incidences.service.js';
 import { JwtAuthGuard } from '../auth/jwt-auth.guard.js';
 import { CreateIncidenceDto } from './dto/create-incidence.dto.js';
@@ -23,6 +23,11 @@ export class IncidencesController {
   @Get()
   findAll() {
     return this.incidencesService.findAll();
+  }
+
+    @Get('report')
+  generateReport(@Query('months') months: string) {
+    return this.incidencesService.generateReport(Number(months));
   }
 
   // Consultar una incidencia por ID
