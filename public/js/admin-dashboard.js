@@ -121,6 +121,101 @@ function mostrarActividad(incidencias) {
     });
 }
 
+// Mostrar gráfico de incidencias por ubicación
+function mostrarGraficoIncidencias(incidencias) {
+    const canvas = document.getElementById("grafico-incidencias-ubicacion");
+    const mensajeVacio = document.getElementById("chart-empty");
+
+    if (!canvas || !mensajeVacio) return;
+
+    // Solo considerar incidencias asociadas a paradas con coordenadas válidas
+    const ubicadas = incidencias.filter(i =>
+        i.stop &&
+        i.stop.name &&
+        i.stop.latitude !== null &&
+        i.stop.latitude !== undefined &&
+        i.stop.longitude !== null &&
+        i.stop.longitude !== undefined &&
+        String(i.stop.latitude).trim() !== "" &&
+        String(i.stop.longitude).trim() !== "" &&
+        Number.isFinite(Number(i.stop.latitude)) &&
+        Number.isFinite(Number(i.stop.longitude))
+    );
+
+    // Agrupar por parada
+    const agrupadas = {};
+
+    ubicadas.forEach(i => {
+        const id = i.stop.id ?? i.stop.name;
+
+        if (!agrupadas[id]) {
+            agrupadas[id] = {
+                nombre: i.stop.name,
+                cantidad: 0
+            };
+        }
+
+        agrupadas[id].cantidad++;
+    });
+
+    const datos = Object.values(agrupadas)
+        .sort((a, b) => b.cantidad - a.cantidad)
+        .slice(0, 8);
+
+    if (datos.length === 0) {
+        canvas.style.display = "none";
+        mensajeVacio.hidden = false;
+        return;
+    }
+
+    canvas.style.display = "block";
+    mensajeVacio.hidden = true;
+
+    const ancho = canvas.clientWidth;
+    const alto = Math.max(280, datos.length * 42 + 50);
+    const escala = window.devicePixelRatio || 1;
+
+    canvas.width = ancho * escala;
+    canvas.height = alto * escala;
+    canvas.style.height = `${alto}px`;
+
+    const ctx = canvas.getContext("2d");
+    ctx.scale(escala, escala);
+
+    const espacioEtiqueta = Math.min(150, ancho * 0.38);
+    const espacioBarra = ancho - espacioEtiqueta - 45;
+    const maximo = Math.max(...datos.map(d => d.cantidad));
+
+    datos.forEach((dato, indice) => {
+        const y = 25 + indice * 42;
+        const largo = (dato.cantidad / maximo) * espacioBarra;
+
+        // Nombre de la parada
+        let nombre = dato.nombre;
+        if (nombre.length > 22) {
+            nombre = nombre.substring(0, 20) + "...";
+        }
+
+        ctx.fillStyle = "#4b5567";
+        ctx.font = "12px Arial";
+        ctx.textAlign = "right";
+        ctx.fillText(nombre, espacioEtiqueta - 10, y + 15);
+
+        // Barra
+        ctx.fillStyle = "#1d4ed8";
+        ctx.fillRect(espacioEtiqueta, y, largo, 20);
+
+        // Cantidad
+        ctx.fillStyle = "#374151";
+        ctx.textAlign = "left";
+        ctx.fillText(
+            dato.cantidad,
+            espacioEtiqueta + largo + 7,
+            y + 15
+        );
+    });
+}
+
 // Cargar toda la información
 async function cargarDashboard() {
     actualizarFecha();
@@ -139,6 +234,7 @@ async function cargarDashboard() {
 
         actualizarEstadisticas(rutas, paradas, incidencias);
         mostrarActividad(incidencias);
+        mostrarGraficoIncidencias(incidencias);
 
         console.log("Dashboard cargado correctamente.");
         console.log("Rutas:", rutas);

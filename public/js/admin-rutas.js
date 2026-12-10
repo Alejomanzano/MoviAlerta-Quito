@@ -149,7 +149,7 @@ async function cargarRutas(filtro = "") {
 
         $("tbody-rutas").innerHTML = filtradas.map(ruta => `
             <tr>
-                <td>${escapar(ruta.id)}</td>
+                
                 <td>
                     <strong>${escapar(ruta.name)}</strong>
                     <br>
@@ -331,6 +331,7 @@ function mostrarRutas() {
 
     $("tbody-rutas").innerHTML = filtradas.map(ruta => `
         <tr>
+            <td>${escapar(ruta.id)}</td>
             <td>
                 <strong>${escapar(ruta.name)}</strong>
                 <br>

@@ -419,3 +419,17 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
     font-size: 26px;
   }
 }
+
+/* Gráfico de incidencias por ubicación */
+.chart-container {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  padding: 16px 20px 20px;
+}
+
+.chart-container canvas {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+}

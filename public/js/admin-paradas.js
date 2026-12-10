@@ -7,6 +7,7 @@ const token = localStorage.getItem("access_token");
 
 let paradas = [];
 let rutas = [];
+let ordenParadas = "id-asc";
 
 const $ = (id) => document.getElementById(id);
 
@@ -351,6 +352,20 @@ function mostrarParadas(filtro = "") {
     const busqueda = filtro.toLowerCase();
 
     const filtradas = paradas.filter(parada => {
+            filtradas.sort((a, b) => {
+        switch (ordenParadas) {
+            case "id-asc":
+                return Number(a.id) - Number(b.id);
+            case "id-desc":
+                return Number(b.id) - Number(a.id);
+            case "az":
+                return (a.name || "").localeCompare(b.name || "", "es");
+            case "za":
+                return (b.name || "").localeCompare(a.name || "", "es");
+            default:
+                return 0;
+        }
+    });
     const nombre = (parada.name || "").trim();
 
     // Ocultar nombres genéricos como "Parada municipal 4"
@@ -551,6 +566,10 @@ async function cambiarEstadoParada(id) {
 // ==========================================
 
 function configurarEventos() {
+        $("orden-paradas").addEventListener("change", (evento) => {
+        ordenParadas = evento.target.value;
+        mostrarParadas($("search-paradas").value);
+    });
     $("btn-agregar-parada").addEventListener("click", abrirModal);
 
     $("search-paradas").addEventListener("input", (evento) => {

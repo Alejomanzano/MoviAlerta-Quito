@@ -51,6 +51,7 @@ function mostrarIncidencias(filtro = "") {
   $("empty-state").style.display = lista.length ? "none" : "block";
   tbody.innerHTML = lista.map(i => `
     <tr>
+      <td>${esc(i.id)}</td>
       <td><strong>${esc(i.type)}</strong><br>${esc(i.description)}</td>
       <td>${esc(i.route?.code || "")} - ${esc(i.route?.name || "Sin ruta")}</td>
       <td><strong>${esc(i.severity)}</strong></td>

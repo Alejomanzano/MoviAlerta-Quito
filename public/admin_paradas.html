@@ -67,7 +67,14 @@
           <!-- Buscador -->
           <label class="search">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <input type="search" id="search-paradas" placeholder="Buscar paradas..." />
+            <input type="search" id="search-paradas" placeholder="Buscar por ID, nombre, dirección o ruta..." />
+
+            <select id="orden-paradas" aria-label="Ordenar paradas">
+              <option value="id-asc">ID: menor a mayor</option>
+              <option value="id-desc">ID: mayor a menor</option>
+              <option value="az">Nombre: A-Z</option>
+              <option value="za">Nombre: Z-A</option>
+            </select>
           </label>
 
           <!-- Botón de notificaciones -->

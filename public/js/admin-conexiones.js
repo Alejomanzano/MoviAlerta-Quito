@@ -64,6 +64,7 @@ const buscador = document.getElementById("search-conexiones");
 let rutas = [];
 let paradas = [];
 let conexiones = [];
+let ordenConexiones = "id-asc";
 
 // ==========================================
 // CARGAR DATOS
@@ -123,21 +124,48 @@ function renderizarConexiones(filtro = "") {
     const texto = filtro.toLowerCase().trim();
 
     const filtradas = conexiones.filter(conexion => {
-        const contenido = `
-            ${conexion.routeCode}
-            ${conexion.routeName}
-            ${conexion.stop.name}
-            ${conexion.sequence}
-        `.toLowerCase();
+    const contenido = `
+        ${conexion.id}
+        ${conexion.routeCode}
+        ${conexion.routeName}
+        ${conexion.stop?.name || ""}
+        ${conexion.sequence}
+    `.toLowerCase();
 
-        return contenido.includes(texto);
-    });
+    return contenido.includes(texto);
+});
+
+filtradas.sort((a, b) => {
+    switch (ordenConexiones) {
+        case "id-asc":
+            return Number(a.id) - Number(b.id);
+        case "id-desc":
+            return Number(b.id) - Number(a.id);
+        case "secuencia-asc":
+            return Number(a.sequence) - Number(b.sequence);
+        case "secuencia-desc":
+            return Number(b.sequence) - Number(a.sequence);
+        case "ruta-az":
+            return (a.routeCode || "").localeCompare(b.routeCode || "", "es");
+        case "ruta-za":
+            return (b.routeCode || "").localeCompare(a.routeCode || "", "es");
+        case "parada-az":
+            return (a.stop?.name || "").localeCompare(b.stop?.name || "", "es");
+        case "parada-za":
+            return (b.stop?.name || "").localeCompare(a.stop?.name || "", "es");
+        default:
+            return 0;
+    }
+});
 
     contador.textContent = `${filtradas.length} resultados`;
     emptyState.style.display = filtradas.length ? "none" : "block";
 
     filtradas.forEach(conexion => {
         const fila = document.createElement("tr");
+
+        const celdaId = document.createElement("td");
+        celdaId.textContent = conexion.id;
 
         const celdaRuta = document.createElement("td");
         celdaRuta.textContent =
@@ -154,6 +182,7 @@ function renderizarConexiones(filtro = "") {
         celdaAcciones.textContent = "—";
 
         fila.append(
+            celdaId,
             celdaRuta,
             celdaParada,
             celdaOrden,
@@ -326,6 +355,11 @@ async function guardarConexion(event) {
 btnAsociar.addEventListener("click", abrirModal);
 
 buscador.addEventListener("input", () => {
+    renderizarConexiones(buscador.value);
+});
+
+document.getElementById("orden-conexiones").addEventListener("change", (evento) => {
+    ordenConexiones = evento.target.value;
     renderizarConexiones(buscador.value);
 });
 

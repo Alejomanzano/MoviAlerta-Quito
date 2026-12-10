@@ -67,7 +67,18 @@
           <!-- Buscador -->
           <label class="search">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <input type="search" id="search-conexiones" placeholder="Buscar conexiones..." />
+            <input type="search" id="search-conexiones" placeholder="Buscar por ruta, parada o secuencia..." />
+
+            <select id="orden-conexiones" aria-label="Ordenar conexiones">
+              <option value="id-asc">ID: menor a mayor</option>
+              <option value="id-desc">ID: mayor a menor</option>
+                <option value="secuencia-asc">Secuencia: menor a mayor</option>
+                <option value="secuencia-desc">Secuencia: mayor a menor</option>
+                <option value="ruta-az">Ruta: A-Z</option>
+                <option value="ruta-za">Ruta: Z-A</option>
+                <option value="parada-az">Parada: A-Z</option>
+                <option value="parada-za">Parada: Z-A</option>
+            </select>
           </label>
 
           <!-- Botón de notificaciones -->
@@ -112,6 +123,7 @@
           <table class="table">
             <thead>
               <tr>
+                <th>Id</th>
                   <th>Ruta</th>
                   <th>Parada</th>
                   <th>Orden</th>

@@ -152,6 +152,25 @@
           </article>
         </section>
 
+        <!-- Gráfico de incidencias por ubicación -->
+          <section class="panel">
+            <div class="panel__head">
+              <div>
+                <h3 class="panel__title">Incidencias por ubicación</h3>
+                <p class="panel__sub">
+                  Distribución de incidencias en paradas con coordenadas registradas
+                </p>
+              </div>
+            </div>
+
+            <div class="chart-container">
+              <canvas id="grafico-incidencias-ubicacion"></canvas>
+              <p id="chart-empty" class="empty__text" hidden>
+                No hay incidencias con ubicaciones registradas.
+              </p>
+            </div>
+          </section>
+
         <!-- FILA INFERIOR: actividad reciente (izquierda) + accesos rápidos (derecha) -->
         <div class="dash-grid">
 
