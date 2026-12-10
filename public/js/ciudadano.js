@@ -51,14 +51,32 @@ window.MoviAlertaAPI = {
 console.log("CIUDADANO.JS CARGADO CORRECTAMENTE");
 
 function obtenerNombreParada(parada) {
-    if (parada.externalId != null) {
-        const latitud = Number(parada.latitude).toFixed(5);
-        const longitud = Number(parada.longitude).toFixed(5);
+    if (!parada) return "Parada sin nombre";
 
-        return `Parada GIS #${parada.externalId} (${latitud}, ${longitud})`;
+    const nombre = (parada.name || "").trim();
+
+    // Priorizar el nombre real de la parada.
+    if (nombre && !/^parada gis\b/i.test(nombre)) {
+        return nombre;
     }
 
-    return parada.name;
+    // Si no tiene nombre visible, utilizar su dirección.
+    const direccion = (parada.address || "").trim();
+
+    if (direccion && !/^parada gis\b/i.test(direccion)) {
+        return direccion;
+    }
+
+    return "Parada sin nombre";
+}
+
+// Bloquear temporalmente paradas municipales en la interfaz ciudadana
+function esParadaBloqueada(parada) {
+    const nombre = (parada.name || "").toLowerCase();
+    const direccion = (parada.address || "").toLowerCase();
+
+    return nombre.includes("parada municipal") ||
+           direccion.includes("parada municipal");
 }
 function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
     const input = document.getElementById(inputId);
@@ -145,7 +163,9 @@ async function cargarDatosIniciales() {
         ]);
 
         const rutasActivas = rutas.filter(ruta => ruta.isActive);
-        const paradasActivas = paradas.filter(parada => parada.isActive);
+        const paradasActivas = paradas.filter(
+            parada => parada.isActive && !esParadaBloqueada(parada)
+        );
         // Cargar paradas públicas para el buscador de viajes
         const respuestaParadasPublicas = await fetch(`${API_URL}/stops/public`);
 
@@ -153,7 +173,8 @@ async function cargarDatosIniciales() {
             throw new Error("No se pudieron cargar las paradas públicas.");
         }
 
-        paradasPublicas = await respuestaParadasPublicas.json();
+        paradasPublicas = (await respuestaParadasPublicas.json())
+        .filter(parada => !esParadaBloqueada(parada));
 
         // Configurar buscadores de origen y destino
         configurarAutocomplete(
@@ -249,168 +270,236 @@ document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 // ==========================================
 
 
+
 function dibujarDiagrama(tramos) {
     const contenedor = document.getElementById("route-diagram");
-
-    if (!contenedor) return;
+    if (!contenedor || !tramos?.length) return;
 
     contenedor.innerHTML = "";
 
-    const colores = ["#2563eb", "#dc2626", "#059669"];
-    const ancho = 1000;
-    const altoTramo = 160;
-    const alto = tramos.length * altoTramo + 60;
+    const NS = "http://www.w3.org/2000/svg";
+    const ancho = 1100;
+    const alto = 460;
 
-    const svg = document.createElementNS(
-        "http://www.w3.org/2000/svg",
-        "svg"
-    );
-
+    const svg = document.createElementNS(NS, "svg");
     svg.setAttribute("viewBox", `0 0 ${ancho} ${alto}`);
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Diagrama esquemático del recorrido");
+    svg.setAttribute("aria-label", "Mapa esquemático ilustrado del recorrido");
+
+    function crearElemento(tipo, atributos, texto) {
+        const elemento = document.createElementNS(NS, tipo);
+
+        Object.entries(atributos).forEach(([clave, valor]) => {
+            elemento.setAttribute(clave, valor);
+        });
+
+        if (texto) elemento.textContent = texto;
+        svg.appendChild(elemento);
+        return elemento;
+    }
+
+    // FONDO DEL MAPA
+    crearElemento("rect", {
+        x: 0, y: 0, width: ancho, height: alto,
+        fill: "#eaf0e8"
+    });
+
+    // MANZANAS Y EDIFICIOS
+    const edificios = [
+        [35, 35, 180, 85], [260, 35, 190, 85],
+        [500, 35, 180, 85], [730, 35, 320, 85],
+        [35, 350, 180, 75], [270, 350, 190, 75],
+        [510, 350, 180, 75], [750, 350, 300, 75]
+    ];
+
+    edificios.forEach((b, i) => {
+        crearElemento("rect", {
+            x: b[0], y: b[1], width: b[2], height: b[3],
+            rx: 10,
+            fill: i % 3 === 0 ? "#d5dfd2" : "#dce3df",
+            stroke: "#c2cec3",
+            "stroke-width": 2
+        });
+    });
+
+    // PARQUE
+    crearElemento("rect", {
+        x: 850, y: 145, width: 190, height: 65,
+        rx: 18, fill: "#b9d8b0"
+    });
+
+    crearElemento("text", {
+        x: 945, y: 182,
+        "text-anchor": "middle",
+        fill: "#426b45",
+        "font-size": 15,
+        "font-weight": "bold"
+    }, "ÁREA VERDE");
+
+    // CALLES SECUNDARIAS DEL MAPA
+    crearElemento("path", {
+        d: "M0 145 H1100 M0 325 H1100 M230 0 V460 M480 0 V460 M710 0 V460",
+        fill: "none",
+        stroke: "#ffffff",
+        "stroke-width": 24
+    });
+
+    crearElemento("path", {
+        d: "M0 145 H1100 M0 325 H1100 M230 0 V460 M480 0 V460 M710 0 V460",
+        fill: "none",
+        stroke: "#cbd5d1",
+        "stroke-width": 2,
+        "stroke-dasharray": "8 8"
+    });
+
+    const colores = ["#2563eb", "#dc2626", "#059669"];
 
     tramos.forEach((tramo, indice) => {
         const paradas = tramo.recorrido;
+        if (!paradas?.length) return;
+
         const color = colores[indice % colores.length];
-        const y = 55 + indice * altoTramo;
+        const puntos = paradas.map((item, i) => {
+            const t = paradas.length > 1
+                ? i / (paradas.length - 1)
+                : 0.5;
 
-        const inicioX = 80;
-        const espacio = paradas.length > 1
-            ? (ancho - 120) / (paradas.length - 1)
-            : 0;
-
-        const finalX = inicioX + espacio * (paradas.length - 1);
-
-// Calle gris
-const calle = document.createElementNS(
-    "http://www.w3.org/2000/svg",
-    "line"
-);
-
-calle.setAttribute("x1", inicioX);
-calle.setAttribute("x2", finalX);
-calle.setAttribute("y1", y);
-calle.setAttribute("y2", y);
-calle.setAttribute("stroke", "#94a3b8");
-calle.setAttribute("stroke-width", "24");
-calle.setAttribute("stroke-linecap", "round");
-
-svg.appendChild(calle);
-
-// Línea discontinua de la calle
-const divisoria = document.createElementNS(
-    "http://www.w3.org/2000/svg",
-    "line"
-);
-
-divisoria.setAttribute("x1", inicioX);
-divisoria.setAttribute("x2", finalX);
-divisoria.setAttribute("y1", y);
-divisoria.setAttribute("y2", y);
-divisoria.setAttribute("stroke", "#ffffff");
-divisoria.setAttribute("stroke-width", "2");
-divisoria.setAttribute("stroke-dasharray", "10 8");
-
-svg.appendChild(divisoria);
-
-        // Recorrido de la ruta
-        const recorrido = document.createElementNS(
-            "http://www.w3.org/2000/svg",
-            "line"
-        );
-
-        recorrido.setAttribute("x1", inicioX);
-        recorrido.setAttribute("x2", finalX);
-        recorrido.setAttribute("y1", y - 4);
-        recorrido.setAttribute("y2", y - 4);
-        recorrido.setAttribute("stroke", color);
-        recorrido.setAttribute("stroke-width", "5");
-        recorrido.setAttribute("stroke-linecap", "round");
-
-        svg.appendChild(recorrido);
-
-        const etiqueta = document.createElementNS(
-            "http://www.w3.org/2000/svg",
-            "text"
-        );
-
-        etiqueta.setAttribute("x", inicioX);
-        etiqueta.setAttribute("y", y - 25);
-        etiqueta.setAttribute("fill", color);
-        etiqueta.setAttribute("font-size", "15");
-        etiqueta.setAttribute("font-weight", "bold");
-        etiqueta.textContent = `${tramo.ruta.code} · ${tramo.ruta.name}`;
-
-        svg.appendChild(etiqueta);
-
-        paradas.forEach((item, posicion) => {
-            const x = inicioX + espacio * posicion;
-
-            const circulo = document.createElementNS(
-                "http://www.w3.org/2000/svg",
-                "circle"
-            );
-
-            circulo.setAttribute("cx", x);
-            circulo.setAttribute("cy", y);
-            circulo.setAttribute("r", "9");
-            circulo.setAttribute("fill", "#ffffff");
-            circulo.setAttribute("stroke", color);
-            circulo.setAttribute("stroke-width", "4");
-
-            svg.appendChild(circulo);
-            const centro = document.createElementNS(
-                "http://www.w3.org/2000/svg",
-                "circle"
-            );
-
-            centro.setAttribute("cx", x);
-            centro.setAttribute("cy", y);
-            centro.setAttribute("r", "3");
-            centro.setAttribute("fill", color);
-
-            svg.appendChild(centro);
-
-            const nombre = document.createElementNS(
-                "http://www.w3.org/2000/svg",
-                "text"
-            );
-
-            nombre.setAttribute("x", x);
-            nombre.setAttribute("y", y + 32);
-            nombre.setAttribute("text-anchor", "middle");
-            nombre.setAttribute("fill", "#1e293b");
-            nombre.setAttribute("font-size", "12");
-            nombre.setAttribute("font-weight", "600");
-
-            const texto = obtenerNombreParada(item.stop);
-            nombre.textContent = texto.length > 22
-                ? texto.substring(0, 19) + "..."
-                : texto;
-
-            svg.appendChild(nombre);
+            return {
+                x: paradas.length > 1
+                    ? 75 + t * 950
+                    : 550,
+                y: 230 + Math.sin(t * Math.PI * 2) * 45
+            };
         });
 
-        if (indice < tramos.length - 1) {
-            const transbordo = document.createElementNS(
-                "http://www.w3.org/2000/svg",
-                "text"
+        // CREAR CAMINO CURVO
+        let camino = `M ${puntos[0].x} ${puntos[0].y}`;
+
+        for (let i = 1; i < puntos.length; i++) {
+            const anterior = puntos[i - 1];
+            const actual = puntos[i];
+            const mitadX = (anterior.x + actual.x) / 2;
+
+            camino += ` Q ${mitadX} ${anterior.y} ${mitadX} ${(anterior.y + actual.y) / 2}`;
+            camino += ` T ${actual.x} ${actual.y}`;
+        }
+
+        // BORDES DE LA CALLE
+        crearElemento("path", {
+            d: camino,
+            fill: "none",
+            stroke: "#ffffff",
+            "stroke-width": 58,
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+        });
+
+        // ASFALTO
+        crearElemento("path", {
+            d: camino,
+            fill: "none",
+            stroke: "#64748b",
+            "stroke-width": 48,
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+        });
+
+        // DIVISIÓN CENTRAL DE LA CALLE
+        crearElemento("path", {
+            d: camino,
+            fill: "none",
+            stroke: "#ffffff",
+            "stroke-width": 2,
+            "stroke-dasharray": "12 12",
+            "stroke-linecap": "round"
+        });
+
+        // RECORRIDO DE LA RUTA
+        crearElemento("path", {
+            d: camino,
+            fill: "none",
+            stroke: color,
+            "stroke-width": 6,
+            "stroke-linecap": "round"
+        });
+
+        // NOMBRE DE LA RUTA
+        crearElemento("rect", {
+            x: 400, y: 12, width: 300, height: 38,
+            rx: 12, fill: "#ffffff",
+            stroke: color, "stroke-width": 2
+        });
+
+        crearElemento("text", {
+            x: 550, y: 37,
+            "text-anchor": "middle",
+            fill: color,
+            "font-size": 17,
+            "font-weight": "bold"
+        }, `${tramo.ruta.code} · ${tramo.ruta.name}`);
+
+        // PARADAS
+        puntos.forEach((punto, i) => {
+            crearElemento("circle", {
+                cx: punto.x, cy: punto.y, r: 13,
+                fill: "#ffffff",
+                stroke: color,
+                "stroke-width": 5
+            });
+
+            crearElemento("circle", {
+                cx: punto.x, cy: punto.y, r: 5,
+                fill: color
+            });
+
+            const nombre = obtenerNombreParada(paradas[i].stop);
+            const etiquetaY = i % 2 === 0
+                ? punto.y - 43
+                : punto.y + 57;
+
+            const etiquetaAncho = Math.min(
+                180,
+                Math.max(105, nombre.length * 7)
             );
 
-            transbordo.setAttribute("x", ancho / 2);
-            transbordo.setAttribute("y", y + 65);
-            transbordo.setAttribute("text-anchor", "middle");
-            transbordo.setAttribute("fill", "#64748b");
-            transbordo.setAttribute("font-size", "12");
-            transbordo.textContent = "↓ Transbordo";
+            crearElemento("rect", {
+                x: punto.x - etiquetaAncho / 2,
+                y: etiquetaY - 19,
+                width: etiquetaAncho,
+                height: 27,
+                rx: 7,
+                fill: "#ffffff",
+                stroke: color,
+                "stroke-width": 1.5
+            });
 
-            svg.appendChild(transbordo);
+            crearElemento("text", {
+                x: punto.x,
+                y: etiquetaY,
+                "text-anchor": "middle",
+                fill: "#1e293b",
+                "font-size": 12,
+                "font-weight": "bold"
+            }, nombre.length > 23
+                ? nombre.substring(0, 20) + "..."
+                : nombre);
+        });
+
+        // TRANSBORDO
+        if (indice < tramos.length - 1) {
+            crearElemento("text", {
+                x: 550, y: 445,
+                "text-anchor": "middle",
+                fill: "#334155",
+                "font-size": 15,
+                "font-weight": "bold"
+            }, "↓ TRANSBORDO");
         }
     });
 
     contenedor.appendChild(svg);
 }
+
 
 
 async function buscarRutas() {
@@ -648,3 +737,208 @@ document.getElementById("btn-intercambiar")
         destino.value = valorOrigen;
         destinoId.value = valorOrigenId;
     });
+
+    // ==========================================
+// CONSULTAR INCIDENCIAS DE UN TRAYECTO
+// ==========================================
+
+async function consultarIncidencias() {
+    const origenId = Number(document.getElementById("inc-origen").value);
+    const destinoId = Number(document.getElementById("inc-destino").value);
+
+    const titulo = document.getElementById("inc-result-title");
+    const vacio = document.getElementById("inc-empty");
+    const lista = document.getElementById("inc-list");
+
+    if (!origenId || !destinoId || origenId === destinoId) {
+        alert("Selecciona un origen y un destino diferentes.");
+        return;
+    }
+
+    titulo.textContent = "Consultando incidencias...";
+    vacio.classList.add("is-hidden");
+    lista.classList.add("is-hidden");
+    lista.innerHTML = "";
+
+    try {
+        const [rutas, incidencias] = await Promise.all([
+            apiRequest("/routes"),
+            apiRequest("/incidences")
+        ]);
+
+        const rutasCoincidentes = [];
+
+        for (const ruta of rutas.filter(r => r.isActive)) {
+            const paradas = await apiRequest(
+                `/route-stops/route/${ruta.id}`
+            );
+
+            const inicio = paradas.findIndex(
+                p => p.stop?.id === origenId
+            );
+
+            const fin = paradas.findIndex(
+                p => p.stop?.id === destinoId
+            );
+
+            if (inicio !== -1 && fin > inicio) {
+                rutasCoincidentes.push({
+                    ruta,
+                    paradas: paradas.slice(inicio, fin + 1)
+                });
+            }
+        }
+
+        titulo.textContent = "Incidencias del trayecto";
+
+        const encontradas = incidencias.filter(incidencia => {
+            if (!incidencia.isActive) return false;
+
+            const tramo = rutasCoincidentes.find(
+                r => r.ruta.id === incidencia.route?.id
+            );
+
+            if (!tramo) return false;
+
+            return !incidencia.stop ||
+                tramo.paradas.some(p =>
+                    p.stop?.id === incidencia.stop.id
+                );
+        });
+
+        if (encontradas.length === 0) {
+            vacio.querySelector("strong").textContent =
+                "No se encontraron incidencias activas en este trayecto.";
+
+            vacio.classList.remove("is-hidden");
+            return;
+        }
+
+        encontradas.forEach(incidencia => {
+            const elemento = document.createElement("li");
+            elemento.className = "incident-item";
+
+            const punto = document.createElement("span");
+            punto.className = "incident-item__dot";
+
+            const contenido = document.createElement("div");
+
+            const nombre = document.createElement("strong");
+            nombre.textContent =
+                `${incidencia.type} · Gravedad ${incidencia.severity}`;
+
+            const detalle = document.createElement("span");
+            detalle.textContent =
+                `${incidencia.description} · ${incidencia.route.code} - ${incidencia.route.name}` +
+                (incidencia.stop
+                    ? ` · ${obtenerNombreParada(incidencia.stop)}`
+                    : "");
+
+            contenido.append(nombre, detalle);
+            elemento.append(punto, contenido);
+            lista.appendChild(elemento);
+        });
+
+        lista.classList.remove("is-hidden");
+
+    } catch (error) {
+        console.error("Error al consultar incidencias:", error);
+        titulo.textContent = "No se pudo realizar la consulta";
+        vacio.querySelector("strong").textContent =
+            "Ocurrió un error al consultar las incidencias.";
+        vacio.classList.remove("is-hidden");
+    }
+}
+
+document.getElementById("btn-consultar-trayecto")
+    ?.addEventListener("click", consultarIncidencias);
+
+
+// ==========================================
+// REGISTRAR INCIDENCIAS EN EL BACKEND
+// ==========================================
+
+const formularioReporte = document.getElementById("report-form");
+const modalReporte = document.getElementById("report-modal");
+const botonCerrarModal = document.getElementById("btn-modal-close");
+
+formularioReporte?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const origen = document.getElementById("rep-parada-origen");
+    const destino = document.getElementById("rep-parada-destino");
+    const tipo = document.getElementById("rep-tipo");
+    const descripcion = document.getElementById("rep-descripcion");
+    const ruta = document.getElementById("rep-ruta");
+
+    const severidadSeleccionada =
+        document.querySelector('input[name="severidad"]:checked');
+
+    const boton = document.getElementById("btn-registrar-reporte");
+
+    if (!origen.value || !destino.value || origen.value === destino.value) {
+        alert("Selecciona dos paradas diferentes.");
+        return;
+    }
+
+    if (!ruta.value || !tipo.value || !descripcion.value.trim() ||
+        !severidadSeleccionada) {
+        alert("Completa todos los campos del reporte.");
+        return;
+    }
+
+    // Convertir la escala visual 1-10 al formato que acepta el backend.
+    const valorSeveridad = Number(severidadSeleccionada.value);
+
+    const severidad = valorSeveridad <= 3
+        ? "Baja"
+        : valorSeveridad <= 7
+            ? "Media"
+            : "Alta";
+
+    // Guardar el tramo afectado dentro de la descripción.
+    const nombreOrigen = origen.options[origen.selectedIndex].text;
+    const nombreDestino = destino.options[destino.selectedIndex].text;
+
+    const descripcionCompleta =
+        `Tramo afectado: ${nombreOrigen} - ${nombreDestino}. ` +
+        descripcion.value.trim();
+
+    const reporte = {
+        type: tipo.value,
+        description: descripcionCompleta,
+        severity: severidad,
+        routeId: Number(ruta.value)
+    };
+
+    try {
+        boton.disabled = true;
+        boton.textContent = "Registrando reporte...";
+
+        await apiRequest("/incidences", {
+            method: "POST",
+            body: JSON.stringify(reporte)
+        });
+
+        formularioReporte.reset();
+
+        if (modalReporte) {
+            modalReporte.classList.remove("is-hidden");
+        } else {
+            alert("¡Reporte registrado correctamente!");
+        }
+
+    } catch (error) {
+        console.error("Error al registrar la incidencia:", error);
+        alert(error.message || "No se pudo registrar el reporte.");
+
+    } finally {
+        boton.disabled = false;
+        boton.innerHTML = "Registrar reporte";
+    }
+});
+
+// Cerrar el mensaje de confirmación.
+botonCerrarModal?.addEventListener("click", () => {
+    modalReporte?.classList.add("is-hidden");
+});
