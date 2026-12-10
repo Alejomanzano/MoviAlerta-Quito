@@ -249,6 +249,170 @@ document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 // ==========================================
 
 
+function dibujarDiagrama(tramos) {
+    const contenedor = document.getElementById("route-diagram");
+
+    if (!contenedor) return;
+
+    contenedor.innerHTML = "";
+
+    const colores = ["#2563eb", "#dc2626", "#059669"];
+    const ancho = 1000;
+    const altoTramo = 160;
+    const alto = tramos.length * altoTramo + 60;
+
+    const svg = document.createElementNS(
+        "http://www.w3.org/2000/svg",
+        "svg"
+    );
+
+    svg.setAttribute("viewBox", `0 0 ${ancho} ${alto}`);
+    svg.setAttribute("role", "img");
+    svg.setAttribute("aria-label", "Diagrama esquemático del recorrido");
+
+    tramos.forEach((tramo, indice) => {
+        const paradas = tramo.recorrido;
+        const color = colores[indice % colores.length];
+        const y = 55 + indice * altoTramo;
+
+        const inicioX = 80;
+        const espacio = paradas.length > 1
+            ? (ancho - 120) / (paradas.length - 1)
+            : 0;
+
+        const finalX = inicioX + espacio * (paradas.length - 1);
+
+// Calle gris
+const calle = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "line"
+);
+
+calle.setAttribute("x1", inicioX);
+calle.setAttribute("x2", finalX);
+calle.setAttribute("y1", y);
+calle.setAttribute("y2", y);
+calle.setAttribute("stroke", "#94a3b8");
+calle.setAttribute("stroke-width", "24");
+calle.setAttribute("stroke-linecap", "round");
+
+svg.appendChild(calle);
+
+// Línea discontinua de la calle
+const divisoria = document.createElementNS(
+    "http://www.w3.org/2000/svg",
+    "line"
+);
+
+divisoria.setAttribute("x1", inicioX);
+divisoria.setAttribute("x2", finalX);
+divisoria.setAttribute("y1", y);
+divisoria.setAttribute("y2", y);
+divisoria.setAttribute("stroke", "#ffffff");
+divisoria.setAttribute("stroke-width", "2");
+divisoria.setAttribute("stroke-dasharray", "10 8");
+
+svg.appendChild(divisoria);
+
+        // Recorrido de la ruta
+        const recorrido = document.createElementNS(
+            "http://www.w3.org/2000/svg",
+            "line"
+        );
+
+        recorrido.setAttribute("x1", inicioX);
+        recorrido.setAttribute("x2", finalX);
+        recorrido.setAttribute("y1", y - 4);
+        recorrido.setAttribute("y2", y - 4);
+        recorrido.setAttribute("stroke", color);
+        recorrido.setAttribute("stroke-width", "5");
+        recorrido.setAttribute("stroke-linecap", "round");
+
+        svg.appendChild(recorrido);
+
+        const etiqueta = document.createElementNS(
+            "http://www.w3.org/2000/svg",
+            "text"
+        );
+
+        etiqueta.setAttribute("x", inicioX);
+        etiqueta.setAttribute("y", y - 25);
+        etiqueta.setAttribute("fill", color);
+        etiqueta.setAttribute("font-size", "15");
+        etiqueta.setAttribute("font-weight", "bold");
+        etiqueta.textContent = `${tramo.ruta.code} · ${tramo.ruta.name}`;
+
+        svg.appendChild(etiqueta);
+
+        paradas.forEach((item, posicion) => {
+            const x = inicioX + espacio * posicion;
+
+            const circulo = document.createElementNS(
+                "http://www.w3.org/2000/svg",
+                "circle"
+            );
+
+            circulo.setAttribute("cx", x);
+            circulo.setAttribute("cy", y);
+            circulo.setAttribute("r", "9");
+            circulo.setAttribute("fill", "#ffffff");
+            circulo.setAttribute("stroke", color);
+            circulo.setAttribute("stroke-width", "4");
+
+            svg.appendChild(circulo);
+            const centro = document.createElementNS(
+                "http://www.w3.org/2000/svg",
+                "circle"
+            );
+
+            centro.setAttribute("cx", x);
+            centro.setAttribute("cy", y);
+            centro.setAttribute("r", "3");
+            centro.setAttribute("fill", color);
+
+            svg.appendChild(centro);
+
+            const nombre = document.createElementNS(
+                "http://www.w3.org/2000/svg",
+                "text"
+            );
+
+            nombre.setAttribute("x", x);
+            nombre.setAttribute("y", y + 32);
+            nombre.setAttribute("text-anchor", "middle");
+            nombre.setAttribute("fill", "#1e293b");
+            nombre.setAttribute("font-size", "12");
+            nombre.setAttribute("font-weight", "600");
+
+            const texto = obtenerNombreParada(item.stop);
+            nombre.textContent = texto.length > 22
+                ? texto.substring(0, 19) + "..."
+                : texto;
+
+            svg.appendChild(nombre);
+        });
+
+        if (indice < tramos.length - 1) {
+            const transbordo = document.createElementNS(
+                "http://www.w3.org/2000/svg",
+                "text"
+            );
+
+            transbordo.setAttribute("x", ancho / 2);
+            transbordo.setAttribute("y", y + 65);
+            transbordo.setAttribute("text-anchor", "middle");
+            transbordo.setAttribute("fill", "#64748b");
+            transbordo.setAttribute("font-size", "12");
+            transbordo.textContent = "↓ Transbordo";
+
+            svg.appendChild(transbordo);
+        }
+    });
+
+    contenedor.appendChild(svg);
+}
+
+
 async function buscarRutas() {
     const origenId = Number(document.getElementById("plan-origen-id").value);
     const destinoId = Number(document.getElementById("plan-destino-id").value);
@@ -383,6 +547,9 @@ async function buscarRutas() {
         resultado.innerHTML = "";
 
         resultados.forEach((tramos, indice) => {
+            if (indice === 0) {
+                dibujarDiagrama(tramos);
+            }
             const tarjeta = document.createElement("div");
             tarjeta.className = "route-card__content";
 

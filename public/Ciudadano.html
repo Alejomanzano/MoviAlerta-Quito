@@ -435,31 +435,21 @@
       <a href="#panel-section" id="btn-volver-panel" class="goto-panel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg> Volver al panel</a>
 
       <!-- Contenedor del mapa -->
-      <div id="map" class="map"></div>
-
-      <!-- Tarjeta de ubicación (arriba izquierda) -->
-      <div class="map-badge">
-        <span class="map-badge__icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-        <div>
-          <p class="map-badge__title">Quito, Ecuador</p>
-          <p class="map-badge__sub">Mapa de movilidad</p>
+      <div id="map" class="map">
+        <div class="map-header">
+            <h2>MOVIALERTA QUITO</h2>
+            <p>Mapa esquemático de rutas y paradas</p>
         </div>
-      </div>
 
-      <!-- Leyenda (abajo izquierda) -->
-      <div class="legend">
-        <span class="legend__item"><span class="legend__line"></span> Trayecto</span>
-        <span class="legend__item"><span class="legend__dot"></span> Estación</span>
-      </div>
+        <div id="route-diagram" class="route-diagram">
+            <p>Busca un recorrido para visualizar sus rutas aquí.</p>
+        </div>
+    </div>
+
+      
 
       <!-- Controles del mapa (abajo derecha) -->
-      <div class="map-controls">
-        <button type="button" id="map-locate" class="map-btn" aria-label="Mi ubicación"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg></button>
-        <div class="map-controls__group">
-          <button type="button" id="map-zoom-in" class="map-btn" aria-label="Acercar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
-          <button type="button" id="map-zoom-out" class="map-btn" aria-label="Alejar"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
-        </div>
-      </div>
+      
     </main>
 
   </div>
