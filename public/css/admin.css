@@ -266,3 +266,156 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
   .stats { grid-template-columns: 1fr; }
   .user__info { display: none; }
 }
+
+
+/* =========================================================
+   INFORME PDF - BOTÓN Y MODAL
+   ========================================================= */
+
+.btn--report {
+  margin-top: 14px;
+  background: #ffffff;
+  color: #1740b8;
+  border: 1px solid rgba(255,255,255,.7);
+}
+
+.btn--report:hover {
+  background: #e8efff;
+  transform: translateY(-1px);
+}
+
+.report-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(11, 27, 58, .65);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.report-modal.is-open {
+  display: flex;
+}
+
+.report-modal__content {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0,0,0,.2);
+  overflow: hidden;
+  animation: reportModalIn .2s ease;
+}
+
+@keyframes reportModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.report-modal__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-modal__header h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 23px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.report-modal__header p:last-child {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.report-modal__close {
+  font-size: 27px;
+  color: var(--text);
+  line-height: 1;
+}
+
+.report-modal__close:hover {
+  color: var(--red);
+}
+
+.report-modal__body {
+  padding: 24px;
+}
+
+.report-modal__body label {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.report-modal__body select {
+  width: 100%;
+  height: 43px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0 12px;
+  font-family: inherit;
+  font-size: 13px;
+  color: var(--navy);
+  background: #ffffff;
+  outline: none;
+}
+
+.report-modal__body select:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(29,78,216,.1);
+}
+
+.report-modal__hint {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.report-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  background: #f8faff;
+  border-top: 1px solid var(--border);
+}
+
+.btn--cancel {
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.btn--cancel:hover {
+  background: var(--bg);
+}
+
+@media (max-width: 520px) {
+  .report-modal__header,
+  .report-modal__body {
+    padding: 18px;
+  }
+
+  .report-modal__footer {
+    padding: 14px 18px;
+  }
+
+  .banner__title {
+    font-size: 26px;
+  }
+}

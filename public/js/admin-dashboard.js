@@ -163,3 +163,131 @@ async function cargarDashboard() {
 
 // Ejecutar al abrir el dashboard
 document.addEventListener("DOMContentLoaded", cargarDashboard);
+
+
+// =========================================================
+// MODAL PARA GENERAR INFORME
+// =========================================================
+(() => {
+  const modal = document.getElementById('modal-informe');
+  const btnAbrir = document.getElementById('btn-imprimir-informe');
+  const btnCerrar = document.getElementById('cerrar-modal-informe');
+  const btnCancelar = document.getElementById('cancelar-informe');
+
+  if (!modal || !btnAbrir || !btnCerrar || !btnCancelar) {
+    console.error('No se encontraron los elementos del modal de informe.');
+    return;
+  }
+
+  // Abrir modal
+  btnAbrir.addEventListener('click', () => {
+    modal.classList.add('is-open');
+  });
+
+  // Cerrar modal
+  function cerrarModal() {
+    modal.classList.remove('is-open');
+  }
+
+  btnCerrar.addEventListener('click', cerrarModal);
+  btnCancelar.addEventListener('click', cerrarModal);
+
+  // Cerrar al hacer clic fuera del contenido
+  modal.addEventListener('click', (event) => {
+    if (event.target === modal) {
+      cerrarModal();
+    }
+  });
+
+  // Cerrar al presionar Escape
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      cerrarModal();
+    }
+  });
+})();
+
+
+ // =========================================================
+ // CONSULTAR DATOS DEL INFORME
+ // =========================================================
+(() => {
+  const btnGenerar = document.getElementById('generar-informe');
+  const selectorPeriodo = document.getElementById('periodo-informe');
+  const modal = document.getElementById('modal-informe');
+
+  if (!btnGenerar || !selectorPeriodo) {
+    console.error('No se encontraron los elementos para generar el informe.');
+    return;
+  }
+
+  btnGenerar.addEventListener('click', async () => {
+    const meses = Number(selectorPeriodo.value);
+
+    if (![1, 3, 6, 12].includes(meses)) {
+      alert('Selecciona un período válido.');
+      return;
+    }
+
+    if (!token) {
+      alert('Tu sesión ha expirado. Inicia sesión nuevamente.');
+      return;
+    }
+
+    const textoOriginal = btnGenerar.textContent;
+
+    try {
+      btnGenerar.disabled = true;
+      btnGenerar.textContent = 'Consultando datos...';
+
+      const respuesta = await fetch(
+        `${API_URL}/incidences/report?months=${meses}`,
+        {
+          method: 'GET',
+          headers: {
+            Authorization: `Bearer ${token}`,
+            'Content-Type': 'application/json'
+          }
+        }
+      );
+
+      if (!respuesta.ok) {
+        throw new Error(`Error del servidor: ${respuesta.status}`);
+      }
+
+      const informe = await respuesta.json();
+
+      // Validar la estructura básica del informe
+      if (!informe || typeof informe !== 'object' ||
+          !informe.summary || !Array.isArray(informe.incidences)) {
+        throw new Error('El servidor devolvió un informe con formato inesperado.');
+      }
+
+      console.log('========== DATOS DEL INFORME ==========');
+      console.log('Período:', meses, 'mes(es)');
+      console.log('Resumen:', informe.summary);
+      console.log('Por gravedad:', informe.bySeverity);
+      console.log('Por tipo:', informe.byType);
+      console.log('Por ruta:', informe.byRoute);
+      console.log('Por parada:', informe.byStop);
+      console.log('Evolución mensual:', informe.monthly);
+      console.log('Detalle de incidencias:', informe.incidences);
+      console.log('Informe completo:', informe);
+
+      alert(
+        'Los datos del informe se obtuvieron correctamente. ' +
+        'Revisa la consola del navegador para ver el resultado.'
+      );
+
+      modal.classList.remove('is-open');
+
+    } catch (error) {
+      console.error('Error al generar los datos del informe:', error);
+      alert(`No se pudo obtener el informe: ${error.message}`);
+
+    } finally {
+      btnGenerar.disabled = false;
+      btnGenerar.textContent = textoOriginal;
+    }
+  });
+})();
