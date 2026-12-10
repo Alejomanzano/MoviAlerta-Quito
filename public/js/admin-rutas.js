@@ -7,6 +7,7 @@ const token = localStorage.getItem("access_token");
 const $ = (id) => document.getElementById(id);
 
 let rutas = [];
+let ordenRutas = "az";
 
 if (!token) {
     location.replace("Login.html");
@@ -180,8 +181,9 @@ $("btn-registrar-ruta").addEventListener("click", () => {
     mostrarFormulario();
 });
 
-$("search-rutas").addEventListener("input", event => {
-    cargarRutas(event.target.value);
+$("orden-rutas").addEventListener("change", event => {
+    ordenRutas = event.target.value;
+    mostrarRutas();
 });
 
 $("tbody-rutas").addEventListener("click", async event => {
@@ -212,7 +214,7 @@ $("tbody-rutas").addEventListener("click", async event => {
                 method: "DELETE"
             });
 
-            await cargarRutas($("search-rutas").value);
+            await cargarRutas();
 
         } catch (error) {
             alert(error.message);
@@ -312,4 +314,44 @@ estilos.textContent = `
 
 document.head.appendChild(estilos);
 
-cargarRutas();
+function mostrarRutas() {
+    const texto = $("search-rutas").value.toLowerCase().trim();
+
+    const filtradas = rutas
+        .filter(ruta =>
+            `${ruta.code} ${ruta.name} ${ruta.description || ""}`
+                .toLowerCase()
+                .includes(texto)
+        )
+        .sort((a, b) => {
+            const comparacion = a.name.localeCompare(b.name, "es");
+            return ordenRutas === "az" ? comparacion : -comparacion;
+        });
+
+    $("tbody-rutas").innerHTML = filtradas.map(ruta => `
+        <tr>
+            <td>
+                <strong>${escapar(ruta.name)}</strong>
+                <br>
+                <small>${escapar(ruta.description || "")}</small>
+            </td>
+            <td>${escapar(ruta.code)}</td>
+            <td class="is-right">
+                <button class="btn-ruta-editar" data-id="${ruta.id}">Editar</button>
+                <button class="btn-ruta-eliminar" data-id="${ruta.id}">Eliminar</button>
+            </td>
+        </tr>
+    `).join("");
+
+    $("results-count").textContent = `${filtradas.length} resultados`;
+    $("empty-state").hidden = filtradas.length > 0;
+}
+
+async function cargarRutas() {
+    try {
+        rutas = await api("/routes");
+        mostrarRutas();
+    } catch (error) {
+        alert("No se pudieron cargar las rutas: " + error.message);
+    }
+}

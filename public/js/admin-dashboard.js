@@ -263,7 +263,7 @@ document.addEventListener("DOMContentLoaded", cargarDashboard);
         throw new Error('El servidor devolvió un informe con formato inesperado.');
       }
 
-      console.log('========== DATOS DEL INFORME ==========');
+      console.log(' DATOS DEL INFORME ');
       console.log('Período:', meses, 'mes(es)');
       console.log('Resumen:', informe.summary);
       console.log('Por gravedad:', informe.bySeverity);
