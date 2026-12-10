@@ -60,6 +60,74 @@ function obtenerNombreParada(parada) {
 
     return parada.name;
 }
+function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
+    const input = document.getElementById(inputId);
+    const hidden = document.getElementById(hiddenId);
+    const sugerencias = document.getElementById(sugerenciasId);
+
+    if (!input || !hidden || !sugerencias) return;
+
+    function mostrarSugerencias() {
+        const busqueda = input.value.trim().toLowerCase()
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "");
+
+        sugerencias.innerHTML = "";
+
+        const resultados = paradas.filter(parada => {
+            const nombre = (parada.name || "").toLowerCase()
+                .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            const direccion = (parada.address || "").toLowerCase()
+                .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+            return `${nombre} ${direccion}`.includes(busqueda);
+        }).slice(0, 10);
+
+        if (resultados.length === 0) {
+            const mensaje = document.createElement("div");
+            mensaje.className = "autocomplete__empty";
+            mensaje.textContent = "No se encontraron paradas.";
+            sugerencias.appendChild(mensaje);
+        } else {
+            resultados.forEach(parada => {
+                const opcion = document.createElement("div");
+                opcion.className = "autocomplete__option";
+
+                const nombre = document.createElement("strong");
+                nombre.textContent = parada.name || obtenerNombreParada(parada);
+
+                const direccion = document.createElement("small");
+                direccion.textContent = parada.address || "Dirección no disponible";
+
+                opcion.appendChild(nombre);
+                opcion.appendChild(direccion);
+
+                opcion.addEventListener("click", () => {
+                    input.value = parada.name || obtenerNombreParada(parada);
+                    hidden.value = parada.id;
+                    sugerencias.classList.remove("active");
+                });
+
+                sugerencias.appendChild(opcion);
+            });
+        }
+
+        sugerencias.classList.add("active");
+    }
+
+    input.addEventListener("input", () => {
+        hidden.value = "";
+        mostrarSugerencias();
+    });
+
+    input.addEventListener("focus", mostrarSugerencias);
+
+    document.addEventListener("click", event => {
+        if (!input.contains(event.target) && !sugerencias.contains(event.target)) {
+            sugerencias.classList.remove("active");
+        }
+    });
+}
 
 // ==========================================
 // CARGAR RUTAS Y PARADAS DESDE EL BACKEND
@@ -74,11 +142,32 @@ async function cargarDatosIniciales() {
 
         const rutasActivas = rutas.filter(ruta => ruta.isActive);
         const paradasActivas = paradas.filter(parada => parada.isActive);
+        // Cargar paradas públicas para el buscador de viajes
+        const respuestaParadasPublicas = await fetch(`${API_URL}/stops/public`);
+
+        if (!respuestaParadasPublicas.ok) {
+            throw new Error("No se pudieron cargar las paradas públicas.");
+        }
+
+        const paradasPublicas = await respuestaParadasPublicas.json();
+
+        // Configurar buscadores de origen y destino
+        configurarAutocomplete(
+            "plan-origen",
+            "plan-origen-id",
+            "sugerencias-origen",
+            paradasPublicas
+        );
+
+        configurarAutocomplete(
+            "plan-destino",
+            "plan-destino-id",
+            "sugerencias-destino",
+            paradasPublicas
+        );
 
         // Selectores de origen y destino
         const selectoresParadas = [
-            "plan-origen",
-            "plan-destino",
             "inc-origen",
             "inc-destino",
             "rep-parada-origen",
@@ -156,8 +245,8 @@ document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 // ==========================================
 
 async function buscarRutas() {
-    const origenId = Number(document.getElementById("plan-origen").value);
-    const destinoId = Number(document.getElementById("plan-destino").value);
+    const origenId = Number(document.getElementById("plan-origen-id").value);
+    const destinoId = Number(document.getElementById("plan-destino-id").value);
 
     const pasoRutas = document.getElementById("step-rutas");
     const resultado = document.getElementById("route-result");
@@ -294,8 +383,15 @@ document.getElementById("btn-intercambiar")
         const origen = document.getElementById("plan-origen");
         const destino = document.getElementById("plan-destino");
 
+        const origenId = document.getElementById("plan-origen-id");
+        const destinoId = document.getElementById("plan-destino-id");
+
         const valorOrigen = origen.value;
+        const valorOrigenId = origenId.value;
 
         origen.value = destino.value;
+        origenId.value = destinoId.value;
+
         destino.value = valorOrigen;
+        destinoId.value = valorOrigenId;
     });

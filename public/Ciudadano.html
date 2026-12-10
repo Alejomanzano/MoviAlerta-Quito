@@ -76,52 +76,20 @@
           <div class="step">
             <h2 class="step__title"><span class="step__num">1</span> Selecciona tu origen y destino</h2>
 
-            <div class="field">
-              <label class="field__label" for="plan-origen">Origen</label>
-              <div class="select select--badge">
-                <span class="select__badge">A</span>
-                <select id="plan-origen">
-              <option>Quitumbe</option>
-              <option>Morán Valverde</option>
-              <option>Solanda</option>
-              <option>El Calzado</option>
-              <option>El Recreo</option>
-              <option>La Magdalena</option>
-              <option>San Francisco</option>
-              <option>La Alameda</option>
-              <option>El Ejido</option>
-              <option>Universidad Central</option>
-              <option>La Pradera</option>
-              <option>La Carolina</option>
-              <option>Iñaquito</option>
-              <option>Jipijapa</option>
-              <option selected>El Labrador</option>
-                </select>
-              </div>
+            <div class="autocomplete">
+              <span class="select__badge">A</span>
+              <input type="text" id="plan-origen" class="autocomplete__input"
+                    placeholder="Buscar parada de origen..." autocomplete="off">
+              <input type="hidden" id="plan-origen-id">
+              <div id="sugerencias-origen" class="autocomplete__suggestions"></div>
             </div>
 
-            <div class="field">
-              <label class="field__label" for="plan-destino">Destino</label>
-              <div class="select select--badge">
-                <span class="select__badge select__badge--b">B</span>
-                <select id="plan-destino">
-              <option>Quitumbe</option>
-              <option>Morán Valverde</option>
-              <option>Solanda</option>
-              <option>El Calzado</option>
-              <option>El Recreo</option>
-              <option>La Magdalena</option>
-              <option selected>San Francisco</option>
-              <option>La Alameda</option>
-              <option>El Ejido</option>
-              <option>Universidad Central</option>
-              <option>La Pradera</option>
-              <option>La Carolina</option>
-              <option>Iñaquito</option>
-              <option>Jipijapa</option>
-              <option>El Labrador</option>
-                </select>
-              </div>
+            <div class="autocomplete">
+              <span class="select__badge select__badge--b">B</span>
+              <input type="text" id="plan-destino" class="autocomplete__input"
+                    placeholder="Buscar parada de destino..." autocomplete="off">
+              <input type="hidden" id="plan-destino-id">
+              <div id="sugerencias-destino" class="autocomplete__suggestions"></div>
             </div>
 
             <div class="btn-row">
