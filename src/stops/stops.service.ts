@@ -99,7 +99,7 @@ export class StopsService {
   }
 
   async findPublic() {
-    return await this.stopRepository.find({
+  return await this.stopRepository.find({
       where: {
         isActive: true,
       },
@@ -107,8 +107,10 @@ export class StopsService {
         id: true,
         name: true,
         address: true,
+        latitude: true,
+        longitude: true,
       },
-      order: {
+     order: {
         name: 'ASC',
       },
     });

@@ -129,6 +129,10 @@ function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
     });
 }
 
+
+
+let paradasPublicas = [];
+
 // ==========================================
 // CARGAR RUTAS Y PARADAS DESDE EL BACKEND
 // ==========================================
@@ -149,7 +153,7 @@ async function cargarDatosIniciales() {
             throw new Error("No se pudieron cargar las paradas públicas.");
         }
 
-        const paradasPublicas = await respuestaParadasPublicas.json();
+        paradasPublicas = await respuestaParadasPublicas.json();
 
         // Configurar buscadores de origen y destino
         configurarAutocomplete(
@@ -244,6 +248,7 @@ document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 // BUSCAR RUTAS ENTRE ORIGEN Y DESTINO
 // ==========================================
 
+
 async function buscarRutas() {
     const origenId = Number(document.getElementById("plan-origen-id").value);
     const destinoId = Number(document.getElementById("plan-destino-id").value);
@@ -270,57 +275,114 @@ async function buscarRutas() {
         return;
     }
 
-    resultado.innerHTML = "<p>Buscando rutas disponibles...</p>";
+    resultado.innerHTML = "<p>Buscando rutas y alternativas...</p>";
 
     try {
         const rutas = await apiRequest("/routes");
         const rutasActivas = rutas.filter(ruta => ruta.isActive);
 
-        const resultados = [];
-
-        for (const ruta of rutasActivas) {
-            const paradasRuta = await apiRequest(
-                `/route-stops/route/${ruta.id}`
-            );
-
-            const indiceOrigen = paradasRuta.findIndex(
-                item => item.stop.id === origenId
-            );
-
-            const indiceDestino = paradasRuta.findIndex(
-                item => item.stop.id === destinoId
-            );
-
-            // La ruta debe contener ambos puntos
-            // y el origen debe aparecer antes que el destino.
-            if (
-                indiceOrigen !== -1 &&
-                indiceDestino !== -1 &&
-                indiceOrigen < indiceDestino
-            ) {
-                const recorrido = paradasRuta.slice(
-                    indiceOrigen,
-                    indiceDestino + 1
+        // Obtener las paradas ordenadas de todas las rutas.
+        const datosRutas = await Promise.all(
+            rutasActivas.map(async ruta => {
+                const paradas = await apiRequest(
+                    `/route-stops/route/${ruta.id}`
                 );
 
-                resultados.push({
+                return {
                     ruta,
-                    recorrido
-                });
+                    paradas
+                };
+            })
+        );
+
+        const cola = [{
+            paradaActual: origenId,
+            tramos: [],
+            rutasVisitadas: []
+        }];
+
+        const resultados = [];
+        const MAX_TRAMOS = 3;
+        const MAX_RESULTADOS = 5;
+        let explorados = 0;
+
+        // Buscar recorridos directos y con transbordos.
+        while (cola.length > 0 && resultados.length < MAX_RESULTADOS) {
+            const estado = cola.shift();
+            explorados++;
+
+            if (explorados > 3000) break;
+
+            for (const datos of datosRutas) {
+                const { ruta, paradas } = datos;
+
+                if (estado.rutasVisitadas.includes(ruta.id)) continue;
+
+                const indiceInicio = paradas.findIndex(
+                    item => item.stop.id === estado.paradaActual
+                );
+
+                if (indiceInicio === -1) continue;
+
+                // Recorrer únicamente hacia adelante según la secuencia.
+                for (
+                    let i = indiceInicio + 1;
+                    i < paradas.length;
+                    i++
+                ) {
+                    const paradaFinal = paradas[i];
+                    const recorrido = paradas.slice(indiceInicio, i + 1);
+
+                    const nuevoTramo = {
+                        ruta,
+                        recorrido
+                    };
+
+                    const nuevosTramos = [
+                        ...estado.tramos,
+                        nuevoTramo
+                    ];
+
+                    // Llegamos al destino.
+                    if (paradaFinal.stop.id === destinoId) {
+                        resultados.push(nuevosTramos);
+
+                        if (resultados.length >= MAX_RESULTADOS) break;
+
+                        continue;
+                    }
+
+                    // Permitir hasta dos transbordos.
+                    if (nuevosTramos.length < MAX_TRAMOS) {
+                        cola.push({
+                            paradaActual: paradaFinal.stop.id,
+                            tramos: nuevosTramos,
+                            rutasVisitadas: [
+                                ...estado.rutasVisitadas,
+                                ruta.id
+                            ]
+                        });
+                    }
+                }
+
+                if (resultados.length >= MAX_RESULTADOS) break;
             }
         }
 
         if (resultados.length === 0) {
             resultado.innerHTML = `
-                <p>No encontramos rutas directas entre
+                <p>No encontramos recorridos disponibles entre
                 las paradas seleccionadas.</p>
             `;
             return;
         }
 
+        // Mostrar primero los recorridos con menos transbordos.
+        resultados.sort((a, b) => a.length - b.length);
+
         resultado.innerHTML = "";
 
-        resultados.forEach(({ ruta, recorrido }) => {
+        resultados.forEach((tramos, indice) => {
             const tarjeta = document.createElement("div");
             tarjeta.className = "route-card__content";
 
@@ -331,35 +393,58 @@ async function buscarRutas() {
 
             const titulo = document.createElement("p");
             titulo.className = "route-card__title";
-            titulo.textContent = `${ruta.code} · ${ruta.name}`;
+            titulo.textContent = `Alternativa ${indice + 1}`;
 
             const meta = document.createElement("p");
             meta.className = "route-card__meta";
-            meta.textContent = `Directo · ${recorrido.length} paradas`;
+            meta.textContent = tramos.length === 1
+                ? `Directo · ${tramos[0].recorrido.length} paradas`
+                : `${tramos.length - 1} transbordo(s) · ${tramos.length} rutas`;
 
             informacion.append(titulo, meta);
             encabezado.appendChild(informacion);
+            tarjeta.appendChild(encabezado);
 
-            const camino = document.createElement("p");
-            camino.className = "route-card__path";
-            camino.textContent =
-                `${obtenerNombreParada(recorrido[0].stop)} → ${obtenerNombreParada(recorrido[recorrido.length - 1].stop)}`;
+            tramos.forEach((tramo, numero) => {
+                const seccion = document.createElement("div");
 
-            const detalles = document.createElement("details");
-            const resumen = document.createElement("summary");
-            resumen.textContent = "Ver paradas del recorrido";
+                const nombreRuta = document.createElement("p");
+                nombreRuta.className = "route-card__title";
+                nombreRuta.textContent =
+                    `${tramo.ruta.code} · ${tramo.ruta.name}`;
 
-            const lista = document.createElement("ul");
-            lista.className = "stations";
+                const camino = document.createElement("p");
+                camino.className = "route-card__path";
 
-            recorrido.forEach(item => {
-                const elemento = document.createElement("li");
-                elemento.textContent = obtenerNombreParada(item.stop);
-                lista.appendChild(elemento);
+                camino.textContent =
+                    `${obtenerNombreParada(tramo.recorrido[0].stop)} → ` +
+                    `${obtenerNombreParada(tramo.recorrido[tramo.recorrido.length - 1].stop)}`;
+
+                const detalles = document.createElement("details");
+                const resumen = document.createElement("summary");
+                resumen.textContent = "Ver paradas del recorrido";
+
+                const lista = document.createElement("ul");
+                lista.className = "stations";
+
+                tramo.recorrido.forEach(item => {
+                    const elemento = document.createElement("li");
+                    elemento.textContent = obtenerNombreParada(item.stop);
+                    lista.appendChild(elemento);
+                });
+
+                detalles.append(resumen, lista);
+                seccion.append(nombreRuta, camino, detalles);
+
+                if (numero > 0) {
+                    const transbordo = document.createElement("p");
+                    transbordo.className = "route-card__meta";
+                    transbordo.textContent = "↳ Realizar transbordo";
+                    tarjeta.appendChild(transbordo);
+                }
+
+                tarjeta.appendChild(seccion);
             });
-
-            detalles.append(resumen, lista);
-            tarjeta.append(encabezado, camino, detalles);
 
             resultado.appendChild(tarjeta);
         });
@@ -372,6 +457,7 @@ async function buscarRutas() {
         `;
     }
 }
+
 
 // Conectar el botón de búsqueda
 document.getElementById("btn-buscar-ruta")
