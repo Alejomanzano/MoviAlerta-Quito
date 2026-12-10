@@ -66,28 +66,27 @@
         <div class="topbar__right">
           <!-- Buscador -->
           <label class="search">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <input type="search" id="search-paradas" placeholder="Buscar por ID, nombre, dirección o ruta..." />
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="m20 20-4-4"/>
+              </svg>
+              <input
+                  type="search"
+                  id="search-paradas"
+                  placeholder="Buscar por ID, nombre, dirección o ruta..."
+              />
+          </label>
 
-            <select id="orden-paradas" aria-label="Ordenar paradas">
+          <!-- Ordenamiento independiente -->
+          <select id="orden-paradas" class="sort-select"
+              aria-label="Ordenar paradas">
               <option value="id-asc">ID: menor a mayor</option>
               <option value="id-desc">ID: mayor a menor</option>
               <option value="az">Nombre: A-Z</option>
               <option value="za">Nombre: Z-A</option>
-            </select>
-          </label>
-
-          <!-- Botón de notificaciones -->
-          <button type="button" id="btn-notifications" class="icon-btn" aria-label="Notificaciones"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></button>
-
-          <!-- Usuario -->
-          <div class="user">
-            <span class="user__avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" ><circle cx="12" cy="8" r="3.5"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></span>
-            <div class="user__info">
-              <p class="user__name">Administrador de demo</p>
-              <p class="user__role">Administrador</p>
-            </div>
-          </div>
+          </select>
         </div>
       </header>
 

@@ -342,6 +342,7 @@ function escapar(valor) {
     })[caracter]);
 }
 
+
 function mostrarParadas(filtro = "") {
     const tbody = $("tbody-paradas");
     const empty = $("empty-state");
@@ -349,10 +350,34 @@ function mostrarParadas(filtro = "") {
 
     if (!tbody) return;
 
-    const busqueda = filtro.toLowerCase();
+    const busqueda = filtro.toLowerCase().trim();
 
+    // Primero filtramos las paradas
     const filtradas = paradas.filter(parada => {
-            filtradas.sort((a, b) => {
+        const nombre = (parada.name || "").trim();
+
+        // Ocultar nombres genéricos
+        if (/^Parada municipal\s+\d+$/i.test(nombre)) {
+            return false;
+        }
+
+        const rutasAsociadas = (parada.routeStops || [])
+            .map(relacion => relacion.route?.code || "")
+            .join(" ");
+
+        const contenido = `
+            ${parada.id}
+            ${nombre}
+            ${parada.address || ""}
+            ${rutasAsociadas}
+            ${parada.isActive ? "activa" : "inactiva"}
+        `.toLowerCase();
+
+        return contenido.includes(busqueda);
+    });
+
+    // Después ordenamos los resultados
+    filtradas.sort((a, b) => {
         switch (ordenParadas) {
             case "id-asc":
                 return Number(a.id) - Number(b.id);
@@ -366,18 +391,8 @@ function mostrarParadas(filtro = "") {
                 return 0;
         }
     });
-    const nombre = (parada.name || "").trim();
 
-    // Ocultar nombres genéricos como "Parada municipal 4"
-    if (/^Parada municipal\s+\d+$/i.test(nombre)) {
-        return false;
-    }
-
-    return `${parada.id} ${nombre} ${parada.address || ""}`
-        .toLowerCase()
-        .includes(busqueda);
-    });
-
+    // Finalmente mostramos los resultados
     tbody.innerHTML = filtradas.map(parada => {
         const estado = parada.isActive ? "Activa" : "Inactiva";
         const rutasAsociadas = (parada.routeStops || [])
@@ -393,15 +408,12 @@ function mostrarParadas(filtro = "") {
                     <br>
                     <small>${escapar(parada.address)}</small>
                 </td>
-
                 <td>${escapar(rutasAsociadas || "Sin ruta")}</td>
-
                 <td>
                     <span class="estado-parada ${parada.isActive ? "activa" : "inactiva"}">
                         ${estado}
                     </span>
                 </td>
-
                 <td class="is-right">
                     <button
                         type="button"
@@ -432,6 +444,7 @@ function mostrarParadas(filtro = "") {
         }
     }
 }
+
 
 // ==========================================
 // SELECTOR DE RUTAS

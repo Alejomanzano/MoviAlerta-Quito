@@ -7,6 +7,7 @@ const token = localStorage.getItem("access_token");
 const $ = (id) => document.getElementById(id);
 let incidencias = [];
 let rutas = [];
+let ordenIncidencias = "id-asc";
 
 if (!token) location.replace("Login.html");
 
@@ -39,16 +40,46 @@ function esc(value) {
   }[c]));
 }
 
+
 function mostrarIncidencias(filtro = "") {
   const tbody = $("tbody-incidencias");
   const q = filtro.trim().toLowerCase();
+
   const lista = incidencias.filter(i =>
-    [i.type, i.description, i.route?.code, i.route?.name, i.severity, i.isActive ? "activa" : "inactiva"]
-      .join(" ").toLowerCase().includes(q)
+    [
+      i.id,
+      i.type,
+      i.description,
+      i.route?.code,
+      i.route?.name,
+      i.stop?.name,
+      i.severity,
+      i.isActive ? "activa" : "inactiva"
+    ].join(" ").toLowerCase().includes(q)
   );
+
+  lista.sort((a, b) => {
+    switch (ordenIncidencias) {
+      case "id-asc":
+        return Number(a.id) - Number(b.id);
+      case "id-desc":
+        return Number(b.id) - Number(a.id);
+      case "tipo-az":
+        return (a.type || "").localeCompare(b.type || "", "es");
+      case "tipo-za":
+        return (b.type || "").localeCompare(a.type || "", "es");
+      case "gravedad-az":
+        return (a.severity || "").localeCompare(b.severity || "", "es");
+      case "gravedad-za":
+        return (b.severity || "").localeCompare(a.severity || "", "es");
+      default:
+        return 0;
+    }
+  });
 
   $("results-count").textContent = `${lista.length} resultados`;
   $("empty-state").style.display = lista.length ? "none" : "block";
+
   tbody.innerHTML = lista.map(i => `
     <tr>
       <td>${esc(i.id)}</td>
@@ -64,6 +95,7 @@ function mostrarIncidencias(filtro = "") {
     </tr>
   `).join("");
 }
+
 
 async function cargarDatos() {
   try {
@@ -182,6 +214,10 @@ async function eliminar(id) {
 
 $("btn-registrar-incidencia").addEventListener("click", () => abrirFormulario());
 $("search-incidencias").addEventListener("input", e => mostrarIncidencias(e.target.value));
+$("orden-incidencias").addEventListener("change", e => {
+  ordenIncidencias = e.target.value;
+  mostrarIncidencias($("search-incidencias").value);
+});
 $("tbody-incidencias").addEventListener("click", e => {
   const edit = e.target.closest(".btn-incidencia-editar");
   const del = e.target.closest(".btn-incidencia-eliminar");

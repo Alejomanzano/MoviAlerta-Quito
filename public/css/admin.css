@@ -120,6 +120,25 @@ button { cursor: pointer; border: none; background: none; color: inherit; }
 }
 .search input { flex: 1; min-width: 0; border: none; outline: none; background: transparent; font-size: 13px; color: var(--navy); }
 .search input::placeholder { color: #8a93a6; }
+/* Selector de ordenamiento independiente */
+.sort-select {
+  height: 34px;
+  min-width: 190px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort-select:focus {
+  border-color: var(--blue);
+}
 
 .icon-btn {
   width: 34px; height: 34px;

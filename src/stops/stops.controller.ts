@@ -7,7 +7,7 @@ import { Roles } from '../auth/decorators/roles.decorator.js';
 import { RolesGuard } from '../auth/guards/roles.guards.js';
 
 @Controller('stops')
-@UseGuards(JwtAuthGuard)
+
 export class StopsController {
   constructor(private readonly stopsService: StopsService) {}
 
@@ -21,12 +21,17 @@ export class StopsController {
 
   // Consultar todas las paradas
   @Get()
+  @UseGuards(JwtAuthGuard)
   findAll() {
     return this.stopsService.findAll();
   }
 
-  // Consultar una parada por ID
+  @Get('public')
+  findPublic() {
+    return this.stopsService.findPublic();
+  }
   @Get(':id')
+  @UseGuards(JwtAuthGuard)
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.stopsService.findOne(id);
   }

@@ -7,7 +7,7 @@ const token = localStorage.getItem("access_token");
 const $ = (id) => document.getElementById(id);
 
 let rutas = [];
-let ordenRutas = "az";
+let ordenRutas = "id-asc";
 
 if (!token) {
     location.replace("Login.html");
@@ -325,10 +325,19 @@ function mostrarRutas() {
                 .includes(texto)
         )
         .sort((a, b) => {
-            const comparacion = a.name.localeCompare(b.name, "es");
-            return ordenRutas === "az" ? comparacion : -comparacion;
+            switch (ordenRutas) {
+                case "id-asc":
+                    return Number(a.id) - Number(b.id);
+                case "id-desc":
+                    return Number(b.id) - Number(a.id);
+                case "az":
+                    return (a.name || "").localeCompare(b.name || "", "es");
+                case "za":
+                    return (b.name || "").localeCompare(a.name || "", "es");
+                default:
+                    return 0;
+            }
         });
-
     $("tbody-rutas").innerHTML = filtradas.map(ruta => `
         <tr>
             <td>${escapar(ruta.id)}</td>

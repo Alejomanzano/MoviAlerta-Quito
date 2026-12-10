@@ -98,6 +98,22 @@ export class StopsService {
     });
   }
 
+  async findPublic() {
+    return await this.stopRepository.find({
+      where: {
+        isActive: true,
+      },
+      select: {
+        id: true,
+        name: true,
+        address: true,
+      },
+      order: {
+        name: 'ASC',
+      },
+    });
+  }
+
   // Consultar una parada por ID
   async findOne(id: number) {
     const stop = await this.stopRepository.findOne({
