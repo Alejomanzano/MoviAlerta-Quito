@@ -1,4 +1,8 @@
+// ==========================================
+// NAVEGACIÓN DE ACCESOS Y LLAMADOS A LA ACCIÓN
+// ==========================================
 
+// Asociar un evento de clic a un elemento por ID para redirigir a la vista destino
 function navegar(id, destino) {
     const elemento = document.getElementById(id);
 
@@ -18,7 +22,7 @@ navegar("link-login-cta", "Login.html");
 navegar("btn-register", "Register.html");
 navegar("btn-crear-cuenta", "Register.html");
 
-// Las funcionalidades requieren iniciar sesión
+// Redirigir acciones protegidas de la landing hacia el inicio de sesión
 navegar("btn-planificar", "Login.html");
 navegar("btn-incidencias", "Login.html");
 navegar("btn-buscar-rutas", "Login.html");

@@ -1,6 +1,8 @@
+// ==========================================
 // CONFIGURACIÓN
+// ==========================================
 
-
+// Determinar la URL base del API según el entorno de ejecución (local o producción)
 const API_URL = (
     window.location.hostname === "localhost" ||
     window.location.hostname === "127.0.0.1"
@@ -8,6 +10,7 @@ const API_URL = (
     ? "http://localhost:3000"
     : "https://movialerta-quito.onrender.com";
 
+// Recuperar el token JWT almacenado y redirigir al login si no existe sesión activa
 const token = localStorage.getItem("access_token");
 
 if (!token) {
@@ -18,6 +21,7 @@ if (!token) {
 // COMUNICACIÓN CON EL BACKEND
 // ==========================================
 
+// Realizar peticiones autenticadas al backend y manejar expiración o errores HTTP
 async function apiRequest(endpoint, options = {}) {
     const response = await fetch(`${API_URL}${endpoint}`, {
         ...options,
@@ -30,6 +34,7 @@ async function apiRequest(endpoint, options = {}) {
 
     const data = await response.json().catch(() => ({}));
 
+    // Limpiar sesión y redirigir si el token es inválido, no está autorizado o no tiene permisos
     if (response.status === 401 || response.status === 403) {
         localStorage.removeItem("access_token");
         localStorage.removeItem("usuario");
@@ -52,6 +57,7 @@ async function apiRequest(endpoint, options = {}) {
 // ELEMENTOS Y DATOS
 // ==========================================
 
+// Referencias a elementos del DOM para tabla, contador, estado vacío y controles principales
 const tbody = document.getElementById("tbody-conexiones");
 const contador = document.getElementById("results-count");
 const emptyState = document.getElementById("empty-state");
@@ -59,6 +65,7 @@ const emptyState = document.getElementById("empty-state");
 const btnAsociar = document.getElementById("btn-asociar-parada");
 const buscador = document.getElementById("search-conexiones");
 
+// Estado en memoria para rutas, paradas, relaciones ruta-parada y criterio de ordenamiento
 let rutas = [];
 let paradas = [];
 let conexiones = [];
@@ -68,6 +75,7 @@ let ordenConexiones = "id-asc";
 // CARGAR DATOS
 // ==========================================
 
+// Obtener catálogos de rutas y paradas en paralelo y luego cargar sus conexiones
 async function cargarDatos() {
     try {
         const [rutasData, paradasData] = await Promise.all([
@@ -86,6 +94,7 @@ async function cargarDatos() {
     }
 }
 
+// Consultar las paradas asociadas de cada ruta y consolidarlas con nombre y código de ruta
 async function cargarConexiones() {
     try {
         conexiones = [];
@@ -116,49 +125,54 @@ async function cargarConexiones() {
 // MOSTRAR CONEXIONES
 // ==========================================
 
+// Filtrar, ordenar y renderizar las filas de conexiones ruta-parada en la tabla
 function renderizarConexiones(filtro = "") {
     tbody.innerHTML = "";
 
     const texto = filtro.toLowerCase().trim();
 
+    // Filtrar por coincidencia en ID, código/nombre de ruta, nombre de parada o secuencia
     const filtradas = conexiones.filter(conexion => {
-    const contenido = `
-        ${conexion.id}
-        ${conexion.routeCode}
-        ${conexion.routeName}
-        ${conexion.stop?.name || ""}
-        ${conexion.sequence}
-    `.toLowerCase();
+        const contenido = `
+            ${conexion.id}
+            ${conexion.routeCode}
+            ${conexion.routeName}
+            ${conexion.stop?.name || ""}
+            ${conexion.sequence}
+        `.toLowerCase();
 
-    return contenido.includes(texto);
-});
+        return contenido.includes(texto);
+    });
 
-filtradas.sort((a, b) => {
-    switch (ordenConexiones) {
-        case "id-asc":
-            return Number(a.id) - Number(b.id);
-        case "id-desc":
-            return Number(b.id) - Number(a.id);
-        case "secuencia-asc":
-            return Number(a.sequence) - Number(b.sequence);
-        case "secuencia-desc":
-            return Number(b.sequence) - Number(a.sequence);
-        case "ruta-az":
-            return (a.routeCode || "").localeCompare(b.routeCode || "", "es");
-        case "ruta-za":
-            return (b.routeCode || "").localeCompare(a.routeCode || "", "es");
-        case "parada-az":
-            return (a.stop?.name || "").localeCompare(b.stop?.name || "", "es");
-        case "parada-za":
-            return (b.stop?.name || "").localeCompare(a.stop?.name || "", "es");
-        default:
-            return 0;
-    }
-});
+    // Ordenar resultados según el criterio seleccionado en la interfaz
+    filtradas.sort((a, b) => {
+        switch (ordenConexiones) {
+            case "id-asc":
+                return Number(a.id) - Number(b.id);
+            case "id-desc":
+                return Number(b.id) - Number(a.id);
+            case "secuencia-asc":
+                return Number(a.sequence) - Number(b.sequence);
+            case "secuencia-desc":
+                return Number(b.sequence) - Number(a.sequence);
+            case "ruta-az":
+                return (a.routeCode || "").localeCompare(b.routeCode || "", "es");
+            case "ruta-za":
+                return (b.routeCode || "").localeCompare(a.routeCode || "", "es");
+            case "parada-az":
+                return (a.stop?.name || "").localeCompare(b.stop?.name || "", "es");
+            case "parada-za":
+                return (b.stop?.name || "").localeCompare(a.stop?.name || "", "es");
+            default:
+                return 0;
+        }
+    });
 
+    // Actualizar contador de resultados y visibilidad del mensaje de lista vacía
     contador.textContent = `${filtradas.length} resultados`;
     emptyState.style.display = filtradas.length ? "none" : "block";
 
+    // Construir y anexar las filas de la tabla de forma segura mediante textContent
     filtradas.forEach(conexion => {
         const fila = document.createElement("tr");
 
@@ -170,7 +184,7 @@ filtradas.sort((a, b) => {
             `${conexion.routeCode} - ${conexion.routeName}`;
 
         const celdaParada = document.createElement("td");
-        celdaParada.textContent = conexion.stop.name;
+        celdaParada.textContent = conexion.stop?.name || "";
 
         const celdaOrden = document.createElement("td");
         celdaOrden.textContent = conexion.sequence;
@@ -195,6 +209,7 @@ filtradas.sort((a, b) => {
 // MODAL PARA ASOCIAR UNA PARADA
 // ==========================================
 
+// Abrir modal para crear una nueva asociación ruta-parada y sugerir la siguiente secuencia
 function abrirModal() {
     if (document.getElementById("modal-conexion")) return;
 
@@ -262,6 +277,7 @@ function abrirModal() {
     const rutaSelect = document.getElementById("conexion-ruta");
     const secuenciaInput = document.getElementById("conexion-secuencia");
 
+    // Calcular automáticamente el siguiente número de secuencia al elegir una ruta
     rutaSelect.addEventListener("change", async () => {
         const routeId = Number(rutaSelect.value);
 
@@ -299,6 +315,7 @@ function abrirModal() {
 // GUARDAR CONEXIÓN
 // ==========================================
 
+// Validar el formulario del modal, enviar la asociación al backend y refrescar la tabla
 async function guardarConexion(event) {
     event.preventDefault();
 
@@ -350,6 +367,7 @@ async function guardarConexion(event) {
 // EVENTOS
 // ==========================================
 
+// Registrar listeners de UI para abrir modal, buscar, ordenar y cerrar sesión
 btnAsociar.addEventListener("click", abrirModal);
 
 buscador.addEventListener("input", () => {
@@ -372,6 +390,7 @@ document.getElementById("btn-logout")
 // ESTILOS DEL MODAL
 // ==========================================
 
+// Inyectar estilos base para el overlay y diálogo modal de asociación
 const estilos = document.createElement("style");
 
 estilos.textContent = `
@@ -446,4 +465,5 @@ document.head.appendChild(estilos);
 // INICIAR
 // ==========================================
 
+// Iniciar carga inicial de datos al montar el script
 cargarDatos();

@@ -1,24 +1,33 @@
+// ==========================================
+// CONFIGURACIÓN Y CLIENTE API (PARADAS)
+// ==========================================
 
+// Seleccionar backend local en desarrollo o Render en producción
 const API_URL = ["localhost", "127.0.0.1"].includes(window.location.hostname)
     ? "http://localhost:3000"
     : "https://movialerta-quito.onrender.com";
 
+// Recuperar el token JWT de la sesión actual
 const token = localStorage.getItem("access_token");
 
+// Estado en memoria de paradas, rutas y criterio de ordenamiento activo
 let paradas = [];
 let rutas = [];
 let ordenParadas = "id-asc";
 
+// Helper rápido para obtener elementos del DOM por ID
 const $ = (id) => document.getElementById(id);
 
 // ==========================================
 // AUTENTICACIÓN Y PETICIONES
 // ==========================================
 
+// Exigir token válido al cargar el módulo; redirigir al login si no existe
 if (!token) {
     window.location.replace("Login.html");
 }
 
+// Ejecutar peticiones autenticadas al API y manejar expiración, permisos o errores HTTP
 async function apiRequest(endpoint, options = {}) {
     const respuesta = await fetch(`${API_URL}${endpoint}`, {
         ...options,
@@ -31,6 +40,7 @@ async function apiRequest(endpoint, options = {}) {
 
     const datos = await respuesta.json().catch(() => ({}));
 
+    // Limpiar sesión y redirigir si el token expiró o el usuario no tiene permisos
     if (respuesta.status === 401 || respuesta.status === 403) {
         localStorage.removeItem("access_token");
         localStorage.removeItem("usuario");
@@ -53,6 +63,7 @@ async function apiRequest(endpoint, options = {}) {
 // ESTILOS DEL FORMULARIO
 // ==========================================
 
+// Inyectar estilos del modal de registro, badges de estado, botones y diseño responsivo
 function agregarEstilosModal() {
     const estilos = document.createElement("style");
 
@@ -201,9 +212,10 @@ function agregarEstilosModal() {
 }
 
 // ==========================================
-// CREAR FORMULARIO
+// CREAR FORMULARIO Y CONTROL DEL MODAL
 // ==========================================
 
+// Construir el modal de alta de parada en el DOM y asociar sus eventos internos
 function crearModal() {
     const modal = document.createElement("div");
 
@@ -284,16 +296,19 @@ function crearModal() {
 
     document.body.appendChild(modal);
 
+    // Cerrar modal con botón Cancelar o al hacer clic fuera del cuadro de diálogo
     $("cancelar-parada").addEventListener("click", cerrarModal);
 
     modal.addEventListener("click", (evento) => {
         if (evento.target === modal) cerrarModal();
     });
 
+    // Recalcular secuencia sugerida al cambiar de ruta y manejar envío del formulario
     $("ruta-parada").addEventListener("change", actualizarSecuencia);
     $("form-nueva-parada").addEventListener("submit", guardarParada);
 }
 
+// Reiniciar el formulario y mostrar el modal de registro de parada
 function abrirModal() {
     $("form-nueva-parada").reset();
     $("mensaje-form-parada").textContent = "";
@@ -301,14 +316,16 @@ function abrirModal() {
     actualizarSecuencia();
 }
 
+// Ocultar el modal de registro de parada
 function cerrarModal() {
     $("modal-parada").hidden = true;
 }
 
 // ==========================================
-// CARGAR DATOS
+// CARGA DE DATOS
 // ==========================================
 
+// Obtener paradas y rutas en paralelo y actualizar tabla y selector de rutas
 async function cargarDatos() {
     try {
         const resultados = await Promise.all([
@@ -329,9 +346,10 @@ async function cargarDatos() {
 }
 
 // ==========================================
-// MOSTRAR PARADAS
+// FILTRADO, ORDENAMIENTO Y RENDERIZADO DE PARADAS
 // ==========================================
 
+// Escapar caracteres especiales HTML para evitar inyección en plantillas de tabla
 function escapar(valor) {
     return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
         "&": "&amp;",
@@ -342,7 +360,7 @@ function escapar(valor) {
     })[caracter]);
 }
 
-
+// Filtrar, ordenar y renderizar la tabla de paradas excluyendo nombres genéricos municipales
 function mostrarParadas(filtro = "") {
     const tbody = $("tbody-paradas");
     const empty = $("empty-state");
@@ -352,7 +370,7 @@ function mostrarParadas(filtro = "") {
 
     const busqueda = filtro.toLowerCase().trim();
 
-    // Primero filtramos las paradas
+    // Filtrar paradas descartando placeholders "Parada municipal <id>" y aplicando búsqueda
     const filtradas = paradas.filter(parada => {
         const nombre = (parada.name || "").trim();
 
@@ -376,7 +394,7 @@ function mostrarParadas(filtro = "") {
         return contenido.includes(busqueda);
     });
 
-    // Después ordenamos los resultados
+    // Ordenar paradas filtradas según el criterio seleccionado
     filtradas.sort((a, b) => {
         switch (ordenParadas) {
             case "id-asc":
@@ -392,7 +410,7 @@ function mostrarParadas(filtro = "") {
         }
     });
 
-    // Finalmente mostramos los resultados
+    // Renderizar filas con rutas asociadas, badge de estado y acción de activar/desactivar
     tbody.innerHTML = filtradas.map(parada => {
         const estado = parada.isActive ? "Activa" : "Inactiva";
         const rutasAsociadas = (parada.routeStops || [])
@@ -426,6 +444,7 @@ function mostrarParadas(filtro = "") {
         `;
     }).join("");
 
+    // Actualizar contador de resultados y estado vacío contextual
     if (contador) {
         contador.textContent = `${filtradas.length} resultados`;
     }
@@ -445,11 +464,11 @@ function mostrarParadas(filtro = "") {
     }
 }
 
-
 // ==========================================
-// SELECTOR DE RUTAS
+// SELECTOR DE RUTAS Y SECUENCIA
 // ==========================================
 
+// Poblar el select del formulario con las rutas activas disponibles
 function llenarRutas() {
     const selector = $("ruta-parada");
 
@@ -465,6 +484,7 @@ function llenarRutas() {
     });
 }
 
+// Sugerir el siguiente número de secuencia disponible para la ruta seleccionada
 function actualizarSecuencia() {
     const rutaId = Number($("ruta-parada").value);
 
@@ -487,9 +507,10 @@ function actualizarSecuencia() {
 }
 
 // ==========================================
-// REGISTRAR PARADA
+// REGISTRAR Y CAMBIAR ESTADO DE PARADAS
 // ==========================================
 
+// Validar campos del formulario, enviar POST a /stops y refrescar el listado
 async function guardarParada(evento) {
     evento.preventDefault();
 
@@ -542,10 +563,7 @@ async function guardarParada(evento) {
     }
 }
 
-// ==========================================
-// ACTIVAR / DESACTIVAR PARADA
-// ==========================================
-
+// Alternar el estado isActive de una parada mediante PUT /stops/:id previa confirmación
 async function cambiarEstadoParada(id) {
     const parada = paradas.find(item => item.id === id);
 
@@ -575,14 +593,16 @@ async function cambiarEstadoParada(id) {
 }
 
 // ==========================================
-// EVENTOS
+// EVENTOS E INICIALIZACIÓN
 // ==========================================
 
+// Registrar listeners de ordenamiento, modal, búsqueda, acciones de fila y cierre de sesión
 function configurarEventos() {
-        $("orden-paradas").addEventListener("change", (evento) => {
+    $("orden-paradas").addEventListener("change", (evento) => {
         ordenParadas = evento.target.value;
         mostrarParadas($("search-paradas").value);
     });
+
     $("btn-agregar-parada").addEventListener("click", abrirModal);
 
     $("search-paradas").addEventListener("input", (evento) => {
@@ -608,10 +628,7 @@ function configurarEventos() {
     }
 }
 
-// ==========================================
-// INICIO
-// ==========================================
-
+// Inicializar estilos, modal, eventos y carga de datos al cargar el DOM
 document.addEventListener("DOMContentLoaded", async () => {
     agregarEstilosModal();
     crearModal();

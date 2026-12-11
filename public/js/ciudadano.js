@@ -1,3 +1,8 @@
+// ==========================================
+// CONFIGURACIÓN, AUTENTICACIÓN Y CLIENTE API
+// ==========================================
+
+// Resolver la URL base del backend según el entorno (local o producción en Render)
 const API_URL =
     window.location.hostname === "localhost" ||
     window.location.hostname === "127.0.0.1"
@@ -24,6 +29,7 @@ async function apiRequest(endpoint, options = {}) {
 
     const datos = await respuesta.json().catch(() => ({}));
 
+    // Limpiar sesión y redirigir al login ante respuestas no autorizadas o prohibidas
     if (respuesta.status === 401 || respuesta.status === 403) {
         localStorage.removeItem("access_token");
         localStorage.removeItem("usuario");
@@ -50,6 +56,11 @@ window.MoviAlertaAPI = {
 
 console.log("CIUDADANO.JS CARGADO CORRECTAMENTE");
 
+// ==========================================
+// UTILIDADES DE PARADAS Y AUTOCOMPLETADO
+// ==========================================
+
+// Resolver el nombre visible de una parada descartando etiquetas internas de importación GIS
 function obtenerNombreParada(parada) {
     if (!parada) return "Parada sin nombre";
 
@@ -78,6 +89,8 @@ function esParadaBloqueada(parada) {
     return nombre.includes("parada municipal") ||
            direccion.includes("parada municipal");
 }
+
+// Configurar un campo de autocompletado con normalización de tildes y selección por clic
 function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
     const input = document.getElementById(inputId);
     const hidden = document.getElementById(hiddenId);
@@ -117,8 +130,7 @@ function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
                 const direccion = document.createElement("small");
                 direccion.textContent = parada.address || "Dirección no disponible";
 
-                opcion.appendChild(nombre);
-                opcion.appendChild(direccion);
+                opcion.append(nombre, direccion);
 
                 opcion.addEventListener("click", () => {
                     input.value = parada.name || obtenerNombreParada(parada);
@@ -133,6 +145,7 @@ function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
         sugerencias.classList.add("active");
     }
 
+    // Limpiar el ID oculto al editar el texto para exigir una selección válida de la lista
     input.addEventListener("input", () => {
         hidden.value = "";
         mostrarSugerencias();
@@ -140,6 +153,7 @@ function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
 
     input.addEventListener("focus", mostrarSugerencias);
 
+    // Cerrar el menú de sugerencias cuando se hace clic fuera del control
     document.addEventListener("click", event => {
         if (!input.contains(event.target) && !sugerencias.contains(event.target)) {
             sugerencias.classList.remove("active");
@@ -147,14 +161,14 @@ function configurarAutocomplete(inputId, hiddenId, sugerenciasId, paradas) {
     });
 }
 
-
-
+// Caché local de paradas públicas disponibles para el planificador de viajes
 let paradasPublicas = [];
 
 // ==========================================
 // CARGAR RUTAS Y PARADAS DESDE EL BACKEND
 // ==========================================
 
+// Consultar rutas, paradas y paradas públicas para poblar autocompletados y selectores
 async function cargarDatosIniciales() {
     try {
         const [rutas, paradas] = await Promise.all([
@@ -166,6 +180,7 @@ async function cargarDatosIniciales() {
         const paradasActivas = paradas.filter(
             parada => parada.isActive && !esParadaBloqueada(parada)
         );
+
         // Cargar paradas públicas para el buscador de viajes
         const respuestaParadasPublicas = await fetch(`${API_URL}/stops/public`);
 
@@ -174,7 +189,7 @@ async function cargarDatosIniciales() {
         }
 
         paradasPublicas = (await respuestaParadasPublicas.json())
-        .filter(parada => !esParadaBloqueada(parada));
+            .filter(parada => !esParadaBloqueada(parada));
 
         // Configurar buscadores de origen y destino
         configurarAutocomplete(
@@ -191,7 +206,7 @@ async function cargarDatosIniciales() {
             paradasPublicas
         );
 
-        // Selectores de origen y destino
+        // Poblar selectores de origen y destino para incidencias y reportes
         const selectoresParadas = [
             "inc-origen",
             "inc-destino",
@@ -264,13 +279,11 @@ async function cargarDatosIniciales() {
 // Ejecutar cuando se cargue la página
 document.addEventListener("DOMContentLoaded", cargarDatosIniciales);
 
-
 // ==========================================
-// BUSCAR RUTAS ENTRE ORIGEN Y DESTINO
+// DIAGRAMA ESQUEMÁTICO Y BÚSQUEDA DE RUTAS
 // ==========================================
 
-
-
+// Dibujar un mapa esquemático SVG del trayecto y sus paradas para los tramos indicados
 function dibujarDiagrama(tramos) {
     const contenedor = document.getElementById("route-diagram");
     if (!contenedor || !tramos?.length) return;
@@ -500,8 +513,7 @@ function dibujarDiagrama(tramos) {
     contenedor.appendChild(svg);
 }
 
-
-
+// Buscar recorridos directos y de hasta dos transbordos mediante BFS sobre la secuencia de paradas
 async function buscarRutas() {
     const origenId = Number(document.getElementById("plan-origen-id").value);
     const destinoId = Number(document.getElementById("plan-destino-id").value);
@@ -714,7 +726,6 @@ async function buscarRutas() {
     }
 }
 
-
 // Conectar el botón de búsqueda
 document.getElementById("btn-buscar-ruta")
     .addEventListener("click", buscarRutas);
@@ -738,10 +749,11 @@ document.getElementById("btn-intercambiar")
         destinoId.value = valorOrigenId;
     });
 
-    // ==========================================
+// ==========================================
 // CONSULTAR INCIDENCIAS DE UN TRAYECTO
 // ==========================================
 
+// Consultar incidencias activas que afecten el tramo entre origen y destino en rutas coincidentes
 async function consultarIncidencias() {
     const origenId = Number(document.getElementById("inc-origen").value);
     const destinoId = Number(document.getElementById("inc-destino").value);
@@ -853,7 +865,6 @@ async function consultarIncidencias() {
 document.getElementById("btn-consultar-trayecto")
     ?.addEventListener("click", consultarIncidencias);
 
-
 // ==========================================
 // REGISTRAR INCIDENCIAS EN EL BACKEND
 // ==========================================
@@ -862,6 +873,7 @@ const formularioReporte = document.getElementById("report-form");
 const modalReporte = document.getElementById("report-modal");
 const botonCerrarModal = document.getElementById("btn-modal-close");
 
+// Validar el formulario ciudadano, mapear severidad y enviar el reporte a /incidences
 formularioReporte?.addEventListener("submit", async (event) => {
     event.preventDefault();
 

@@ -1,9 +1,13 @@
-// Backend local
+// ==========================================
+// CONFIGURACIÓN, ESTADO Y REFERENCIAS DEL DOM
+// ==========================================
+
+// Resolver URL base del API según entorno (origen local en desarrollo o Render en producción)
 const API = window.location.hostname === "localhost"
     ? window.location.origin
     : "https://movialerta-quito.onrender.com";
 
-// Estado de la aplicación
+// Estado en memoria de autenticación y colecciones del sistema
 let token = "";
 
 let rutas = [];
@@ -11,10 +15,10 @@ let paradas = [];
 let incidencias = [];
 let conexiones = [];
 
-// Acceso rápido a elementos HTML
+// Helper rápido para consultar elementos HTML por ID
 const $ = (id) => document.getElementById(id);
 
-// Pantallas
+// Referencias a vistas principales y contenedor de mensajes globales
 const pantallaAccesos = $("login");
 const pantallaAdministrador = $("loginAdministrador");
 const pantallaUsuario = $("loginUsuario");
@@ -23,9 +27,10 @@ const panelAdministracion = $("administracion");
 const mensaje = $("mensaje");
 
 // ==========================================
-// UTILIDADES
+// UTILIDADES DE INTERFAZ Y ESCAPADO
 // ==========================================
 
+// Escapar caracteres especiales HTML para prevenir inyección en plantillas
 function escapar(valor) {
     return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
         "&": "&amp;",
@@ -36,11 +41,13 @@ function escapar(valor) {
     })[caracter]);
 }
 
+// Mostrar mensaje de estado o error en el banner principal del panel
 function mostrarMensaje(texto, error = false) {
     mensaje.textContent = texto;
     mensaje.style.color = error ? "#e52535" : "#087443";
 }
 
+// Crear o actualizar el aviso de error dentro del formulario de login
 function mostrarErrorLogin(texto) {
     let elemento = $("mensajeLogin");
 
@@ -58,6 +65,7 @@ function mostrarErrorLogin(texto) {
     elemento.style.color = "#e52535";
 }
 
+// Limpiar el mensaje de error del formulario de login si existe
 function limpiarErrorLogin() {
     const elemento = $("mensajeLogin");
 
@@ -70,6 +78,7 @@ function limpiarErrorLogin() {
 // PETICIONES AL BACKEND
 // ==========================================
 
+// Ejecutar peticiones HTTP al backend adjuntando JSON y Bearer token cuando aplique
 async function peticion(url, opciones = {}) {
     const respuesta = await fetch(`${API}${url}`, {
         ...opciones,
@@ -98,9 +107,10 @@ async function peticion(url, opciones = {}) {
 }
 
 // ==========================================
-// CAMBIAR ENTRE ACCESOS
+// NAVEGACIÓN ENTRE PANTALLAS DE ACCESO
 // ==========================================
 
+// Alternar entre selección de rol, login de administrador y acceso de usuario
 $("btnAdministrador").addEventListener("click", () => {
     pantallaAccesos.hidden = true;
     pantallaAdministrador.hidden = false;
@@ -126,8 +136,9 @@ $("volverAccesosUsuario").addEventListener("click", () => {
 // PORTAL DE USUARIO PROVISIONAL
 // ==========================================
 
+// Redirigir al portal de usuario (y mostrar aviso si la navegación no interrumpe la ejecución)
 $("btnEntrarUsuario").addEventListener("click", () => {
-    window.location.href = "usuario.html"
+    window.location.href = "usuario.html";
     let aviso = $("avisoUsuario");
 
     if (!aviso) {
@@ -146,9 +157,10 @@ $("btnEntrarUsuario").addEventListener("click", () => {
 });
 
 // ==========================================
-// INICIAR SESIÓN ADMINISTRADOR
+// AUTENTICACIÓN Y CARGA INICIAL
 // ==========================================
 
+// Autenticar al administrador, cargar datos protegidos y mostrar el panel
 $("formLogin").addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
@@ -189,10 +201,7 @@ $("formLogin").addEventListener("submit", async (evento) => {
     }
 });
 
-// ==========================================
-// CARGAR INFORMACIÓN DEL SISTEMA
-// ==========================================
-
+// Consultar rutas, paradas e incidencias en paralelo, refrescar vistas y cargar conexiones
 async function cargarTodo() {
     const resultados = await Promise.all([
         peticion("/routes"),
@@ -215,19 +224,17 @@ async function cargarTodo() {
 }
 
 // ==========================================
-// INDICADORES DEL PANEL
+// INDICADORES Y SELECTORES DEL PANEL
 // ==========================================
 
+// Actualizar contadores numéricos de rutas, paradas e incidencias
 function actualizarIndicadores() {
     $("totalRutas").textContent = rutas.length;
     $("totalParadas").textContent = paradas.length;
     $("totalIncidencias").textContent = incidencias.length;
 }
 
-// ==========================================
-// SELECTORES
-// ==========================================
-
+// Poblar un elemento <select> con una opción inicial y una lista de opciones mapeadas
 function llenarSelect(selector, elementos, textoInicial, obtenerNombre) {
     selector.innerHTML = "";
 
@@ -247,6 +254,7 @@ function llenarSelect(selector, elementos, textoInicial, obtenerNombre) {
     });
 }
 
+// Sincronizar todos los selectores de rutas y paradas dependientes de ruta
 function actualizarSelectores() {
     llenarSelect(
         $("rutaParada"),
@@ -285,9 +293,10 @@ function actualizarSelectores() {
 }
 
 // ==========================================
-// RUTAS
+// GESTIÓN DE RUTAS
 // ==========================================
 
+// Renderizar el listado de rutas registradas con su estado e identificador
 function mostrarRutas() {
     const contenedor = $("listaRutas");
 
@@ -314,6 +323,7 @@ function mostrarRutas() {
     `).join("");
 }
 
+// Enviar nueva ruta al backend y recargar los datos del panel
 $("formRuta").addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
@@ -338,9 +348,10 @@ $("formRuta").addEventListener("submit", async (evento) => {
 });
 
 // ==========================================
-// PARADAS
+// GESTIÓN DE PARADAS
 // ==========================================
 
+// Renderizar el listado de paradas con direcciones, códigos de ruta asociados y estado
 function mostrarParadas() {
     const contenedor = $("listaParadas");
 
@@ -376,6 +387,7 @@ function mostrarParadas() {
     }).join("");
 }
 
+// Registrar una nueva parada vinculada a una ruta y secuencia, luego refrescar el panel
 $("formParada").addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
@@ -406,6 +418,7 @@ $("formParada").addEventListener("submit", async (evento) => {
 // CONEXIONES ENTRE RUTAS Y PARADAS
 // ==========================================
 
+// Extraer el ID de ruta de una relación routeStop independientemente del formato del campo
 function obtenerRutaId(relacion) {
     return Number(
         relacion.route?.id ??
@@ -414,6 +427,7 @@ function obtenerRutaId(relacion) {
     );
 }
 
+// Obtener todas las paradas actualmente asociadas a una ruta específica
 function obtenerParadasDeRuta(rutaId) {
     return paradas.filter(parada =>
         (parada.routeStops || []).some(
@@ -422,6 +436,7 @@ function obtenerParadasDeRuta(rutaId) {
     );
 }
 
+// Filtrar paradas aún no asignadas a la ruta elegida para crear una nueva conexión
 $("rutaConexion").addEventListener("change", () => {
     const rutaId = Number($("rutaConexion").value);
 
@@ -451,6 +466,7 @@ $("rutaConexion").addEventListener("change", () => {
     );
 });
 
+// Guardar una nueva relación ruta-parada con su orden de secuencia
 $("formConexion").addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
@@ -475,7 +491,7 @@ $("formConexion").addEventListener("submit", async (evento) => {
     }
 });
 
-// Consultar las conexiones registradas por ruta
+// Consultar las conexiones registradas por ruta en paralelo y renderizarlas
 async function cargarConexiones() {
     conexiones = [];
 
@@ -503,6 +519,7 @@ async function cargarConexiones() {
     }
 }
 
+// Renderizar las asociaciones ruta-parada y su orden en el recorrido
 function mostrarConexiones() {
     const contenedor = $("listaConexiones");
 
@@ -531,9 +548,10 @@ function mostrarConexiones() {
 }
 
 // ==========================================
-// INCIDENCIAS
+// GESTIÓN DE INCIDENCIAS Y CIERRE DE SESIÓN
 // ==========================================
 
+// Cargar en el selector de incidencias solo las paradas asociadas a la ruta seleccionada
 $("rutaIncidencia").addEventListener("change", () => {
     const rutaId = Number($("rutaIncidencia").value);
 
@@ -559,6 +577,7 @@ $("rutaIncidencia").addEventListener("change", () => {
     );
 });
 
+// Renderizar el listado de incidencias con ruta, parada, severidad y estado
 function mostrarIncidencias() {
     const contenedor = $("listaIncidencias");
 
@@ -588,6 +607,7 @@ function mostrarIncidencias() {
     `).join("");
 }
 
+// Registrar una nueva incidencia activa vinculada a ruta y parada
 $("formIncidencia").addEventListener("submit", async (evento) => {
     evento.preventDefault();
 
@@ -615,10 +635,7 @@ $("formIncidencia").addEventListener("submit", async (evento) => {
     }
 });
 
-// ==========================================
-// CERRAR SESIÓN
-// ==========================================
-
+// Restablecer estado en memoria, limpiar sesión y volver a la pantalla de accesos
 $("btnCerrarSesion").addEventListener("click", () => {
     token = "";
 

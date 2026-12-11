@@ -1,11 +1,16 @@
+// =========================================================
+// CONFIGURACIÓN Y REFERENCIAS DEL DASHBOARD
+// =========================================================
+
+// Seleccionar backend local en desarrollo o Render en producción
 const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
     ? "http://localhost:3000"
     : "https://movialerta-quito.onrender.com";
 
-// Obtener el token de la sesión
+// Obtener el token JWT de la sesión actual
 const token = localStorage.getItem("access_token");
 
-// Elementos del dashboard
+// Referencias a indicadores, tabla de actividad y estado vacío del dashboard
 const statRutas = document.getElementById("stat-rutas");
 const statParadas = document.getElementById("stat-paradas");
 const statActivas = document.getElementById("stat-activas");
@@ -13,7 +18,7 @@ const statRegistradas = document.getElementById("stat-registradas");
 const tbodyActividad = document.getElementById("tbody-actividad");
 const emptyState = document.getElementById("empty-state");
 
-// Actualizar la fecha actual
+// Formatear y mostrar la fecha actual preservando íconos o nodos hijos existentes
 function actualizarFecha() {
     const elementoFecha = document.getElementById("today-date");
 
@@ -39,7 +44,7 @@ function actualizarFecha() {
     }
 }
 
-// Consultar información del backend
+// Consultar un endpoint autenticado y normalizar respuestas en array o { data: [] }
 async function obtenerDatos(endpoint) {
     const respuesta = await fetch(`${API_URL}/${endpoint}`, {
         method: "GET",
@@ -63,7 +68,7 @@ async function obtenerDatos(endpoint) {
     throw new Error(`La respuesta de ${endpoint} no contiene una lista válida.`);
 }
 
-// Actualizar los indicadores
+// Actualizar los contadores de rutas, paradas e incidencias (activas y totales)
 function actualizarEstadisticas(rutas, paradas, incidencias) {
     statRutas.textContent = rutas.length;
     statParadas.textContent = paradas.length;
@@ -76,14 +81,14 @@ function actualizarEstadisticas(rutas, paradas, incidencias) {
     statRegistradas.textContent = incidencias.length;
 }
 
-// Crear una celda segura para la tabla
+// Crear una celda <td> asignando el valor como texto plano para evitar XSS
 function crearCelda(valor) {
     const td = document.createElement("td");
     td.textContent = valor ?? "—";
     return td;
 }
 
-// Mostrar incidencias en actividad reciente
+// Renderizar hasta cinco incidencias recientes en la tabla de actividad
 function mostrarActividad(incidencias) {
     tbodyActividad.innerHTML = "";
 
@@ -121,7 +126,7 @@ function mostrarActividad(incidencias) {
     });
 }
 
-// Mostrar gráfico de incidencias por ubicación
+// Dibujar gráfico de barras horizontales con las paradas con más incidencias geolocalizadas
 function mostrarGraficoIncidencias(incidencias) {
     const canvas = document.getElementById("grafico-incidencias-ubicacion");
     const mensajeVacio = document.getElementById("chart-empty");
@@ -142,7 +147,7 @@ function mostrarGraficoIncidencias(incidencias) {
         Number.isFinite(Number(i.stop.longitude))
     );
 
-    // Agrupar por parada
+    // Agrupar por parada y contar incidencias
     const agrupadas = {};
 
     ubicadas.forEach(i => {
@@ -158,6 +163,7 @@ function mostrarGraficoIncidencias(incidencias) {
         agrupadas[id].cantidad++;
     });
 
+    // Tomar el top 8 de paradas ordenadas de mayor a menor frecuencia
     const datos = Object.values(agrupadas)
         .sort((a, b) => b.cantidad - a.cantidad)
         .slice(0, 8);
@@ -171,6 +177,7 @@ function mostrarGraficoIncidencias(incidencias) {
     canvas.style.display = "block";
     mensajeVacio.hidden = true;
 
+    // Ajustar resolución interna del canvas según devicePixelRatio para mantener nitidez
     const ancho = canvas.clientWidth;
     const alto = Math.max(280, datos.length * 42 + 50);
     const escala = window.devicePixelRatio || 1;
@@ -186,11 +193,12 @@ function mostrarGraficoIncidencias(incidencias) {
     const espacioBarra = ancho - espacioEtiqueta - 45;
     const maximo = Math.max(...datos.map(d => d.cantidad));
 
+    // Renderizar etiqueta, barra horizontal y conteo por cada parada
     datos.forEach((dato, indice) => {
         const y = 25 + indice * 42;
         const largo = (dato.cantidad / maximo) * espacioBarra;
 
-        // Nombre de la parada
+        // Truncar nombres largos para evitar desborde en el eje izquierdo
         let nombre = dato.nombre;
         if (nombre.length > 22) {
             nombre = nombre.substring(0, 20) + "...";
@@ -201,11 +209,11 @@ function mostrarGraficoIncidencias(incidencias) {
         ctx.textAlign = "right";
         ctx.fillText(nombre, espacioEtiqueta - 10, y + 15);
 
-        // Barra
+        // Barra de frecuencia
         ctx.fillStyle = "#1d4ed8";
         ctx.fillRect(espacioEtiqueta, y, largo, 20);
 
-        // Cantidad
+        // Valor numérico al final de la barra
         ctx.fillStyle = "#374151";
         ctx.textAlign = "left";
         ctx.fillText(
@@ -216,7 +224,7 @@ function mostrarGraficoIncidencias(incidencias) {
     });
 }
 
-// Cargar toda la información
+// Orquestar la carga paralela de rutas, paradas e incidencias al iniciar el dashboard
 async function cargarDashboard() {
     actualizarFecha();
 
@@ -264,6 +272,8 @@ document.addEventListener("DOMContentLoaded", cargarDashboard);
 // =========================================================
 // MODAL PARA GENERAR INFORME
 // =========================================================
+
+// Controlar apertura, cierre por botón, clic exterior o tecla Escape del modal de informe
 (() => {
   const modal = document.getElementById('modal-informe');
   const btnAbrir = document.getElementById('btn-imprimir-informe');
@@ -304,9 +314,11 @@ document.addEventListener("DOMContentLoaded", cargarDashboard);
 })();
 
 
- // =========================================================
- // CONSULTAR DATOS DEL INFORME
- // =========================================================
+// =========================================================
+// CONSULTAR DATOS DEL INFORME
+// =========================================================
+
+// Solicitar reporte de incidencias por período (en meses) y mostrar desgloses en consola
 (() => {
   const btnGenerar = document.getElementById('generar-informe');
   const selectorPeriodo = document.getElementById('periodo-informe');
@@ -320,6 +332,7 @@ document.addEventListener("DOMContentLoaded", cargarDashboard);
   btnGenerar.addEventListener('click', async () => {
     const meses = Number(selectorPeriodo.value);
 
+    // Validar que el período seleccionado esté dentro de las opciones permitidas
     if (![1, 3, 6, 12].includes(meses)) {
       alert('Selecciona un período válido.');
       return;

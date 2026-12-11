@@ -1,15 +1,22 @@
+// ============================================
+// CONFIGURACIÓN Y UTILIDADES DE AUTENTICACIÓN
+// ============================================
 
+// URL base del backend en producción para registro e inicio de sesión
 const API_URL = "https://movialerta-quito.onrender.com";
 console.log("AUTH.JS CARGADO CORRECTAMENTE");
 
-// Mostrar mensajes al usuario
+// Mostrar notificaciones simples al usuario mediante alerta del navegador
 function mostrarMensaje(mensaje) {
     alert(mensaje);
 }
 
-// REGISTRO
-const formularioRegistro = document.getElementById("register-form");
+// ============================================
+// REGISTRO DE USUARIO
+// ============================================
 
+// Gestionar envío del formulario de registro, validaciones locales y petición POST a /auth/register
+const formularioRegistro = document.getElementById("register-form");
 
 if (formularioRegistro) {
     formularioRegistro.addEventListener("submit", async (evento) => {
@@ -34,6 +41,7 @@ if (formularioRegistro) {
         console.log("CONTRASEÑA COINCIDE:", password === confirmarPassword);
         console.log("TÉRMINOS ACEPTADOS:", aceptaTerminos);
 
+        // Validar coincidencia de contraseñas y aceptación de términos antes de enviar al API
         if (password !== confirmarPassword) {
             mostrarMensaje("Las contraseñas no coinciden.");
             return;
@@ -75,6 +83,7 @@ if (formularioRegistro) {
                 return;
             }
 
+            // Redirigir al login tras completar el registro
             mostrarMensaje("¡Registro exitoso! Ahora puedes iniciar sesión.");
             window.location.href = "Login.html";
 
@@ -85,8 +94,11 @@ if (formularioRegistro) {
     });
 }
 
-
+// ============================================
 // INICIO DE SESIÓN
+// ============================================
+
+// Autenticar credenciales en /auth/login, persistir token/usuario y redirigir según rol
 const formularioLogin = document.getElementById("login-form");
 
 if (formularioLogin) {
@@ -119,11 +131,11 @@ if (formularioLogin) {
                 return;
             }
 
-            // Guardar la sesión
+            // Guardar token JWT y datos del usuario en localStorage
             localStorage.setItem("access_token", datos.access_token);
             localStorage.setItem("usuario", JSON.stringify(datos.user));
 
-            // Redirigir según el rol
+            // Redirigir al panel administrativo o al portal ciudadano según el rol
             const rol = datos.user?.role?.toLowerCase();
 
             if (rol === "admin" || rol === "administrador") {
@@ -137,16 +149,13 @@ if (formularioLogin) {
             mostrarMensaje("No se pudo conectar con el servidor.");
         }
     });
-
-    
 }
 
-
-
+// ============================================
 // INDICADOR DE SEGURIDAD DE CONTRASEÑA
+// ============================================
 
-
-
+// Evaluar longitud de la contraseña en registro y actualizar nivel e indicador visual
 const campoPasswordRegistro = document.getElementById("reg-password");
 const barraSeguridad = document.getElementById("password-strength");
 const textoSeguridad = document.getElementById("strength-text");
@@ -179,12 +188,11 @@ if (campoPasswordRegistro && barraSeguridad && textoSeguridad) {
     });
 }
 
-
-
 // ============================================
 // MOSTRAR / OCULTAR CONTRASEÑAS
 // ============================================
 
+// Alternar entre tipo password y text en un campo de contraseña y actualizar atributos ARIA
 function configurarVisibilidadPassword(idCampo, idBoton) {
     const campo = document.getElementById(idCampo);
     const boton = document.getElementById(idBoton);
@@ -205,22 +213,18 @@ function configurarVisibilidadPassword(idCampo, idBoton) {
     });
 }
 
-// Login
+// Configurar botones de visibilidad para login y campos de contraseña del registro
 configurarVisibilidadPassword(
     "login-password",
     "toggle-login-password"
 );
 
-// Registro: contraseña
 configurarVisibilidadPassword(
     "reg-password",
     "toggle-reg-password"
 );
 
-// Registro: confirmar contraseña
 configurarVisibilidadPassword(
     "reg-password2",
     "toggle-reg-password2"
 );
-
-

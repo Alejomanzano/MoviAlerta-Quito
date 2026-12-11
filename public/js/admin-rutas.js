@@ -1,18 +1,26 @@
+// ==========================================
+// CONFIGURACIÓN Y CLIENTE API (RUTAS)
+// ==========================================
 
+// Seleccionar backend local en desarrollo o Render en producción
 const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
     ? "http://localhost:3000"
     : "https://movialerta-quito.onrender.com";
 
+// Recuperar token JWT y helper de selección por ID
 const token = localStorage.getItem("access_token");
 const $ = (id) => document.getElementById(id);
 
+// Estado en memoria de rutas y criterio de ordenamiento activo
 let rutas = [];
 let ordenRutas = "id-asc";
 
+// Exigir sesión iniciada antes de operar sobre el módulo de rutas
 if (!token) {
     location.replace("Login.html");
 }
 
+// Ejecutar peticiones autenticadas al API y gestionar expiración, permisos o errores HTTP
 async function api(endpoint, options = {}) {
     const response = await fetch(`${API_URL}${endpoint}`, {
         ...options,
@@ -25,6 +33,7 @@ async function api(endpoint, options = {}) {
 
     const data = await response.json().catch(() => ({}));
 
+    // Limpiar credenciales y redirigir si el token expiró o no tiene permisos
     if (response.status === 401 || response.status === 403) {
         localStorage.removeItem("access_token");
         localStorage.removeItem("usuario");
@@ -43,6 +52,22 @@ async function api(endpoint, options = {}) {
     return data;
 }
 
+// ==========================================
+// MODAL DE CREACIÓN Y EDICIÓN DE RUTAS
+// ==========================================
+
+// Escapar caracteres especiales HTML para interpolaciones seguras en plantillas
+function escapar(valor) {
+    return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[caracter]);
+}
+
+// Abrir modal para registrar una nueva ruta o editar una existente
 function mostrarFormulario(ruta = null) {
     document.getElementById("modal-ruta")?.remove();
 
@@ -91,12 +116,14 @@ function mostrarFormulario(ruta = null) {
 
     document.body.appendChild(modal);
 
+    // Cerrar modal con botón Cancelar o clic en el fondo oscuro
     $("ruta-cancel").onclick = () => modal.remove();
 
     modal.onclick = (event) => {
         if (event.target === modal) modal.remove();
     };
 
+    // Enviar payload de creación (POST) o actualización (PUT) y refrescar la tabla
     $("form-ruta").onsubmit = async (event) => {
         event.preventDefault();
 
@@ -125,68 +152,88 @@ function mostrarFormulario(ruta = null) {
     };
 }
 
-function escapar(valor) {
-    return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
-    })[caracter]);
-}
+// ==========================================
+// FILTRADO, ORDENAMIENTO Y CARGA DE RUTAS
+// ==========================================
 
-async function cargarRutas(filtro = "") {
-    try {
-        rutas = await api("/routes");
+// Filtrar, ordenar y renderizar las rutas en la tabla administrativa
+function mostrarRutas() {
+    const texto = $("search-rutas").value.toLowerCase().trim();
 
-        const texto = filtro.toLowerCase().trim();
-
-        const filtradas = rutas.filter(ruta =>
+    // Filtrar por código, nombre o descripción y ordenar según selección activa
+    const filtradas = rutas
+        .filter(ruta =>
             `${ruta.code} ${ruta.name} ${ruta.description || ""}`
                 .toLowerCase()
                 .includes(texto)
-        );
+        )
+        .sort((a, b) => {
+            switch (ordenRutas) {
+                case "id-asc":
+                    return Number(a.id) - Number(b.id);
+                case "id-desc":
+                    return Number(b.id) - Number(a.id);
+                case "az":
+                    return (a.name || "").localeCompare(b.name || "", "es");
+                case "za":
+                    return (b.name || "").localeCompare(a.name || "", "es");
+                default:
+                    return 0;
+            }
+        });
 
-        $("tbody-rutas").innerHTML = filtradas.map(ruta => `
-            <tr>
-                
-                <td>
-                    <strong>${escapar(ruta.name)}</strong>
-                    <br>
-                    <small>${escapar(ruta.description || "")}</small>
-                </td>
+    // Renderizar filas con ID, nombre/descripción, código y acciones de editar/eliminar
+    $("tbody-rutas").innerHTML = filtradas.map(ruta => `
+        <tr>
+            <td>${escapar(ruta.id)}</td>
+            <td>
+                <strong>${Number(ruta.totalIncidencias ?? 0)}</strong>
+                <small> registradas</small>
+            </td>
+            <td>
+                <strong>${escapar(ruta.name)}</strong>
+                <br>
+                <small>${escapar(ruta.description || "")}</small>
+            </td>
+            <td>${escapar(ruta.code)}</td>
+            <td class="is-right">
+                <button class="btn-ruta-editar" data-id="${ruta.id}">Editar</button>
+                <button class="btn-ruta-eliminar" data-id="${ruta.id}">Eliminar</button>
+            </td>
+        </tr>
+    `).join("");
 
-                <td>${escapar(ruta.code)}</td>
+    // Actualizar contador de resultados y visibilidad del estado vacío
+    $("results-count").textContent = `${filtradas.length} resultados`;
+    $("empty-state").hidden = filtradas.length > 0;
+}
 
-                <td class="is-right">
-                    <button class="btn-ruta-editar"
-                        data-id="${ruta.id}">Editar</button>
-
-                    <button class="btn-ruta-eliminar"
-                        data-id="${ruta.id}">Eliminar</button>
-                </td>
-            </tr>
-        `).join("");
-
-        $("results-count").textContent =
-            `${filtradas.length} resultados`;
-
-        $("empty-state").hidden = filtradas.length > 0;
-
+// Consultar rutas desde el backend y renderizar la vista actual
+async function cargarRutas() {
+    try {
+        rutas = await api("/routes");
+        mostrarRutas();
     } catch (error) {
         alert("No se pudieron cargar las rutas: " + error.message);
     }
 }
 
+// ==========================================
+// EVENTOS, ESTILOS E INICIALIZACIÓN
+// ==========================================
+
+// Abrir modal de registro al pulsar el botón principal de nueva ruta
 $("btn-registrar-ruta").addEventListener("click", () => {
     mostrarFormulario();
 });
 
+// Reordenar rutas al cambiar el selector de ordenamiento
 $("orden-rutas").addEventListener("change", event => {
     ordenRutas = event.target.value;
     mostrarRutas();
 });
 
+// Delegar acciones de editar y eliminar sobre las filas de la tabla
 $("tbody-rutas").addEventListener("click", async event => {
     const editar = event.target.closest(".btn-ruta-editar");
     const eliminar = event.target.closest(".btn-ruta-eliminar");
@@ -223,12 +270,14 @@ $("tbody-rutas").addEventListener("click", async event => {
     }
 });
 
+// Cerrar sesión limpiando almacenamiento local y redirigiendo al login
 $("btn-logout")?.addEventListener("click", () => {
     localStorage.removeItem("access_token");
     localStorage.removeItem("usuario");
     location.replace("Login.html");
 });
 
+// Inyectar estilos del modal y botones de acción de rutas
 const estilos = document.createElement("style");
 
 estilos.textContent = `
@@ -315,58 +364,8 @@ estilos.textContent = `
 
 document.head.appendChild(estilos);
 
-function mostrarRutas() {
-    const texto = $("search-rutas").value.toLowerCase().trim();
-
-    const filtradas = rutas
-        .filter(ruta =>
-            `${ruta.code} ${ruta.name} ${ruta.description || ""}`
-                .toLowerCase()
-                .includes(texto)
-        )
-        .sort((a, b) => {
-            switch (ordenRutas) {
-                case "id-asc":
-                    return Number(a.id) - Number(b.id);
-                case "id-desc":
-                    return Number(b.id) - Number(a.id);
-                case "az":
-                    return (a.name || "").localeCompare(b.name || "", "es");
-                case "za":
-                    return (b.name || "").localeCompare(a.name || "", "es");
-                default:
-                    return 0;
-            }
-        });
-    $("tbody-rutas").innerHTML = filtradas.map(ruta => `
-        <tr>
-            <td>${escapar(ruta.id)}</td>
-            <td>
-                <strong>${escapar(ruta.name)}</strong>
-                <br>
-                <small>${escapar(ruta.description || "")}</small>
-            </td>
-            <td>${escapar(ruta.code)}</td>
-            <td class="is-right">
-                <button class="btn-ruta-editar" data-id="${ruta.id}">Editar</button>
-                <button class="btn-ruta-eliminar" data-id="${ruta.id}">Eliminar</button>
-            </td>
-        </tr>
-    `).join("");
-
-    $("results-count").textContent = `${filtradas.length} resultados`;
-    $("empty-state").hidden = filtradas.length > 0;
-}
-
-async function cargarRutas() {
-    try {
-        rutas = await api("/routes");
-        mostrarRutas();
-    } catch (error) {
-        alert("No se pudieron cargar las rutas: " + error.message);
-    }
-    
-}
+// Filtrar en tiempo real conforme se escribe en el buscador de rutas
 $("search-rutas").addEventListener("input", mostrarRutas);
 
+// Cargar catálogo inicial de rutas al montar el script
 cargarRutas();

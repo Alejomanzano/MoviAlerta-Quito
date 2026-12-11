@@ -1,15 +1,22 @@
+// Importar módulos nativos de sistema de archivos, rutas, URL de ES modules, cliente PostgreSQL y Turf.js
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client } from 'pg';
 import * as turf from '@turf/turf';
 
+// Resolver rutas base del script y del directorio de trabajo actual
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const projectRoot = process.cwd();
+
+// Determinar si el script se ejecuta en modo escritura real (--apply) o solo simulación
 const aplicar = process.argv.includes('--apply');
+
+// Umbral máximo de proximidad (en metros) para asociar una parada a una ruta
 const RADIO_MAXIMO_METROS = 50;
 
+// Cargar variables de entorno desde el archivo .env si existe y aún no están definidas en el proceso
 function cargarEnv() {
   const envPath = path.join(projectRoot, '.env');
   if (!fs.existsSync(envPath)) return;
@@ -22,6 +29,8 @@ function cargarEnv() {
 
     const clave = limpia.slice(0, separador).trim();
     let valor = limpia.slice(separador + 1).trim();
+
+    // Remover comillas envolventes simples o dobles si están presentes
     if ((valor.startsWith('"') && valor.endsWith('"')) ||
         (valor.startsWith("'") && valor.endsWith("'"))) {
       valor = valor.slice(1, -1);
@@ -30,6 +39,7 @@ function cargarEnv() {
   }
 }
 
+// Leer y parsear un archivo GeoJSON relativo a la raíz del proyecto
 function leerGeoJson(ruta) {
   const archivo = path.join(projectRoot, ruta);
   if (!fs.existsSync(archivo)) {
@@ -38,6 +48,7 @@ function leerGeoJson(ruta) {
   return JSON.parse(fs.readFileSync(archivo, 'utf8'));
 }
 
+// Filtrar geometrías duplicadas o excluidas del catálogo de rutas
 function prepararRutas(rutasGeoJson) {
   return rutasGeoJson.features.filter((ruta) => {
     const p = ruta.properties ?? {};
@@ -46,11 +57,13 @@ function prepararRutas(rutasGeoJson) {
   });
 }
 
+// Calcular la distancia mínima en metros y la posición kilométrica acumulada de un punto sobre una ruta
 function calcularPosicionSobreRuta(ruta, punto) {
   let distanciaMinima = Infinity;
   let posicionKm = Infinity;
   let desplazamientoKm = 0;
 
+  // Recorrer cada segmento simple para acumular distancia a lo largo de geometrías compuestas
   turf.flattenEach(turf.feature(ruta.geometry), (segmento) => {
     const longitudSegmento = turf.length(segmento, { units: 'kilometers' });
     const cercano = turf.nearestPointOnLine(segmento, punto, { units: 'kilometers' });
@@ -67,6 +80,7 @@ function calcularPosicionSobreRuta(ruta, punto) {
   return { distanciaMetros: distanciaMinima, posicionKm };
 }
 
+// Normalizar rutas y paradas desde GeoJSON y calcular las asociaciones ordenadas por secuencia en cada ruta
 function construirImportacion(paradasGeoJson, rutasGeoJson) {
   const rutas = prepararRutas(rutasGeoJson);
   const paradas = paradasGeoJson.features;
@@ -74,6 +88,7 @@ function construirImportacion(paradasGeoJson, rutasGeoJson) {
   const paradasPreparadas = [];
   const asociacionesPorRuta = new Map();
 
+  // Validar y transformar cada feature de parada al formato esperado por la tabla stops
   for (const parada of paradas) {
     const p = parada.properties ?? {};
     const externalId = Number(p.objectid);
@@ -94,6 +109,7 @@ function construirImportacion(paradasGeoJson, rutasGeoJson) {
     });
   }
 
+  // Normalizar cada feature de ruta y determinar las paradas cercanas dentro del radio configurado
   for (const ruta of rutas) {
     const p = ruta.properties ?? {};
     const externalId = Number(p.objectid);
@@ -115,6 +131,7 @@ function construirImportacion(paradasGeoJson, rutasGeoJson) {
       description: [p.programa, `Sentido: ${direction}`].filter(Boolean).join(' | '),
     });
 
+    // Evaluar proximidad de todas las paradas respecto al trazado de la ruta actual
     const puntosDeRuta = [];
     for (const parada of paradas) {
       const stopProps = parada.properties ?? {};
@@ -132,6 +149,7 @@ function construirImportacion(paradasGeoJson, rutasGeoJson) {
       }
     }
 
+    // Ordenar paradas a lo largo de la ruta según su avance kilométrico (y externalId como desempate)
     puntosDeRuta.sort((a, b) =>
       a.posicionKm - b.posicionKm || a.stopExternalId - b.stopExternalId
     );
@@ -148,6 +166,7 @@ function construirImportacion(paradasGeoJson, rutasGeoJson) {
   return { rutas: rutasPreparadas, paradas: paradasPreparadas, asociacionesPorRuta };
 }
 
+// Validar variables de conexión y construir la instancia de cliente PostgreSQL
 function crearClientePostgres() {
   const requeridas = ['DB_HOST', 'DB_USERNAME', 'DB_PASSWORD', 'DB_DATABASE'];
   const faltantes = requeridas.filter((key) => !process.env[key]);
@@ -167,6 +186,7 @@ function crearClientePostgres() {
   });
 }
 
+// Orquestar lectura de GeoJSON, simulación o ejecución transaccional en PostgreSQL y cierre de conexión
 async function ejecutar() {
   cargarEnv();
 
@@ -177,6 +197,7 @@ async function ejecutar() {
   const totalAsociaciones = [...datos.asociacionesPorRuta.values()]
     .reduce((total, asociaciones) => total + asociaciones.length, 0);
 
+  // Imprimir resumen previo de datos procesados y modo de ejecución
   console.log('\n===== RESUMEN DE IMPORTACIÓN GIS =====');
   console.log(`Paradas válidas: ${datos.paradas.length}`);
   console.log(`Rutas válidas (duplicados filtrados): ${datos.rutas.length}`);
@@ -189,6 +210,7 @@ async function ejecutar() {
   await client.connect();
 
   try {
+    // Consultar conteos actuales en routes, stops y route_stops antes de modificar o finalizar
     const conteos = await client.query(`
       SELECT
         (SELECT COUNT(*)::int FROM routes) AS rutas_actuales,
@@ -197,6 +219,7 @@ async function ejecutar() {
     `);
     console.log('Registros actuales:', conteos.rows[0]);
 
+    // Salir sin escribir si no se pasó la bandera --apply
     if (!aplicar) {
       console.log('\nSimulación terminada. No se modificó la base de datos.');
       console.log('Revisa los conteos. Para importar explícitamente, usa:');
@@ -204,11 +227,13 @@ async function ejecutar() {
       return;
     }
 
+    // Ejecutar upsert de rutas y paradas y reconstruir route_stops dentro de una transacción atómica
     await client.query('BEGIN');
     try {
       const routeIds = new Map();
       const stopIds = new Map();
 
+      // Insertar o actualizar rutas por externalId y mapear sus id internos en PostgreSQL
       for (const ruta of datos.rutas) {
         const result = await client.query(`
           INSERT INTO routes (code, name, description, "isActive", "externalId", "baseCode", direction)
@@ -224,6 +249,7 @@ async function ejecutar() {
         routeIds.set(ruta.externalId, result.rows[0].id);
       }
 
+      // Insertar o actualizar paradas por externalId y mapear sus id internos en PostgreSQL
       for (const parada of datos.paradas) {
         const result = await client.query(`
           INSERT INTO stops (name, address, latitude, longitude, description, "isActive", "externalId")
@@ -239,12 +265,14 @@ async function ejecutar() {
         stopIds.set(parada.externalId, result.rows[0].id);
       }
 
+      // Reemplazar asociaciones previas únicamente para las rutas importadas en esta ejecución
       const idsRutasImportadas = [...routeIds.values()];
       if (idsRutasImportadas.length) {
         // Se reconstruyen únicamente las asociaciones de las rutas GIS importadas.
         await client.query('DELETE FROM route_stops WHERE "routeId" = ANY($1::int[])', [idsRutasImportadas]);
       }
 
+      // Insertar las nuevas asociaciones ordenadas por secuencia en route_stops
       let asociacionesGuardadas = 0;
       for (const [routeExternalId, asociaciones] of datos.asociacionesPorRuta) {
         const routeId = routeIds.get(routeExternalId);
@@ -268,14 +296,17 @@ async function ejecutar() {
       console.log(`Paradas procesadas: ${stopIds.size}`);
       console.log(`Asociaciones guardadas: ${asociacionesGuardadas}`);
     } catch (error) {
+      // Revertir todos los cambios si ocurre cualquier error durante la importación
       await client.query('ROLLBACK');
       throw error;
     }
   } finally {
+    // Cerrar siempre la conexión del cliente PostgreSQL
     await client.end();
   }
 }
 
+// Capturar errores de nivel superior y establecer código de salida no cero
 ejecutar().catch((error) => {
   console.error('\nERROR EN LA IMPORTACIÓN GIS:', error.message);
   process.exitCode = 1;

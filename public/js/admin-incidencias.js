@@ -1,16 +1,24 @@
-// Gestión administrativa de incidencias de MoviAlerta Quito
+// =========================================================
+// CONFIGURACIÓN Y CLIENTE API (MOVIALERTA QUITO)
+// =========================================================
+
+// Resolver URL base según entorno (desarrollo local o despliegue en Render)
 const API_URL = ["localhost", "127.0.0.1"].includes(location.hostname)
   ? "http://localhost:3000"
   : "https://movialerta-quito.onrender.com";
 
+// Obtener token JWT y exigir sesión activa antes de inicializar la vista
 const token = localStorage.getItem("access_token");
 const $ = (id) => document.getElementById(id);
+
+// Estado en memoria de incidencias, catálogo de rutas y criterio de ordenamiento activo
 let incidencias = [];
 let rutas = [];
 let ordenIncidencias = "id-asc";
 
 if (!token) location.replace("Login.html");
 
+// Ejecutar peticiones autenticadas contra el backend y gestionar expiración, permisos o errores HTTP
 async function api(endpoint, options = {}) {
   const response = await fetch(`${API_URL}${endpoint}`, {
     ...options,
@@ -22,6 +30,7 @@ async function api(endpoint, options = {}) {
   });
   const data = await response.json().catch(() => ({}));
 
+  // Limpiar credenciales y redirigir si el token expiró o el usuario carece de rol administrativo
   if (response.status === 401 || response.status === 403) {
     localStorage.removeItem("access_token");
     localStorage.removeItem("usuario");
@@ -34,17 +43,23 @@ async function api(endpoint, options = {}) {
   return data;
 }
 
+// Escapar caracteres especiales HTML para interpolaciones seguras en plantillas de texto/HTML
 function esc(value) {
   return String(value ?? "").replace(/[&<>"']/g, c => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
   }[c]));
 }
 
+// =========================================================
+// RENDERIZADO, FILTRADO Y ORDENAMIENTO DE INCIDENCIAS
+// =========================================================
 
+// Filtrar, ordenar y renderizar la tabla administrativa de incidencias
 function mostrarIncidencias(filtro = "") {
   const tbody = $("tbody-incidencias");
   const q = filtro.trim().toLowerCase();
 
+  // Filtrar incidencias por ID, tipo, descripción, ruta, parada, gravedad o estado
   const lista = incidencias.filter(i =>
     [
       i.id,
@@ -58,6 +73,7 @@ function mostrarIncidencias(filtro = "") {
     ].join(" ").toLowerCase().includes(q)
   );
 
+  // Ordenar registros según la opción seleccionada en el selector
   lista.sort((a, b) => {
     switch (ordenIncidencias) {
       case "id-asc":
@@ -77,9 +93,11 @@ function mostrarIncidencias(filtro = "") {
     }
   });
 
+  // Actualizar contador de resultados y visibilidad del estado vacío
   $("results-count").textContent = `${lista.length} resultados`;
   $("empty-state").style.display = lista.length ? "none" : "block";
 
+  // Construir filas de la tabla con acciones de edición y eliminación por ID
   tbody.innerHTML = lista.map(i => `
     <tr>
       <td>${esc(i.id)}</td>
@@ -96,7 +114,11 @@ function mostrarIncidencias(filtro = "") {
   `).join("");
 }
 
+// =========================================================
+// CARGA DE DATOS Y OPERACIONES CRUD (MODAL)
+// =========================================================
 
+// Cargar en paralelo rutas e incidencias y refrescar la vista con el filtro vigente
 async function cargarDatos() {
   try {
     const [r, i] = await Promise.all([api("/routes"), api("/incidences")]);
@@ -109,6 +131,7 @@ async function cargarDatos() {
   }
 }
 
+// Poblar el selector de paradas asociadas a una ruta y preseleccionar stopId si aplica
 async function cargarParadas(routeId, stopId = null) {
   const select = $("incidencia-parada");
   select.innerHTML = '<option value="">Sin parada específica</option>';
@@ -120,10 +143,12 @@ async function cargarParadas(routeId, stopId = null) {
   ).join("");
 }
 
+// Cerrar y eliminar del DOM cualquier instancia activa del modal de incidencia
 function cerrarModal() {
   $("modal-incidencia")?.remove();
 }
 
+// Abrir modal para registrar una nueva incidencia o editar una existente
 async function abrirFormulario(item = null) {
   cerrarModal();
   const modal = document.createElement("div");
@@ -159,12 +184,14 @@ async function abrirFormulario(item = null) {
     </section>`;
   document.body.appendChild(modal);
 
+  // Vincular cierre del modal y carga dinámica de paradas al cambiar la ruta
   $("cancelar-incidencia").addEventListener("click", cerrarModal);
   $("incidencia-ruta").addEventListener("change", async e => {
     try { await cargarParadas(Number(e.target.value)); }
     catch (error) { alert(error.message); }
   });
 
+  // Al editar, precargar las paradas de la ruta asignada y seleccionar la parada actual
   if (item?.route?.id) {
     try { await cargarParadas(item.route.id, item.stop?.id); }
     catch (error) { alert("No se pudieron cargar las paradas: " + error.message); }
@@ -172,6 +199,7 @@ async function abrirFormulario(item = null) {
   $("form-incidencia").addEventListener("submit", e => guardar(e, item));
 }
 
+// Validar campos del formulario, enviar POST/PUT al backend y recargar el listado
 async function guardar(event, item) {
   event.preventDefault();
   const stop = $("incidencia-parada").value;
@@ -201,6 +229,7 @@ async function guardar(event, item) {
   }
 }
 
+// Solicitar confirmación y eliminar una incidencia por su ID
 async function eliminar(id) {
   const item = incidencias.find(i => i.id === id);
   if (!item || !confirm(`¿Eliminar la incidencia "${item.type}"?`)) return;
@@ -212,6 +241,11 @@ async function eliminar(id) {
   }
 }
 
+// =========================================================
+// EVENTOS, ESTILOS DEL MODAL E INICIALIZACIÓN
+// =========================================================
+
+// Registrar listeners de UI para alta, búsqueda, ordenamiento, acciones de fila y cierre de sesión
 $("btn-registrar-incidencia").addEventListener("click", () => abrirFormulario());
 $("search-incidencias").addEventListener("input", e => mostrarIncidencias(e.target.value));
 $("orden-incidencias").addEventListener("change", e => {
@@ -233,6 +267,7 @@ $("btn-logout")?.addEventListener("click", () => {
   location.replace("Login.html");
 });
 
+// Inyectar estilos del modal y reglas responsivas para la tabla administrativa
 const style = document.createElement("style");
 style.textContent = `
 #modal-incidencia{position:fixed;inset:0;z-index:9999;background:rgba(15,23,42,.65);display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto}
@@ -246,4 +281,6 @@ style.textContent = `
 @media(max-width:700px){.table{min-width:760px}.panel{overflow-x:auto}}
 `;
 document.head.appendChild(style);
+
+// Cargar datos iniciales al montar el script
 cargarDatos();
